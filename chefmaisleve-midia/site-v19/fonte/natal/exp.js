@@ -115,6 +115,7 @@
   }
   /* Cadastro: exemplo de nome brasileiro no campo (o tema traz "Maria Perez") */
   function cadastro(){ [].forEach.call(D.querySelectorAll('input[placeholder*="Maria Perez"]'), function(i){ i.setAttribute("placeholder", i.getAttribute("placeholder").replace("Maria Perez", "Maria Silva")); });
+    [].forEach.call(D.querySelectorAll(".account-info-line"), function(e){ var t = e.firstChild; if (t && t.nodeType === 3 && /^\s*Telefone:/.test(t.nodeValue)) t.nodeValue = t.nodeValue.replace("Telefone:", "WhatsApp:"); });
     /* Criar conta (30/11): o telefone vira WhatsApp e entram as vantagens da conta, acima do formulário */
     var f = D.getElementById("register-form"); if (!f || f.getAttribute("data-cml")) return; f.setAttribute("data-cml", "1");
     var lb = f.querySelector('label[for="phone"]'), ph = D.getElementById("phone");

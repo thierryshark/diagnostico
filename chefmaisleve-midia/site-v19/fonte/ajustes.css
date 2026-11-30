@@ -422,3 +422,7 @@ html body .cml-cad-b:not(#z0) li{position:relative;padding-left:26px}
 html body .cml-cad-b:not(#z0) li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:#565229 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
 html body .cml-cad-b:not(#z0) b{display:block;font-weight:600;color:#2b2916}
 @media(max-width:767px){html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0){padding:20px 16px 18px;margin-bottom:24px}}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .page-header-title-row:not(#z0) .breadcrumbs{justify-content:center;text-align:center}
+html body.template-account-orders .account-orders-sidebar:not(#z0){border-radius:10px;background:#fffaf5;border:1px solid #e8ddd0}
+html body.template-account-orders .account-orders-sidebar:not(#z0) a.btn-link,html body.template-account-orders .account-orders-sidebar:not(#z0) .account-logout-link{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px}
+html body.template-account-orders .account-orders-sidebar:not(#z0) .account-info-line{color:#2b2916}
