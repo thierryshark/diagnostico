@@ -408,3 +408,17 @@ html body #cml-se .desktop-dropdown-container:not(#z0):not(#z1){display:flex!imp
 html body #cml-se .cml-se-side:not(#z0){flex:0 0 260px!important;width:260px;margin-left:auto;padding:18px 20px!important;background:#fffaf5!important}
 html body #cml-se .cml-se-side div:not(#z0){padding:0!important}
 html body .cml-sl0:not(#z0){display:none!important}
+/* Criar conta, entrar e recuperar senha (30/11): formulário centralizado num cartão, campos com borda legível e vantagens da conta */
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .page-header-title-inner:not(#z0){max-width:520px;margin-left:auto;margin-right:auto;text-align:center}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .page-header-title-inner:not(#z0) .breadcrumbs{justify-content:center}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0){max-width:520px;margin:0 auto 40px;padding:28px 28px 24px;background:#fffaf5;border:1px solid #e8ddd0;border-radius:10px}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0) .form-label{font-size:15px;font-weight:600;color:#2b2916}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0) .form-control{min-height:48px;background:#fff!important;border:1px solid #8a7f6a!important;border-radius:10px!important;color:#2b2916!important}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0) .form-control::placeholder{color:#6f6656;opacity:1}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0) .form-control:focus{border-color:#565229!important;box-shadow:0 0 0 3px rgba(86,82,41,.18)!important}
+html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0) a{color:#565229;font-weight:600}
+html body .cml-cad-b:not(#z0){list-style:none;margin:0 0 22px;padding:0 0 18px;display:grid;gap:10px;border-bottom:1px solid #e8ddd0;font:400 14px/1.45 Poppins,sans-serif;color:#5f5747}
+html body .cml-cad-b:not(#z0) li{position:relative;padding-left:26px}
+html body .cml-cad-b:not(#z0) li::before{content:"";position:absolute;left:0;top:3px;width:16px;height:16px;border-radius:50%;background:#565229 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23fff' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+html body .cml-cad-b:not(#z0) b{display:block;font-weight:600;color:#2b2916}
+@media(max-width:767px){html body:is(.template-account-register,.template-account-login,.template-account-reset) .account-form-container:not(#z0){padding:20px 16px 18px;margin-bottom:24px}}

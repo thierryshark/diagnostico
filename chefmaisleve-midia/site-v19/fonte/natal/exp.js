@@ -114,7 +114,15 @@
     [].forEach.call(D.querySelectorAll('[class*="mi-"] button:not(.cml-rv-add)'), function(b){ if (/Adicionar avalia/.test(b.textContent)) b.classList.add("cml-rv-add"); else if (/Adicionar ao carrinho/.test(b.textContent)) b.classList.add("cml-rv-add", "cml-mi-cart"); });
   }
   /* Cadastro: exemplo de nome brasileiro no campo (o tema traz "Maria Perez") */
-  function cadastro(){ [].forEach.call(D.querySelectorAll('input[placeholder*="Maria Perez"]'), function(i){ i.setAttribute("placeholder", i.getAttribute("placeholder").replace("Maria Perez", "Maria Silva")); }); }
+  function cadastro(){ [].forEach.call(D.querySelectorAll('input[placeholder*="Maria Perez"]'), function(i){ i.setAttribute("placeholder", i.getAttribute("placeholder").replace("Maria Perez", "Maria Silva")); });
+    /* Criar conta (30/11): o telefone vira WhatsApp e entram as vantagens da conta, acima do formulário */
+    var f = D.getElementById("register-form"); if (!f || f.getAttribute("data-cml")) return; f.setAttribute("data-cml", "1");
+    var lb = f.querySelector('label[for="phone"]'), ph = D.getElementById("phone");
+    if (lb && lb.firstChild && lb.firstChild.nodeType === 3) lb.firstChild.nodeValue = "WhatsApp (opcional)";
+    if (ph) { ph.setAttribute("placeholder", "ex.: (47) 99999-1234"); ph.setAttribute("inputmode", "tel"); ph.setAttribute("autocomplete", "tel"); }
+    var ul = D.createElement("ul"); ul.className = "cml-cad-b";
+    ul.innerHTML = "<li><b>Cashback em toda compra</b>Uma parte volta para usar na próxima.</li><li><b>Pedidos num só lugar</b>Acompanhe cada etapa até chegar.</li><li><b>Compra mais rápida</b>Seus dados ficam salvos.</li>";
+    f.parentNode.insertBefore(ul, f); }
   /* Rodapé: CNPJ formatado na linha de direitos */
   function rodape(){ [].forEach.call(D.querySelectorAll(".footer-copyright"), function(e){ var n = e.firstChild; if (n && n.nodeType === 3 && n.nodeValue.indexOf("61728220000120") > -1) n.nodeValue = n.nodeValue.replace(/ - 61728220000120 - /, " · CNPJ 61.728.220/0001-20 · "); }); }
   /* Página de erro: título amigável no lugar de "Erro - 404" */
