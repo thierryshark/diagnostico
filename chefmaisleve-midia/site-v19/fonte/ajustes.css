@@ -403,3 +403,7 @@ html body.template-search :is(.page-header-title-row,.products-grid-header):not(
 /* Celular: espaço no fim da página para a barra de atalhos não cobrir o rodapé */
 @media(max-width:767px){html body:has(.c1-dock):not(.template-cart){padding-bottom:84px!important}}
 @media(max-width:767px){html body.template-product:has(.cml-bar):not(#z0){padding-bottom:112px!important}}
+/* Menu Seu espaço: o atalho "Encontre o seu chá" vira um cartão discreto à direita, na mesma linha das colunas */
+html body #cml-se .desktop-dropdown-container:not(#z0):not(#z1){display:flex!important;align-items:flex-start;gap:40px}
+html body #cml-se .cml-se-side:not(#z0){flex:0 0 260px!important;width:260px;margin-left:auto;padding:18px 20px!important;background:#fffaf5!important}
+html body #cml-se .cml-se-side div:not(#z0){padding:0!important}
