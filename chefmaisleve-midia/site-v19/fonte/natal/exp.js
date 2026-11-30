@@ -124,10 +124,14 @@
     var ul = D.createElement("ul"); ul.className = "cml-cad-b";
     ul.innerHTML = "<li><b>Cashback em toda compra</b>Uma parte volta para usar na próxima.</li><li><b>Pedidos num só lugar</b>Acompanhe cada etapa até chegar.</li><li><b>Compra mais rápida</b>Seus dados ficam salvos.</li>";
     f.parentNode.insertBefore(ul, f); }
+  /* Sem quebra (30/11): preço, medida e quantidade nunca ficam partidos em duas linhas ("R$ 59,90", "20 × 25 cm", "40 g", "4 fatias") */
+  var SQ_T = /\d|R\$/, SQ = [[/R\$[ \t]+(?=\d)/g, "R$ "], [/(\d)[ \t]*([x×])[ \t]*(?=\d)/g, "$1 $2 "], [/(\d)[ \t]+(g|kg|mg|ml|L|litros?|cm|mm|m|h|horas?|min|minutos|dias|xícaras?|fatias?|roscas?|unidades?|itens|item|sachês?|%|°C|vezes|parcelas)(?=[\s.,;:!?)\/]|$)/g, "$1 $2"], [/(\d)[ \t]+(?=x[ \t]sem juros)/g, "$1"], [/\b(até|de|por|em|a partir de)[ \t]+(?=R\$|\d)/g, "$1 "]];
+  function semQuebra(){ var w = D.createTreeWalker(D.body, 4, { acceptNode: function(n){ var p = n.parentNode; if (!p || /^(SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|CODE)$/.test(p.nodeName) || p.isContentEditable) return 2; return SQ_T.test(n.nodeValue) ? 1 : 3; } }), n, v, t;
+    while ((n = w.nextNode())) { v = n.nodeValue; t = v; for (var i = 0; i < SQ.length; i++) t = t.replace(SQ[i][0], SQ[i][1]); if (t !== v) n.nodeValue = t; } }
   /* Rodapé: CNPJ formatado na linha de direitos */
   function rodape(){ [].forEach.call(D.querySelectorAll(".footer-copyright"), function(e){ var n = e.firstChild; if (n && n.nodeType === 3 && n.nodeValue.indexOf("61728220000120") > -1) n.nodeValue = n.nodeValue.replace(/ - 61728220000120 - /, " · CNPJ 61.728.220/0001-20 · "); }); }
   /* Página de erro: título amigável no lugar de "Erro - 404" */
   function erro404(){ [].forEach.call(D.querySelectorAll("h1"), function(h){ var n = h.firstChild; if (n && n.nodeType === 3 && /^\s*Erro\s*-\s*404\s*$/.test(n.nodeValue)) n.nodeValue = "Página não encontrada"; }); }
-  function ini(){ erro404(); cadastro(); idle(rodape); busca(); idle(ugc); idle(sacola); if (D.getElementById("single-product")) { ordena(); var n = 0, iv = setInterval(function(){ ordena(); freteGratis(); if (++n > 15) clearInterval(iv); }, 500); } idle(function(){ notas(); if (W.MutationObserver) { var tn = 0; new MutationObserver(function(){ if (tn) return; tn = setTimeout(function(){ tn = 0; notas(); }, 400); }).observe(D.body, { childList: true, subtree: true }); } }); }
+  function ini(){ erro404(); cadastro(); idle(rodape); busca(); idle(ugc); idle(sacola); if (D.getElementById("single-product")) { ordena(); var n = 0, iv = setInterval(function(){ ordena(); freteGratis(); if (++n > 15) clearInterval(iv); }, 500); } idle(function(){ notas(); semQuebra(); if (W.MutationObserver) { var tn = 0; new MutationObserver(function(){ if (tn) return; tn = setTimeout(function(){ tn = 0; notas(); semQuebra(); }, 400); }).observe(D.body, { childList: true, subtree: true }); } }); }
   if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", ini); else ini();
 })();

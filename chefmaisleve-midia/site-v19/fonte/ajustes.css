@@ -426,3 +426,7 @@ html body:is(.template-account-register,.template-account-login,.template-accoun
 html body.template-account-orders .account-orders-sidebar:not(#z0){border-radius:10px;background:#fffaf5;border:1px solid #e8ddd0}
 html body.template-account-orders .account-orders-sidebar:not(#z0) a.btn-link,html body.template-account-orders .account-orders-sidebar:not(#z0) .account-logout-link{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px}
 html body.template-account-orders .account-orders-sidebar:not(#z0) .account-info-line{color:#2b2916}
+/* Leitura (30/11): títulos com linhas equilibradas, parágrafos sem palavra sozinha na última linha, preços sempre inteiros */
+html body :is(h1,h2,h3,h4,.product-item-name,.js-item-name):not(#z0){text-wrap:balance}
+html body :is(p,li,.accordion-item-body,.product-item-installments):not(#z0){text-wrap:pretty}
+html body :is(.product-item-price,.product-item-price-compare,.js-price-display,.js-compare-price-display,.price-compare,.product-price-display,.cml-fgb b,.js-cart-total,.js-total,.js-subtotal-price,.c2-rk em,.cmc-p):not(#z0){white-space:nowrap}
