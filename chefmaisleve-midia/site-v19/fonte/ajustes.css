@@ -445,7 +445,7 @@ html body .c3-prt:not(#z0){margin-left:-16px!important;clip-path:inset(0 0 0 16p
 html body .c3-prt:not(#z0)>span{white-space:nowrap}
 html body .c3-prt:not(#z0)>span::before{content:"·"!important;display:inline-block;width:16px;margin:0!important;padding:0!important;text-align:center}
 /* Sacola: botões de mais e menos com área de toque de 44px */
-html body :is(.js-cart-quantity-minus,.js-cart-quantity-plus):not(#z0){min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+html body :is(.js-cart-quantity-minus,.js-cart-quantity-plus):not(#z0){min-height:44px}
 /* Conforto (30/11) */
 /* quem pede menos movimento no celular ou no computador não vê animações nem deslizes */
 @media (prefers-reduced-motion:reduce){html body *:not(#z0),html body *:not(#z0)::before,html body *:not(#z0)::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
@@ -458,5 +458,3 @@ html body :is(.product-item-price,.js-price-display,.js-compare-price-display,.c
 /* toque no celular sem o quadrado azul do navegador; texto selecionado na cor da marca */
 html body :is(a,button,[role=button],summary):not(#z0){-webkit-tap-highlight-color:rgba(86,82,41,.12)}
 html body ::selection{background:#dfae58;color:#2b2916}
-/* sugestões da sacola: o botão "Adicionar ao carrinho" fica numa linha só */
-html body.template-cart button.mi-border-none:not(#z0){white-space:nowrap}

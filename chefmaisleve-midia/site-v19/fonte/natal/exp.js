@@ -130,7 +130,7 @@
     while ((n = w.nextNode())) { v = n.nodeValue; t = v; for (var i = 0; i < SQ.length; i++) t = t.replace(SQ[i][0], SQ[i][1]); if (t !== v) n.nodeValue = t; } }
   /* Acessível (30/11): leitor de tela e teclado do celular entendem cada campo e botão */
   function acessivel(){
-    if (/template-home/.test(D.body.className) && !D.querySelector("h1")) { var h = D.createElement("h1"); h.className = "cml-sr"; h.textContent = "Chef Mais Leve: chás e snacks artesanais, feitos à mão em Santa Catarina"; D.body.insertBefore(h, D.body.firstChild); }
+    var h0 = D.querySelector("h1"); if (/template-home/.test(D.body.className) && h0 && !h0.classList.contains("cml-sr") && !h0.offsetWidth) { h0.parentNode.removeChild(h0); h0 = null; } if (/template-home/.test(D.body.className) && !h0) { var h = D.createElement("h1"); h.className = "cml-sr"; h.textContent = "Chef Mais Leve: chás e snacks artesanais, feitos à mão em Santa Catarina"; D.body.insertBefore(h, D.body.firstChild); }
     [].forEach.call(D.querySelectorAll("input:not([type=hidden]):not([type=submit]):not([aria-label]),textarea:not([aria-label])"), function(i){
       if (i.name === "site") { i.setAttribute("tabindex", "-1"); i.setAttribute("aria-hidden", "true"); i.setAttribute("aria-label", "Não preencha"); return; }
       if (/quantity/.test(i.name)) { i.setAttribute("inputmode", "numeric"); i.setAttribute("aria-label", "Quantidade"); return; }
