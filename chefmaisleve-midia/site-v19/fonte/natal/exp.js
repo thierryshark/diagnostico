@@ -128,10 +128,24 @@
   var SQ_T = /\d|R\$/, SQ = [[/R\$[ \t]+(?=\d)/g, "R$ "], [/(\d)[ \t]*([x×])[ \t]*(?=\d)/g, "$1 $2 "], [/(\d)[ \t]+(g|kg|mg|ml|L|litros?|cm|mm|m|h|horas?|min|minutos|dias|xícaras?|fatias?|roscas?|unidades?|itens|item|sachês?|%|°C|vezes|parcelas)(?=[\s.,;:!?)\/]|$)/g, "$1 $2"], [/(\d)[ \t]+(?=x[ \t]sem juros)/g, "$1"], [/\b(até|de|por|em|a partir de)[ \t]+(?=R\$|\d)/g, "$1 "]];
   function semQuebra(){ var w = D.createTreeWalker(D.body, 4, { acceptNode: function(n){ var p = n.parentNode; if (!p || /^(SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|CODE)$/.test(p.nodeName) || p.isContentEditable) return 2; return SQ_T.test(n.nodeValue) ? 1 : 3; } }), n, v, t;
     while ((n = w.nextNode())) { v = n.nodeValue; t = v; for (var i = 0; i < SQ.length; i++) t = t.replace(SQ[i][0], SQ[i][1]); if (t !== v) n.nodeValue = t; } }
+  /* Acessível (30/11): leitor de tela e teclado do celular entendem cada campo e botão */
+  function acessivel(){
+    if (/template-home/.test(D.body.className) && !D.querySelector("h1")) { var h = D.createElement("h1"); h.className = "cml-sr"; h.textContent = "Chef Mais Leve: chás e snacks artesanais, feitos à mão em Santa Catarina"; D.body.insertBefore(h, D.body.firstChild); }
+    [].forEach.call(D.querySelectorAll("input:not([type=hidden]):not([type=submit]):not([aria-label]),textarea:not([aria-label])"), function(i){
+      if (i.name === "site") { i.setAttribute("tabindex", "-1"); i.setAttribute("aria-hidden", "true"); i.setAttribute("aria-label", "Não preencha"); return; }
+      if (/quantity/.test(i.name)) { i.setAttribute("inputmode", "numeric"); i.setAttribute("aria-label", "Quantidade"); return; }
+      if (/zipcode|cep|postal/i.test(i.name + i.id + i.className)) { i.setAttribute("inputmode", "numeric"); i.setAttribute("autocomplete", "postal-code"); }
+      if (i.name === "coupon_code") i.setAttribute("aria-label", "Cupom de desconto");
+      else if (!(i.labels && i.labels.length) && i.placeholder) i.setAttribute("aria-label", i.placeholder.replace(/^ex\.:\s*/, ""));
+    });
+    [].forEach.call(D.querySelectorAll("button[class*=arrow-circle-left]:not([aria-label])"), function(b){ b.setAttribute("aria-label", "Anterior"); });
+    [].forEach.call(D.querySelectorAll("button[class*=arrow-circle-right]:not([aria-label])"), function(b){ b.setAttribute("aria-label", "Próximo"); });
+    [].forEach.call(D.querySelectorAll(".adbar-item a:not([aria-label])"), function(a){ var t = a.textContent.replace(/\s+/g, " ").trim(); if (t) a.setAttribute("aria-label", t); });
+  }
   /* Rodapé: CNPJ formatado na linha de direitos */
   function rodape(){ [].forEach.call(D.querySelectorAll(".footer-copyright"), function(e){ var n = e.firstChild; if (n && n.nodeType === 3 && n.nodeValue.indexOf("61728220000120") > -1) n.nodeValue = n.nodeValue.replace(/ - 61728220000120 - /, " · CNPJ 61.728.220/0001-20 · "); }); }
   /* Página de erro: título amigável no lugar de "Erro - 404" */
   function erro404(){ [].forEach.call(D.querySelectorAll("h1"), function(h){ var n = h.firstChild; if (n && n.nodeType === 3 && /^\s*Erro\s*-\s*404\s*$/.test(n.nodeValue)) n.nodeValue = "Página não encontrada"; }); }
-  function ini(){ erro404(); cadastro(); idle(rodape); busca(); idle(ugc); idle(sacola); if (D.getElementById("single-product")) { ordena(); var n = 0, iv = setInterval(function(){ ordena(); freteGratis(); if (++n > 15) clearInterval(iv); }, 500); } idle(function(){ notas(); semQuebra(); if (W.MutationObserver) { var tn = 0; new MutationObserver(function(){ if (tn) return; tn = setTimeout(function(){ tn = 0; notas(); semQuebra(); }, 400); }).observe(D.body, { childList: true, subtree: true }); } }); }
+  function ini(){ erro404(); cadastro(); idle(rodape); busca(); idle(ugc); idle(sacola); if (D.getElementById("single-product")) { ordena(); var n = 0, iv = setInterval(function(){ ordena(); freteGratis(); if (++n > 15) clearInterval(iv); }, 500); } idle(function(){ notas(); semQuebra(); acessivel(); if (W.MutationObserver) { var tn = 0; new MutationObserver(function(){ if (tn) return; tn = setTimeout(function(){ tn = 0; notas(); semQuebra(); acessivel(); }, 400); }).observe(D.body, { childList: true, subtree: true }); } }); }
   if (D.readyState === "loading") D.addEventListener("DOMContentLoaded", ini); else ini();
 })();

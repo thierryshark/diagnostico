@@ -430,3 +430,13 @@ html body.template-account-orders .account-orders-sidebar:not(#z0) .account-info
 html body :is(h1,h2,h3,h4,.product-item-name,.js-item-name):not(#z0){text-wrap:balance}
 html body :is(p,li,.accordion-item-body,.product-item-installments):not(#z0){text-wrap:pretty}
 html body :is(.product-item-price,.product-item-price-compare,.js-price-display,.js-compare-price-display,.price-compare,.product-price-display,.cml-fgb b,.js-cart-total,.js-total,.js-subtotal-price,.c2-rk em,.cmc-p):not(#z0){white-space:nowrap}
+/* Cantos (30/11): um padrão só, 10px, em tudo que ainda estava mais redondo (cards, galeria, rodapé, ranking, atalhos, carrossel, depoimentos) */
+html:root:not(#z0){--ds-r-sm:10px;--ds-r-md:10px;--ds-r-lg:10px}
+html body :is(.js-product-item-private.product-item,.js-product-item-image-container-private,.js-product-slide,.js-product-slide-img,.product-slider-image,.page-header-title-row,.footer-main-info,.c7-fm,.footer-newsletter-container,.js-price-container,.cml-shb,section.dq,.ri,a.cc,div.cc,div.cv,.js-slideshow.swiper-container,aside.cml-rkp,a.best,a.cml-hl-c,.cml-nc-w,.cml-nc-q,.mi-flex.mi-flex-col,.faq-list,.product-shipping-wrapper,.cml-f-cards li,.cml-f-row>div,.cml-prep li,.cml-f-exp,.cml-f-exp figure,.cml-rev,.cml-f-pill):not(#z0):not(#z1){border-radius:10px!important}
+html body #ns-section-main_product .js-price-container:not(#z0):not(#z1){border-radius:10px 10px 0 0!important}
+html body #ns-section-main_product #TA_container+div:not(#z0):not(#z1){border-radius:0 0 10px 10px!important}
+/* Toque (30/11): ícones do topo, "Ver todos" e botões pequenos com área de 44px, sem mudar o desenho */
+html body :is(.js-search-trigger.search-trigger,.js-modal-open-private.header-icon,.js-modal-open-private.header-utility,a.header-icon):not(#z0){min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+html body :is(a.all,a.cx26-cb,button.cml-esp):not(#z0){min-height:44px;display:inline-flex;align-items:center}
+@media(max-width:767px){html body .c7-fc a:not(#z0){display:flex;align-items:center;min-height:44px}}
+.cml-sr{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
