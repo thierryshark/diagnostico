@@ -440,3 +440,23 @@ html body :is(.js-search-trigger.search-trigger,.js-modal-open-private.header-ic
 html body :is(a.all,a.cx26-cb,button.cml-esp):not(#z0){min-height:44px;display:inline-flex;align-items:center}
 @media(max-width:767px){html body .c7-fc a:not(#z0){display:flex;align-items:center;min-height:44px}}
 .cml-sr{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
+/* Nota e vendidos (30/11): cada informação inteira; quando passa para a linha de baixo, a linha não começa com um ponto solto */
+html body .c3-prt:not(#z0){margin-left:-16px!important;clip-path:inset(0 0 0 16px);row-gap:2px;column-gap:0}
+html body .c3-prt:not(#z0)>span{white-space:nowrap}
+html body .c3-prt:not(#z0)>span::before{content:"·"!important;display:inline-block;width:16px;margin:0!important;padding:0!important;text-align:center}
+/* Sacola: botões de mais e menos com área de toque de 44px */
+html body :is(.js-cart-quantity-minus,.js-cart-quantity-plus):not(#z0){min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+/* Conforto (30/11) */
+/* quem pede menos movimento no celular ou no computador não vê animações nem deslizes */
+@media (prefers-reduced-motion:reduce){html body *:not(#z0),html body *:not(#z0)::before,html body *:not(#z0)::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+/* no iPhone, campo com letra menor que 16px faz a tela dar zoom sozinha ao tocar: todos os campos ficam com 16px no celular */
+@media(max-width:767px){html body :is(input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]),select,textarea):not(#z0){font-size:16px!important}}
+/* links dentro de textos e respostas sempre sublinhados: dá para ver que é clicável sem depender da cor */
+html body :is(.accordion-item-body,.user-content,.cml-pd,.product-description) a:not(.btn):not(#z0){text-decoration:underline;text-underline-offset:3px}
+/* números de preço alinhados, sem "pular" quando muda a quantidade */
+html body :is(.product-item-price,.js-price-display,.js-compare-price-display,.cmle-p,.cmle-tot b,.js-cart-total,.js-subtotal-price):not(#z0){font-variant-numeric:tabular-nums}
+/* toque no celular sem o quadrado azul do navegador; texto selecionado na cor da marca */
+html body :is(a,button,[role=button],summary):not(#z0){-webkit-tap-highlight-color:rgba(86,82,41,.12)}
+html body ::selection{background:#dfae58;color:#2b2916}
+/* sugestões da sacola: o botão "Adicionar ao carrinho" fica numa linha só */
+html body.template-cart button.mi-border-none:not(#z0){white-space:nowrap}
