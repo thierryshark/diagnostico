@@ -44,3 +44,12 @@
 39. Correção (pedido do Thierry): na página do produto, o rascunho reposicionava frete, prazo, avaliações e vantagens a cada meio segundo, brigando com outro bloco do site. Isso fazia a página andar ao carregar e piscar ao abrir o CEP. Agora a ordem só é ajustada se estiver errada e nunca enquanto a pessoa digita.
 40. Kit Ternura: "O que vem na caixa" corrigido para Laranja Chocoleve 5 fatias, e saiu a aba repetida "O que vem no kit" da descrição (a lista completa fica só no bloco da caixa).
 41. Linguagem: "cozinha" virou "produção" no site (home, Instagram, prova social, página de presentes, linha Chocoleve, ficha "Quem faz" dos produtos, combo de chás mistos).
+42. Home: as perguntas frequentes abrem todas fechadas (a primeira não vem mais aberta).
+43. Menu "Seu espaço" (computador): o atalho "Encontre o seu chá" perdeu a foto larga e virou um cartão discreto só em texto, à direita das colunas.
+44. Menu "Seu espaço": "Encontre seu chá" não aparece mais duas vezes (fica só no cartão).
+45. Minha conta: a página seguia o visual escuro da Black, com títulos invisíveis ("Seus pedidos" aparecia só "pedidos") e cartões pretos. Agora usa a paleta clara do site, com títulos completos e sobretítulos legíveis.
+46. Minha conta: botões e abas com cantos de 10px (antes em cápsula) e letra mínima de 14px.
+47. Minha conta: o aviso de "nenhum pedido" aparecia duas vezes, com dois botões; agora uma vez só.
+48. Página de erro: título "Página não encontrada" no lugar de "Erro - 404".
+49. Presentes corporativos: o espaço vazio entre o nome do kit e a descrição sumiu; o texto fica junto do título.
+50. Natal Feliz: "cozinha" virou "produção" nos três trechos da descrição.
