@@ -270,6 +270,7 @@
   "cml-cb1-nt"
  ],
  "seletoresMortos": [
+  "#cml-se.cml-se-sideimg",
   "htmlbody#ns-section-main_product.product-columns>*:not(.js-product-images):not(#g1)",
   ".cml-pd>div:has(>video)",
   ".cml-pd:has(>div>video)",
