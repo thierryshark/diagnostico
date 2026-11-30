@@ -280,6 +280,8 @@
   "button[data-cml-cb1=go]:after",
   "htmlbody.cml-shb:not(#a1):not(#a2)",
   "htmlbody.cx11-strip:not(#a1):not(#a2):not(#a3)",
-  "htmlbody.cx11-stripdiv:not(#a1):not(#a2):not(#a3)"
+  "htmlbody.cx11-stripdiv:not(#a1):not(#a2):not(#a3)",
+  "htmlbody.cmle:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8)",
+  ".cmle-inc"
  ]
 }
