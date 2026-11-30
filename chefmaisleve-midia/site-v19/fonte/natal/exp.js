@@ -109,6 +109,8 @@
   /* Avaliações: nota com vírgula (5,0) e "Adicionar avaliação" como botão de contorno, para ficar um só botão cheio na tela */
   function notas(){
     [].forEach.call(D.querySelectorAll('[class*="mi-"] strong, [class*="mi-"] span'), function(e){ var n = e.firstChild; if (e.children.length || !n || n.nodeType !== 3 || n !== e.lastChild) return; if (/^\s*\d\.\d\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace(".", ","); });
+    /* Kits corporativos: sem avaliações, o espaço vazio da nota some e a descrição sobe para perto do título */
+    [].forEach.call(D.querySelectorAll('.js-product-item-private .ec-e'), function(e){ var c = e.closest(".js-product-item-private"), sl = c && c.querySelector('[data-slot="product_after_title"]'); if (sl && !sl.textContent.trim()) sl.classList.add("cml-sl0"); else if (sl) sl.classList.remove("cml-sl0"); });
     [].forEach.call(D.querySelectorAll('[class*="mi-"] button:not(.cml-rv-add)'), function(b){ if (/Adicionar avalia/.test(b.textContent)) b.classList.add("cml-rv-add"); else if (/Adicionar ao carrinho/.test(b.textContent)) b.classList.add("cml-rv-add", "cml-mi-cart"); });
   }
   /* Cadastro: exemplo de nome brasileiro no campo (o tema traz "Maria Perez") */
