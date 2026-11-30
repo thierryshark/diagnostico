@@ -125,7 +125,7 @@
     ul.innerHTML = "<li><b>Cashback em toda compra</b>Uma parte volta para usar na próxima.</li><li><b>Pedidos num só lugar</b>Acompanhe cada etapa até chegar.</li><li><b>Compra mais rápida</b>Seus dados ficam salvos.</li>";
     f.parentNode.insertBefore(ul, f); }
   /* Sem quebra (30/11): preço, medida e quantidade nunca ficam partidos em duas linhas ("R$ 59,90", "20 × 25 cm", "40 g", "4 fatias") */
-  var SQ_T = /\d|R\$/, SQ = [[/R\$[ \t]+(?=\d)/g, "R$ "], [/(\d)[ \t]*([x×])[ \t]*(?=\d)/g, "$1 $2 "], [/(\d)[ \t]+(g|kg|mg|ml|L|litros?|cm|mm|m|h|horas?|min|minutos|dias|xícaras?|fatias?|roscas?|unidades?|itens|item|sachês?|%|°C|vezes|parcelas)(?=[\s.,;:!?)\/]|$)/g, "$1 $2"], [/(\d)[ \t]+(?=x[ \t]sem juros)/g, "$1"], [/\b(até|de|por|em|a partir de)[ \t]+(?=R\$|\d)/g, "$1 "]];
+  var SQ_T = /\d|R\$/, SQ = [[/R\$[ \t]*(?=\d)/g, "R$ "], [/(\d)[ \t]*([x×])[ \t]*(?=\d)/g, "$1 $2 "], [/(\d)[ \t]+(g|kg|mg|ml|L|litros?|cm|mm|m|h|horas?|min|minutos|dias|xícaras?|fatias?|roscas?|unidades?|itens|item|sachês?|%|°C|vezes|parcelas)(?=[\s.,;:!?)\/]|$)/g, "$1 $2"], [/(\d)[ \t]+(?=x[ \t]sem juros)/g, "$1"], [/\b(até|de|por|em|a partir de)[ \t]+(?=R\$|\d)/g, "$1 "]];
   function semQuebra(){ var w = D.createTreeWalker(D.body, 4, { acceptNode: function(n){ var p = n.parentNode; if (!p || /^(SCRIPT|STYLE|TEXTAREA|INPUT|NOSCRIPT|CODE)$/.test(p.nodeName) || p.isContentEditable) return 2; return SQ_T.test(n.nodeValue) ? 1 : 3; } }), n, v, t;
     while ((n = w.nextNode())) { v = n.nodeValue; t = v; for (var i = 0; i < SQ.length; i++) t = t.replace(SQ[i][0], SQ[i][1]); if (t !== v) n.nodeValue = t; } }
   /* Acessível (30/11): leitor de tela e teclado do celular entendem cada campo e botão */
