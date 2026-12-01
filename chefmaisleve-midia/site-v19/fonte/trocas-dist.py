@@ -186,3 +186,6 @@ for a,b in CSS9:
     if c!=1: sys.exit('trocas-dist CSS9: achei %d: %s'%(c,a[:60]))
     s=s.replace(a,b)
 open('site.css','w').write(s); print('preco ok')
+
+# Contraste (PageSpeed): nota do ranking da home em ambar um pouco mais escuro, para passar de 4,5:1 sobre o papel.
+s=open('site.css').read(); s+="html body .c2-rk .rc .cml-avr{color:#8f4d10!important}"; open('site.css','w').write(s); print('contraste ok')
