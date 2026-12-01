@@ -34,6 +34,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 01/12: menu nativo "Monte seu presente" (principal e Seu espaço) agora leva ao montador /monte-seu-presente/#cml-mt (feito no painel, já no ar).
 - [ ] 01/12: v41 (links do Monte seu presente no código, sacola e carrinho do celular: fotos, quantidade, entrega, Complete o seu pedido, combo, bolinha do cashback): aguardando OK. Rascunho 15020467.
 - [ ] 01/12: v41 inclui também o brinde do Cashing (chaleira acima de R$ 599): cores da Chef, sem botão flutuante no celular, linha na sacola e no carrinho.
+- [ ] 01/12: v41 inclui também os cartões da sacola e do carrinho resumidos (frete, brinde, cashback, Pix) com botões do mesmo tamanho (96x44, oliva).
 - [ ] Investigar: no carrinho (/comprar/) o final do pack.js não chega a rodar (algo no meio do pacote para a execução). O brinde foi posto no começo do pacote para não depender disso.
 - [ ] Atenção: com a troca de endereço para /monte-seu-presente/, os códigos que testam /presentes-de-natal/ (frete por região, passos, #cml-natal) não rodam mais nessa página. Revisar se algo da página de Natal deixou de funcionar.
 - [ ] Limpeza: o custom_css do cabeçalho ainda tem estilo antigo do menu do celular (botões com borda), hoje anulado pelo site.css. Tirar numa próxima versão.
