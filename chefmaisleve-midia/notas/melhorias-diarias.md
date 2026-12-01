@@ -1,24 +1,72 @@
-# Melhoria diária do site (fila)
+# Melhoria diária do site, por blocos da jornada (atualizado 01/12/2026)
 
-Regra: uma melhoria por dia, feita no rascunho "próximo" (nunca no tema publicado, nunca um 4º tema),
-conferida no computador e no celular, e só publicada depois do OK do Thierry.
-Ao terminar um item, marque [x] com a data e o rascunho, e acrescente itens novos que encontrar.
+## Como funciona
+- O trabalho anda por BLOCOS da jornada do cliente, não por detalhes soltos. Cada bloco é uma etapa inteira
+  (entrada, descoberta, decisão, carrinho, confiança, recompra) e é fechado de ponta a ponta antes de passar ao próximo.
+- Cada dia avança uma parte relevante do bloco atual, feita no rascunho "próximo", conferida no computador e no celular,
+  e só vai ao ar com o OK do Thierry.
+- Método: antes de mexer, olhar o número da etapa (funil do VisitsOverviewDaily por dispositivo) e a causa provável
+  (chef-conversao: clareza em 3 segundos, prova, preço e frete, botão, dúvidas que travam, atrito).
+  Depois de publicar, comparar 14 dias antes e 14 dias depois, no mesmo dia da semana (avisar quando a data de campanha contamina a comparação).
+- Público: maioria 35+, muita gente mais velha. Regra de escrita e visual: letra grande (16 px no texto do celular),
+  palavras simples, ícone sempre com texto ao lado, nada escondido atrás de gesto, informação curta e suficiente.
+  Sem pop-up que cubra a tela. Responder a objeção antes de ela aparecer.
+
+## Erros reportados pelo Thierry
+Todo erro que o Thierry contar entra aqui com data e onde aconteceu.
+EMERGENTE (impede compra, preço errado, página quebrada, informação falsa no ar): corrigir na hora, no mesmo dia, e avisar.
+Os demais entram no bloco correspondente e são corrigidos na ordem.
+- (nenhum registrado ainda)
 
 ## Dados de partida (30 dias até 01/12/2026, inclui a Black)
-Celular: 1.544 visitas em produto, 456 adicionaram ao carrinho (30%), 268 iniciaram o checkout (59% de quem pôs no carrinho), 216 chegaram ao frete, 141 ao pagamento.
-Computador: 516 em produto, 128 no carrinho (25%), 76 no checkout, 96 no frete, 48 no pagamento.
-Maior perda: do carrinho para o checkout no celular (4 em cada 10 desistem) e do produto para o carrinho.
+Celular: 1.544 em produto > 456 no carrinho (30%) > 268 começaram a finalizar (59% de quem pôs no carrinho) > 216 no frete > 141 no pagamento.
+Computador: 516 em produto > 128 no carrinho (25%) > 76 começaram a finalizar > 48 no pagamento.
+Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para finalizar no celular (4 em 10 desistem).
 
-## Fila (prioridade de cima para baixo)
-- [ ] Rascunho v38 (cabeçalho fosco e Clube Chef em vidro) aguardando OK do Thierry para publicar.
-- [ ] Carrinho no celular: medir e reduzir o atrito entre "adicionar" e "iniciar compra" (frete visível antes, faixa "faltam R$ X para frete grátis" com a região, botão de finalizar sempre visível, sem pop-up por cima, prazos de Natal no carrinho).
-- [ ] Página de produto: botão de compra no alcance do polegar no celular, prova social perto do botão (nota 5,0 e número de avaliações reais), rendimento traduzido em xícaras, prazo de entrega por região perto do preço.
-- [ ] Imagem do botão de cashback do Cashing (1,8 MB, baixada em todas as páginas): trocar pela versão leve site-v19/img/moeda-cashback-400.webp em Cashing > Pós-venda > Cashback > Personalizar > Botão flutuante.
-- [ ] Classe antiga "cml-blk" (nome da Black) é a base do visual atual: renomear e apagar as poucas regras escuras que sobraram.
-- [ ] Pacote pesado (pack.js cerca de 715 KB, site.css cerca de 590 KB): enxugar o que não é usado (lista "O que ficou para depois" no fonte/LEIA.md).
-- [ ] Fotos que ainda passam pelo redimensionador do Supabase (Instagram antigo e cartão Chocoleve): trocar por arquivos fixos em site-v19/img/.
-- [ ] Página Linha Verão: trocar "nossa cozinha" por "nossa produção" (no tema, rascunho).
-- [ ] Linha Verão no menu principal e redirecionamento de /presentes-de-natal/: aguardando decisão do Thierry.
-- [ ] Conferir o aviso "É um presente de Natal?" ao iniciar a compra (carrinho de teste, esvaziar depois).
-- [ ] Repositório público com cerca de 11 MB de node_modules em site-v19/fonte: tirar do repositório.
-- [ ] Velocidade: rodar PageSpeed (celular) na home, num produto e numa categoria; anotar a nota e atacar o pior item.
+## Blocos (ordem de prioridade)
+
+### Bloco 0. Pendentes de publicação e decisão
+- [ ] v38 (cabeçalho fosco e Clube Chef em vidro): aguardando OK.
+- [ ] Linha Verão no menu e redirecionamento de /presentes-de-natal/: aguardando decisão.
+
+### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
+- [ ] "Em 10 segundos" logo abaixo do preço: para que momento é, sabor, quanto rende (em xícaras), preço por xícara, tem ou não cafeína. Ícone com texto, uma linha cada.
+- [ ] Dúvidas rápidas que derrubam objeção, por tipo de produto (chá misto, chá na fruta, Chocoleve, granola, kit): "é saquinho ou erva solta?", "como preparo?" (3 passos com desenho), "quanto rende?", "tem açúcar ou cafeína?", "gestante e quem toma remédio", "quanto tempo chega na minha região?", "e se eu não gostar?" (troca), "serve de presente?". Curto, aberto por padrão só o essencial.
+- [ ] Prova social perto do botão: nota e número de avaliações reais do produto, e "X pedidos" só com dado real.
+- [ ] Botão de compra no alcance do polegar no celular (barra fixa embaixo com preço e "Adicionar"), sem cobrir informação.
+- [ ] Prazo de entrega e frete grátis por região perto do preço, com os prazos de Natal enquanto durar a campanha.
+- [ ] Ajuda humana: "Ficou com dúvida? Fale com a gente" (WhatsApp) perto do botão, discreto.
+
+### Bloco 2. Carrinho (4 em 10 desistem no celular)
+- [ ] Frete e prazo visíveis antes de finalizar; faixa "faltam R$ X para frete grátis em <região>".
+- [ ] Botão "Finalizar compra" sempre visível no celular; nada por cima dele.
+- [ ] Sugestão de complemento (no máximo uma) que faça sentido: chá + laranjinha, xícara, cartão para presente.
+- [ ] Segurança em uma linha: Pix com 5% de desconto, até 5x, troca garantida, nota 5,0 no Google.
+- [ ] Conferir o aviso "É um presente de Natal?" (carrinho de teste, esvaziar depois).
+
+### Bloco 3. Descoberta: categorias, busca e "Encontre seu chá"
+- [ ] Cartão de produto com a informação que decide: momento do dia, sabor e rendimento, sem poluir.
+- [ ] Caminhos por necessidade para quem não conhece chá: "para dormir melhor", "para o dia a dia", "para presentear", "sem cafeína" (sem promessa de saúde).
+- [ ] "Encontre seu chá" oferecido em mais pontos (categoria de chás, produto, carrinho vazio).
+- [ ] Busca sem resultado nunca em página vazia: sugerir os mais pedidos.
+
+### Bloco 4. Entrada: home e banners
+- [ ] Entender em 3 segundos o que a Chef vende e para quem; atalhos grandes por momento e por presente.
+- [ ] Mais pontos de contato para compra: cada bloco da home termina num botão claro para um produto ou categoria.
+
+### Bloco 5. Confiança e contato
+- [ ] Quem somos curto (família, produção em Santa Catarina, feito à mão) visível nas páginas de decisão.
+- [ ] Captação de contato sem pop-up agressivo (faixa ou bloco no rodapé e no carrinho vazio).
+- [ ] Política de troca e prazos explicados em linguagem simples.
+
+### Bloco 6. Velocidade e saúde técnica (entra em todo bloco quando atrapalhar)
+- [ ] PageSpeed (celular) da home, de um produto e de uma categoria: nota e pior item.
+- [ ] Imagem do botão de cashback do Cashing (1,8 MB em todas as páginas): trocar pela versão leve site-v19/img/moeda-cashback-400.webp.
+- [ ] Enxugar o pacote (pack.js cerca de 715 KB, site.css cerca de 590 KB) com a lista do fonte/LEIA.md.
+- [ ] Classe antiga "cml-blk" (nome da Black) renomeada e regras escuras que sobraram apagadas.
+- [ ] Fotos que passam pelo redimensionador do Supabase trocadas por arquivos fixos.
+- [ ] Página Linha Verão: "nossa cozinha" para "nossa produção".
+- [ ] Tirar do repositório público os cerca de 11 MB de node_modules em site-v19/fonte.
+
+### Bloco 7. Recompra (depois que os anteriores estiverem fechados)
+- [ ] Página da conta e e-mails pós-compra levando à recompra do mesmo produto.
