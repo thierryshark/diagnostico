@@ -221,3 +221,13 @@ for a,b in JS10:
     if c!=1: sys.exit('trocas-dist JS10: achei %d: %s'%(c,a[:60]))
     s=s.replace(a,b)
 open('pack.js','w').write(s); print('contraste2 ok')
+
+# Coluna do produto: escondida com visibility (e nao so opacity) enquanto o pacote monta; com opacity os movimentos ainda contavam como salto no PageSpeed.
+CSS11=[("@keyframes cmlpp{to{opacity:1}}","@keyframes cmlpp{to{opacity:1;visibility:visible}}"),
+ ("html.cml-blk:not(.cml-pp) body.template-product #single-product .js-product-info{opacity:0;animation:cmlpp .2s 3s forwards}","html.cml-blk:not(.cml-pp) body.template-product #single-product .js-product-info{opacity:0;visibility:hidden;animation:cmlpp .2s 3s forwards}")]
+s=open('site.css').read()
+for a,b in CSS11:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS11: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('site.css','w').write(s); print('visibility ok')
