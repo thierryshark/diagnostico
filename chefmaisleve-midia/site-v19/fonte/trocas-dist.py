@@ -231,3 +231,10 @@ for a,b in CSS11:
     if c!=1: sys.exit('trocas-dist CSS11: achei %d: %s'%(c,a[:60]))
     s=s.replace(a,b)
 open('site.css','w').write(s); print('visibility ok')
+
+# Acessibilidade: barra de compra flutuante com nomes nos botoes de quantidade e no campo.
+a='<div class="q"><button type="button" data-d="-1">&minus;</button><input readonly value="1"><button type="button" data-d="1">+</button></div>'
+b='<div class="q"><button type="button" data-d="-1" aria-label="Diminuir quantidade">&minus;</button><input readonly value="1" aria-label="Quantidade"><button type="button" data-d="1" aria-label="Aumentar quantidade">+</button></div>'
+s=open('pack.js').read(); c=s.count(a)
+if c!=1: sys.exit('trocas-dist bar: achei %d'%c)
+open('pack.js','w').write(s.replace(a,b)); print('bar ok')
