@@ -26,7 +26,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 ## Blocos (ordem de prioridade)
 
 ### Bloco 0. Pendentes de publicação e decisão
-- [ ] v38 (cabeçalho fosco e Clube Chef em vidro): aguardando OK.
+- [x] 01/12: v38 (cabeçalho fosco e Clube Chef em vidro) no ar, conferido no site publicado.
 - [ ] Linha Verão no menu e redirecionamento de /presentes-de-natal/: aguardando decisão.
 
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
