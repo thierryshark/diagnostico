@@ -19,11 +19,11 @@ var P={
 };
 var PLANS={
  mensal:{h:"clube-chef-assinatura-mensal-7ohxt",pid:380301333,name:"Mensal",price:149.90,unit:"/mês",tag:"Sem fidelidade",var:1,
-  lines:["Uma caixa a cada 30 dias","Cobrança automática no cartão","Pause ou cancele quando quiser","Frete grátis"]},
+  L:[["1 caixa a cada 30 dias"],["Caixa Chefinha completa: chá misto 40g, infusão, snack, brinde e Caderno do Ritual"],["Cobrança automática no cartão"],["Sem fidelidade: pause ou cancele quando quiser",1],["Frete grátis"]]},
  anual:{h:"clube-chef-plano-anual-12-caixas-bdywg",pid:380301469,name:"Anual",price:1558.80,per:129.90,unit:"/caixa",tag:"Melhor escolha",var:1,
-  lines:["12 caixas, uma por mês","Infusor Inox de boas-vindas","Preço congelado por 12 meses","Até 5x sem juros · frete grátis"]},
+  L:[["12 caixas, uma por mês"],["Caixa Chefinha completa: chá misto 40g, infusão, snack, brinde e Caderno do Ritual"],["Infusor Inox de boas-vindas",1],["Preço congelado por 12 meses",1],["R$ 240 a menos que 12 meses no mensal",1],["Frete grátis"]]},
  presente:{h:"clube-chef-presente-3-meses-a8hg9",pid:380299098,name:"Presente 3 meses",price:429.00,per:143.00,unit:"",tag:"Para presentear",var:0,
-  lines:["3 caixas, uma por mês","Cartão com a sua mensagem","Pagamento único em até 5x","Frete grátis para quem recebe"]}
+  L:[["3 caixas, uma por mês, para quem você escolher"],["Caixa Chefinha completa: chá misto 40g, infusão, snack, brinde e Caderno do Ritual"],["Cartão com a sua mensagem na 1ª caixa",1],["Quem recebe não paga nada",1],["Frete grátis"]]}
 };
 /* 3 passos: o cliente conta quem e, a gente escolhe os produtos. Os valores batem com as variacoes Paladar, Momento e Snack dos produtos. */
 var PAL=[
@@ -168,14 +168,22 @@ var PAGE_CSS=[
 '.op span{display:block;font:300 14px/1.5 Poppins,sans-serif;color:#6f6656}',
 '.op .th{aspect-ratio:4/3;border-radius:10px;overflow:hidden;margin:0 0 12px;background:#f6efe9}',
 '.op .th img{width:100%;height:100%;object-fit:cover}',
-'.pl{padding:20px 18px}',
-'.pl .badge{position:absolute;top:-11px;left:16px;background:#dfae58;color:#0b0a08;border-radius:10px;padding:5px 12px;font:600 14px/1.2 Poppins,sans-serif;letter-spacing:.06em;text-transform:uppercase}',
-'.pl .pr{font:700 23px/1.1 Poppins,sans-serif;margin:6px 0 2px;color:#2b2916;white-space:nowrap}',
-'.pl .pr i{font:400 14px/1 Poppins,sans-serif;font-style:normal;color:#6f6656;margin-left:2px}',
-'.pl .ps{font:400 14px/1.4 Poppins,sans-serif;color:#a65a14;margin:0 0 12px;min-height:18px}',
-'.pl ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}',
-'.pl li{display:flex;gap:8px;font:300 14px/1.4 Poppins,sans-serif;color:#4a4636}',
-'.pl li .i{width:16px;height:16px;color:#565229;margin-top:1px}',
+'.pcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}',
+'.pc{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #e8ddd0;border-radius:10px;padding:26px 24px 24px;box-shadow:0 18px 40px -30px rgba(43,41,22,.45)}',
+'.pc.top{border:1.5px solid #dfae58}',
+'.pc .bd{position:absolute;top:-13px;left:24px;background:#dfae58;color:#0b0a08;border-radius:8px;padding:5px 12px;font:600 13px/1.2 Poppins,sans-serif;letter-spacing:.08em;text-transform:uppercase}',
+'.pc .pn{font:500 14px/1.3 Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6f6656;margin:0 0 6px}',
+'.pc .pr{font:700 32px/1.1 Poppins,sans-serif;color:#2b2916;margin:0;white-space:nowrap}',
+'.pc .pr i{font:400 16px/1 Poppins,sans-serif;font-style:normal;color:#6f6656;margin-left:4px}',
+'.pc .ps{font:400 15px/1.4 Poppins,sans-serif;color:#a65a14;margin:6px 0 18px;white-space:nowrap}',
+'.pc ul{list-style:none;margin:0 0 22px;padding:0;flex:1}',
+'.pc li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #efe6db;font:300 15px/1.45 Poppins,sans-serif;color:#4a4636}',
+'.pc li .i{width:18px;height:18px;color:#565229;margin-top:2px}',
+'.pc li.x{font-weight:500;color:#2b2916}',
+'.pc li.x .i{color:#0b0a08;background:#dfae58;border-radius:6px;padding:2px}',
+'.btn.b2{background:#fffaf5;border:1px solid #d9c9b5;box-shadow:none}',
+'.btn.b2:hover{background:#f6efe9}',
+'@media (max-width:900px){.pcs{grid-template-columns:minmax(0,1fr);max-width:480px;margin:0 auto;gap:26px}.pc{padding:24px 20px 20px}}',
 '.note{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;padding:12px 14px;border-radius:10px;background:#e8e9d6;font:300 14px/1.5 Poppins,sans-serif;color:#3f3d24}',
 '.note .i{width:18px;height:18px;color:#565229;margin-top:1px}',
 '.note a{font-weight:500}',
@@ -260,7 +268,7 @@ var PAGE_CSS=[
 /* responsivo */
 '@media(max-width:1000px){.items{grid-template-columns:repeat(3,minmax(0,1fr))}.bld{grid-template-columns:minmax(0,1fr)}.sum{position:relative;top:auto}.o4{grid-template-columns:repeat(2,minmax(0,1fr))}.fam{grid-template-columns:repeat(2,minmax(0,1fr))}}',
 '@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.heroimg{max-width:440px}.cad{grid-template-columns:minmax(0,1fr);gap:32px}.steps{grid-template-columns:minmax(0,1fr)}}',
-'@media(max-width:640px){.hero{padding:40px 0 48px;border-radius:0 0 10px 10px}.hero .cta{flex-direction:column;align-items:stretch;gap:14px;margin:24px 0 20px}.hero .lnk{align-self:center}.sec{padding:56px 0}.sec-h{margin-bottom:28px}.items{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.it{padding:8px 8px 14px;border-radius:10px}.it b{font-size:14px}.it span{font-size:14px}.it:last-child{grid-column:1/-1}.it:last-child .ph{aspect-ratio:2.2/1}.stp{padding:18px 14px;border-radius:10px}.o3{grid-template-columns:minmax(0,1fr)}.o4{gap:10px}.o5{gap:8px}.o5 .op{flex:1 1 100%;display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;align-items:center;padding:12px 40px 12px 12px}.o5 .op .ic{margin:0;grid-row:span 2;width:38px;height:38px}.o5 .op b{grid-column:2}.o5 .op span:not(.ic):not(.ok){grid-column:2}.o5 .op .ok{top:50%;transform:translateY(-50%)}.stp-h{flex-direction:column;align-items:flex-start;gap:6px}.tab{gap:10px;flex-wrap:wrap}.tab .ta{flex:1 1 100%;order:3;text-align:left;margin:0 0 0 46px;white-space:normal}.tab .tc{margin-left:auto}.stp[data-st="done"],.stp[data-st="locked"]{padding:12px 14px}.op{padding:14px 12px}.op .ic{width:38px;height:38px;margin-bottom:10px}.op span{font-size:14px}.snk .op{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;row-gap:2px;align-items:center;padding:12px 40px 12px 12px}.snk .op .ic{margin:0;grid-row:span 2;width:38px;height:38px}.snk .op b,.snk .op span:not(.ic):not(.ok){grid-column:2}.snk .op .ok{top:50%;transform:translateY(-50%)}.snk .op .th{margin:0;aspect-ratio:1/1}.sum{padding:22px 18px;border-radius:10px}.cad-in{padding:22px 18px}.cad-card{transform:none}.fam{gap:10px}.fm{padding:18px 12px}.fm strong{font-size:24px}.q button{padding:16px 16px;font-size:15px}.q .a{padding:0 16px 16px}.fin{padding:52px 0;border-radius:10px 10px 0 0}.heroimg{padding:8px;border-radius:10px}.heroimg img{border-radius:10px}.heroimg figcaption{left:16px;right:16px;bottom:16px;padding:12px 14px}.pl[data-plano=anual]{order:-1;margin-top:10px}.pl[aria-pressed=false] ul{display:none}.pl[aria-pressed=false] .ps{margin:0}}'
+'@media(max-width:640px){.hero{padding:40px 0 48px;border-radius:0 0 10px 10px}.hero .cta{flex-direction:column;align-items:stretch;gap:14px;margin:24px 0 20px}.hero .lnk{align-self:center}.sec{padding:56px 0}.sec-h{margin-bottom:28px}.items{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.it{padding:8px 8px 14px;border-radius:10px}.it b{font-size:14px}.it span{font-size:14px}.it:last-child{grid-column:1/-1}.it:last-child .ph{aspect-ratio:2.2/1}.stp{padding:18px 14px;border-radius:10px}.o3{grid-template-columns:minmax(0,1fr)}.o4{gap:10px}.o5{gap:8px}.o5 .op{flex:1 1 100%;display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;align-items:center;padding:12px 40px 12px 12px}.o5 .op .ic{margin:0;grid-row:span 2;width:38px;height:38px}.o5 .op b{grid-column:2}.o5 .op span:not(.ic):not(.ok){grid-column:2}.o5 .op .ok{top:50%;transform:translateY(-50%)}.stp-h{flex-direction:column;align-items:flex-start;gap:6px}.tab{gap:10px;flex-wrap:wrap}.tab .ta{flex:1 1 100%;order:3;text-align:left;margin:0 0 0 46px;white-space:normal}.tab .tc{margin-left:auto}.stp[data-st="done"],.stp[data-st="locked"]{padding:12px 14px}.op{padding:14px 12px}.op .ic{width:38px;height:38px;margin-bottom:10px}.op span{font-size:14px}.snk .op{display:grid;grid-template-columns:38px minmax(0,1fr);column-gap:12px;row-gap:2px;align-items:center;padding:12px 40px 12px 12px}.snk .op .ic{margin:0;grid-row:span 2;width:38px;height:38px}.snk .op b,.snk .op span:not(.ic):not(.ok){grid-column:2}.snk .op .ok{top:50%;transform:translateY(-50%)}.snk .op .th{margin:0;aspect-ratio:1/1}.sum{padding:22px 18px;border-radius:10px}.cad-in{padding:22px 18px}.cad-card{transform:none}.fam{gap:10px}.fm{padding:18px 12px}.fm strong{font-size:24px}.q button{padding:16px 16px;font-size:15px}.q .a{padding:0 16px 16px}.fin{padding:52px 0;border-radius:10px 10px 0 0}.heroimg{padding:8px;border-radius:10px}.heroimg img{border-radius:10px}.heroimg figcaption{left:16px;right:16px;bottom:16px;padding:12px 14px}}'
 ].join("");
 
 function heroHTML(){
@@ -286,6 +294,11 @@ function itemsHTML(){
  +'<div class="items">'+it.map(function(x){return'<div class="it rv"><div class="ph '+x[1]+'">'+x[0]+'</div><b>'+x[2]+'</b><span>'+x[3]+'</span></div>'}).join("")+'</div>'
  +'<p class="val rv">Pelos preços de tabela da loja, os itens da caixa e a caixa de madeira somam <strong>mais de R$ 200</strong>, fora o brinde e o frete. No Clube, cada caixa sai a partir de <strong>R$ 129,90</strong>.</p>'
  +'</div></section>';
+}
+function plansHTML(){
+ var K=[["anual","Melhor preço",PLANS.anual.per,"/caixa",brl(PLANS.anual.price)+" em até 5x sem juros","Assinar o anual"],["mensal","",PLANS.mensal.price,"/mês","Sem fidelidade","Assinar o mensal"],["presente","Para presentear",PLANS.presente.per,"/caixa",brl(PLANS.presente.price)+" em até 5x sem juros","Dar de presente"]];
+ return '<section class="sec tex paper" id="planos"><div class="wrap"><div class="sec-h rv"><p class="eb">Planos</p><h2 class="h">O que vem em <em>cada plano.</em></h2><p class="lead">Toda caixa traz os mesmos itens. Muda o número de caixas, o preço e os extras marcados em dourado.</p></div>'
+ +'<div class="pcs">'+K.map(function(k){var p=PLANS[k[0]];return'<article class="pc rv'+(k[0]==="anual"?" top":"")+'">'+(k[1]?'<span class="bd">'+k[1]+'</span>':'')+'<p class="pn">'+(k[0]==="presente"?"Presente 3 meses":p.name)+'</p><p class="pr">'+brl(k[2])+'<i>'+k[3]+'</i></p><p class="ps">'+k[4]+'</p><ul>'+p.L.map(function(l){return'<li'+(l[1]?' class="x"':'')+'>'+ico("check")+'<span>'+l[0]+'</span></li>'}).join("")+'</ul><button type="button" class="btn'+(k[0]==="anual"?"":" b2")+'" data-plano="'+k[0]+'" data-pick>'+k[5]+'</button></article>'}).join("")+'</div></div></section>';
 }
 function stepsHTML(){
  var s=[["Conte sobre você","Em três passos: o seu paladar, o seu momento de vida e se prefere snack doce ou salgado."],["A gente escolhe e monta","A Cris e a nossa curadoria escolhem os itens do mês para o seu perfil. A primeira caixa sai em até 3 dias úteis."],["Abra e viva o ritual","Siga o Caderno do Ritual e descubra uma combinação nova de chá e snack todo mês, com frete grátis."]];
@@ -409,7 +422,7 @@ function buy(){
 function bind(){
  SR.addEventListener("click",function(e){
   var t=e.target.closest?e.target.closest("[data-step],[data-plano],[data-pal],[data-mom],[data-snk],[data-buy],[data-go],.q button"):null;if(!t)return;
-  if(t.hasAttribute("data-plano")){S.plano=t.getAttribute("data-plano");S.err="";renderOpts();try{pre().catch(function(){})}catch(x){};ev("pick_plano",{plano:S.plano});return}
+  if(t.hasAttribute("data-plano")){S.plano=t.getAttribute("data-plano");S.err="";renderOpts();try{pre().catch(function(){})}catch(x){};ev("pick_plano",{plano:S.plano});if(t.hasAttribute("data-pick"))scrollTo(S.plano==="presente"?"resumo":"montar");return}
   if(t.hasAttribute("data-step")){if(t.disabled)return;S.open=S.open===t.getAttribute("data-step")?nextOpen():t.getAttribute("data-step");renderOpts();if(S.open)setTimeout(function(){scrollTo("s-"+S.open)},80);return}
   if(t.hasAttribute("data-pal")){S.pal=t.getAttribute("data-pal");try{pre().catch(function(){})}catch(x){};ev("pick_ritual",{ritual:S.pal});advance();return}
   if(t.hasAttribute("data-mom")){S.mom=t.getAttribute("data-mom");ev("pick_ritual",{q:S.mom});advance();return}
@@ -451,7 +464,7 @@ function mountPage(){
  var host=D.createElement("div");host.id="cml-clube";
  first.parentNode.insertBefore(host,first);
  SR=host.attachShadow({mode:"closed"});
- SR.innerHTML='<style>'+BASE+PAGE_CSS+'</style>'+heroHTML()+itemsHTML()+stepsHTML()+builderHTML()+cadHTML()+famHTML()+faqHTML()+finHTML();
+ SR.innerHTML='<style>'+BASE+PAGE_CSS+'</style>'+heroHTML()+itemsHTML()+plansHTML()+stepsHTML()+builderHTML()+cadHTML()+famHTML()+faqHTML()+finHTML();
  var pre=(location.hash||"").replace("#","");
  if(pre==="presente")S.plano="presente";else if(pre==="mensal")S.plano="mensal";
  renderOpts();bind();reveal();
