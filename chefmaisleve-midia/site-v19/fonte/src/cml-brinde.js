@@ -1,0 +1,11 @@
+/* Chef Mais Leve: BRINDE DO CASHING (01/12/2026). Linha discreta "Faltam R$ X para ganhar a chaleira de brinde" na sacola (abaixo do frete) e no carrinho (/comprar/, acima do cashback). Le o valor e o nome do brinde do bloco oculto do proprio Cashing (gifts-cart); so aparece enquanto a campanha estiver ligada (widget gifts-widget presente). O botao abre a janela do Cashing. */
+;(function(){try{var D=document,MIN=599,NOME="chaleira";
+function num(t){return parseFloat(String(t||"").replace(/[^\d,]/g,"").replace(",","."))||0}
+function brl(v){return"R$ "+v.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g,".")}
+function cfg(){var g=D.querySelector("[data-slot-item=gifts-cart]");var t=g?g.textContent||"":"";var m=t.match(/R\$\s?([\d.]+,\d{2})\s*$/);if(m)MIN=num(m[1])||MIN;var n=t.match(/brinde!?\s*([A-Za-zÀ-ú]+)/);if(n)NOME=n[1].toLowerCase()}
+function on(){return!!D.querySelector("[data-slot-item=gifts-widget]")}
+function abrir(){var b=D.querySelector("[data-slot-item=gifts-widget] [role=button]");if(b)b.click()}
+function html(s){var f=MIN-s,p=Math.max(4,Math.min(100,Math.round(s/MIN*100)));return'<p class="tx">'+(f>0?"Faltam <b>"+brl(f)+"</b> para ganhar a "+NOME+" de brinde.":"<b>Brinde liberado:</b> a "+NOME+" vai junto.")+'</p><button type="button" class="vr">'+(f>0?"Ver brinde":"Escolher")+'</button><span class="br"><i style="width:'+p+'%"></i></span>'}
+function por(ref,antes,s){var par=ref.parentNode,el=par.querySelector(":scope>.cml-gft");if(!on()||!s){el&&el.remove();return}if(!el){el=D.createElement("div");el.className="cml-gft";el.addEventListener("click",function(e){if(e.target.closest(".vr"))abrir()})}var ok=antes?el.nextSibling===ref:ref.nextSibling===el;if(!ok)par.insertBefore(el,antes?ref:ref.nextSibling);var h=html(s);if(el.__h!==h){el.innerHTML=h;el.__h=h}}
+function run(){cfg();var m=D.getElementById("modal-cart");if(m){var fg=m.querySelector(".cml-fgb");if(fg)por(fg,0,num((m.querySelector(".js-cart-subtotal")||{}).textContent))}var cx=D.querySelector(".cx13-side");if(cx)por(cx,1,num((D.querySelector(".cart-page-totals .js-cart-subtotal")||D.querySelector(".js-cart-subtotal")||{}).textContent))}
+var tm=0;new MutationObserver(function(){clearTimeout(tm);tm=setTimeout(run,250)}).observe(D.documentElement,{childList:!0,subtree:!0,characterData:!0});run()}catch(e){}})();
