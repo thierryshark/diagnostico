@@ -67,3 +67,8 @@ a='/dados/rank.json"'; c=s.count(a)
 if c<1: sys.exit('trocas-dist rank: nenhuma ocorrencia')
 s=s.replace(a,'/dados/rank.json?v="+Math.floor(Date.now()/36e5)')
 open('pack.js','w').write(s); print('rank cache ok', c)
+
+# ranking: volta a linha "N pedidos" (agora total desde o inicio), que estava escondida
+s=open('site.css').read(); a='.c2-rk .rc .ct{display:none}'; c=s.count(a)
+if c!=1: sys.exit('trocas-dist ct: achei %d'%c)
+open('site.css','w').write(s.replace(a,'')); print('ct ok')
