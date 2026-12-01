@@ -238,3 +238,10 @@ b='<div class="q"><button type="button" data-d="-1" aria-label="Diminuir quantid
 s=open('pack.js').read(); c=s.count(a)
 if c!=1: sys.exit('trocas-dist bar: achei %d'%c)
 open('pack.js','w').write(s.replace(a,b)); print('bar ok')
+
+# Fontes com endereco fixo num commit ja conferido (todas respondem 200 no jsDelivr). Antes cada versao nova pedia as fontes de novo,
+# e o jsDelivr as vezes devolvia 403 ("Package size exceeded") para um arquivo de commit novo. Fonte nao muda: endereco fixo tambem aproveita o cache de quem ja visitou.
+F='https://cdn.jsdelivr.net/gh/thierryshark/diagnostico@7f14e17cde01c936e57b6d17523b245197ef72ed/chefmaisleve-midia/site-v19/fontes/'
+s=open('site.css').read(); c=s.count('url(fontes/')
+if c<5: sys.exit('trocas-dist fontes fixas: achei %d'%c)
+open('site.css','w').write(s.replace('url(fontes/','url('+F)); print('fontes fixas ok',c)
