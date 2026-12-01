@@ -319,7 +319,7 @@
   /* Menu: cores, ordem e selo NOVO ficam so no CSS do tema (22/11). Aqui so o menu do celular. */
   "html body #nav-hamburger .nav-list>.nav-item>a .cml-nv-ic{display:none}",
   "html body #nav-hamburger .nav-list>.nav-item.cml-nv-club{display:none!important}",
-  "html body #nav-hamburger .c1-mn .c a.cml-club span .cml-nv-new{display:inline-block;margin-left:6px;padding:4px 7px;border-radius:6px;background:#dfae58;color:#0b0a08!important;-webkit-text-fill-color:#0b0a08;font:600 12px/1 Poppins,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:2px}",
+  "html body #nav-hamburger .c1-mn .c a.cml-club{position:relative!important}html body #nav-hamburger .c1-mn .c a.cml-club span .cml-nv-new{display:inline-block;position:absolute;top:14px;right:12px;margin:0;padding:4px 7px;border-radius:6px;background:#dfae58;color:#0b0a08!important;-webkit-text-fill-color:#0b0a08;font:600 12px/1 Poppins,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:2px}",
   /* ---------- Dock unico: Cashback entra na mesma fileira (Cashback / Presente / Compra rapida / WhatsApp / Topo) ---------- */
   "html.cml-dockcb body [data-slot='corner_bottom_left'] button[aria-label='Meu cashback']{position:absolute!important;left:-9999px!important;opacity:0!important;pointer-events:none!important}",
   "html body .c1-dock>.cb{position:relative}html body .c1-dock>.cb .c1-ico{color:#a65a14}html body .c1-dock>.cb .bd{position:absolute;top:1px;right:6px;min-width:18px;height:16px;padding:0 5px;border-radius:999px;background:" + G + ";color:#f6efe9;font:600 9.5px/16px Poppins,sans-serif;text-align:center}",
