@@ -40,3 +40,13 @@ for a,b in CSS:
     if c!=1: sys.exit('trocas-dist CSS: esperava 1, achei %d: %s'%(c,a))
     s=s.replace(a,b)
 open('site.css','w').write(s); print('enderecos ok')
+
+# troca da foto ambientada (grade de produtos e ranking): em vez de apagar o srcset e fixar 640 px, oferece 320/480/640
+JS3=[('n.onload=function(){t.removeAttribute("srcset"),t.src=a,t.classList.add("cml-amb")},n.onerror=function(){var a=c+e+"-1024-1024.webp"',
+      'n.onload=function(){t.setAttribute("srcset",c+e+"-320-0.webp 320w,"+c+e+"-480-0.webp 480w,"+a+" 640w"),t.getAttribute("sizes")||t.setAttribute("sizes","(max-width:767px) 50vw,25vw"),t.src=a,t.classList.add("cml-amb")},n.onerror=function(){var a=c+e+"-1024-1024.webp"')]
+s=open('pack.js').read()
+for a,b in JS3:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS3: esperava 1, achei %d'%c)
+    s=s.replace(a,b)
+open('pack.js','w').write(s); print('amb ok')
