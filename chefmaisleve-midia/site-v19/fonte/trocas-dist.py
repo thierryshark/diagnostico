@@ -1,0 +1,42 @@
+# Trocas aplicadas direto nos arquivos publicados (site.css e pack.js), porque a fonte em src/ ficou atras do pacote publicado.
+# Cada troca exige exatamente 1 ocorrencia; rodar de novo depois de remontar o pacote. (01/12/2026)
+import sys
+K='https://acdn-us.mitiendanube.com/stores/005/060/752/products/'
+JS=[
+ # ranking "Os mais pedidos": a foto ambientada vinha sempre em 640 px; agora o navegador escolhe 320, 480 ou 640 pelo tamanho do cartao
+ ('<span class="ri"><img\'+(n?\' class="cml-amb"\':"")+\' src="\'+o(c)+\'"',
+  '<span class="ri"><img\'+(n?\' class="cml-amb"\':"")+\' src="\'+o(c)+\'"\'+(n?\' srcset="'+K+'\'+n+\'-320-0.webp 320w,'+K+'\'+n+\'-480-0.webp 480w,'+K+'\'+n+\'-640-0.webp 640w" sizes="\'+(t?"(max-width:767px) 240px,330px":"(max-width:767px) 280px,400px")+\'"\':"")+\''),
+ # carrossel de categorias da home: mesmo caso
+ ('<span class="ph"><img src="\'+(0===(t=e[3]).indexOf("http")?t:v+t+"-640-0.webp")+\'"',
+  '<span class="ph"><img src="\'+(0===(t=e[3]).indexOf("http")?t:v+t+"-640-0.webp")+\'"\'+(0===t.indexOf("http")?"":\' srcset="\'+v+t+"-320-0.webp 320w,"+v+t+"-480-0.webp 480w,"+v+t+\'-640-0.webp 640w" sizes="(max-width:767px) 70vw,300px"\')+\''),
+]
+p='pack.js'; s=open(p).read()
+for a,b in JS:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist: esperava 1, achei %d: %s'%(c,a[:80]))
+    s=s.replace(a,b)
+open(p,'w').write(s); print('trocas-dist ok')
+
+# Enderecos novos das categorias (01/12/2026): o codigo aceita o endereco antigo e o novo ate a troca terminar
+JS2=[
+ (']]},a=0;!function t(){try{if(function(){var a=location.pathname',
+  ']]},a=(e["/snacks/"]=e["/snacks-granolas/"],e["/kits/"]=e["/kits-presentes/"],0);!function t(){try{if(function(){var a=location.pathname'),
+ ('"/chaleiras/":[e,r]},l=a.createElement("style");',
+  '"/chaleiras/":[e,r]},l=(c["/fas-de-cha/"]=c["/para-fas-de-chas/"],c["/exclusivos/"]=c["/kitexclusivos/"],c["/raspador-de-lingua/"]=c["/raspadores/"],a.createElement("style"));'),
+ ('/^\\/kits-presentes\\//.test(t)', '/^\\/kits(-presentes)?\\//.test(t)'),
+]
+s=open('pack.js').read()
+for a,b in JS2:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS2: esperava 1, achei %d: %s'%(c,a[:80]))
+    s=s.replace(a,b)
+open('pack.js','w').write(s)
+CSS=[('li.cxm-chas-infusoes-naturais:not(#cmlmm)','li.cxm-chas-infusoes-naturais:not(#cmlmm),html body .desktop-list-subitems>li.cxm-cha-na-fruta:not(#cmlmm)'),
+     ('li.cxm-bem-estar1:not(#cmlmm)','li.cxm-bem-estar1:not(#cmlmm),html body .desktop-list-subitems>li.cxm-bem-estar:not(#cmlmm)'),
+     ('li.cxm-todos-os-chas:not(#cmlmm)','li.cxm-todos-os-chas:not(#cmlmm),html body .desktop-list-subitems>li.cxm-fases-da-mulher:not(#cmlmm)')]
+s=open('site.css').read()
+for a,b in CSS:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS: esperava 1, achei %d: %s'%(c,a))
+    s=s.replace(a,b)
+open('site.css','w').write(s); print('enderecos ok')
