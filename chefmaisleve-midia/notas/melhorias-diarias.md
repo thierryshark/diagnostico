@@ -29,6 +29,8 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 01/12: v38 (cabeçalho fosco e Clube Chef em vidro) no ar, conferido no site publicado.
 - [ ] Linha Verão no menu e redirecionamento de /presentes-de-natal/: aguardando decisão.
 
+- [ ] v39 (cabeçalho fosco no celular e menu do celular compacto com WhatsApp): aguardando OK. Rascunho 15020135.
+
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
 - [ ] "Em 10 segundos" logo abaixo do preço: para que momento é, sabor, quanto rende (em xícaras), preço por xícara, tem ou não cafeína. Ícone com texto, uma linha cada.
 - [ ] Dúvidas rápidas que derrubam objeção, por tipo de produto (chá misto, chá na fruta, Chocoleve, granola, kit): "é saquinho ou erva solta?", "como preparo?" (3 passos com desenho), "quanto rende?", "tem açúcar ou cafeína?", "gestante e quem toma remédio", "quanto tempo chega na minha região?", "e se eu não gostar?" (troca), "serve de presente?". Curto, aberto por padrão só o essencial.
