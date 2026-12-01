@@ -68,3 +68,25 @@ open('pack.js','w').write(s); print('rank cache ok', c)
 s=open('site.css').read(); a='.c2-rk .rc .ct{display:none}'; c=s.count(a)
 if c!=1: sys.exit('trocas-dist ct: achei %d'%c)
 open('site.css','w').write(s.replace(a,'')); print('ct ok')
+
+# Cabecalho (01/12/2026): o "Seu espaco" virou o 8o item do menu e caiu na regra antiga que escondia os itens 5, 7 e 8 por posicao.
+# Agora: Chas, Snacks, Kits, Acessorios, Clube Chef (com selo Novo) e Seu espaco. Encontre seu cha e Monte seu presente ficam dentro do Seu espaco.
+CSS5=[('html body .head-main .js-nav-desktop-list>li:nth-child(4):nth-last-child(5){margin-right:110px!important}html body .head-main .js-nav-desktop-list>li:nth-child(5),html body .head-main .js-nav-desktop-list>li:nth-child(7),html body .head-main .js-nav-desktop-list>li:nth-child(8){display:none}html body .head-main .js-nav-desktop-list>li:nth-child(6){order:-1}',''),
+ ('.js-head-main .js-nav-desktop-list>li:is(.cml-nv-cef,.cml-nv-gift,.cml-nv-club),.js-head-main .js-nav-desktop-list>li:has(>a[href*=encontre-seu-cha]),.js-head-main .js-nav-desktop-list>li:has(>a[href*=presentes-de-natal]),.js-head-main .js-nav-desktop-list>li:has(>a[href*=clube-chef]){display:none!important}',
+  '.js-head-main .js-nav-desktop-list>li:is(.cml-nv-cef,.cml-nv-gift),.js-head-main .js-nav-desktop-list>li:has(>a[href*=encontre-seu-cha]),.js-head-main .js-nav-desktop-list>li:has(>a[href*=presentes-de-natal]){display:none!important}'),
+ ('.js-head-main .js-nav-desktop-list .cml-nv-new{display:none!important}',
+  '.js-head-main .js-nav-desktop-list .cml-nv-new{display:inline-block;margin-left:8px;padding:4px 7px;border-radius:6px;background:#dfae58;color:#0b0a08!important;font:600 12px/1 Poppins,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:1px}')]
+s=open('site.css').read()
+for a,b in CSS5:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist menu CSS: achei %d: %s'%(c,a[:70]))
+    s=s.replace(a,b)
+open('site.css','w').write(s)
+JS5=[('var s=[["Descubra",[["Monte seu presente","/presentes-de-natal/"],["Clube Chef","/clube-chef/"]]],["Sua conta",[["Rastrear pedido","/account/"],["Como funciona o cashback","/politica-de-cashback/"]]],["Conteúdo",[["Blog","/blog/"]]]];',
+      'var R=window.LS&&LS.customer?"/account/":"/account/register/",s=[["Descubra",[["Encontre seu chá","/encontre-seu-cha/"],["Monte seu presente","/presentes-de-natal/"]]],["Sua conta",[["Rastrear pedido",R],["Meu cashback","#meu-cashback"],["Como funciona o cashback","/politica-de-cashback/"]]],["Conteúdo",[["Blog","/blog/"]]]];e.addEventListener("click",function(t){var n=t.target.closest&&t.target.closest(\'a[href="#meu-cashback"]\');if(n){t.preventDefault();var c=e.querySelector(\'[aria-label="Meu cashback"]\');c?c.click():location.href=R}});')]
+s=open('pack.js').read()
+for a,b in JS5:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist menu JS: achei %d'%c)
+    s=s.replace(a,b)
+open('pack.js','w').write(s); print('menu ok')
