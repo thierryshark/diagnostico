@@ -148,3 +148,27 @@ s+=(".js-item-product .product-item-link>.js-nubesdk-slot,.js-item-product [data
  "#ns-section-slideshow .js-swiper-slideshow-pagination-bullets{min-height:24px}"
  "html:has(link[rel=canonical][href*=\"/clube-chef\"]):not(:has(#cml-clube)) #ns-section-footer{display:none!important}")
 open('site.css','w').write(s); print('leveza ok')
+
+# Reservas sem :has (o conversor de :has atualiza as classes com ate 120 ms de atraso e a reserva saia depois da peca entrar, gerando salto duplo).
+# Agora a reserva vale ate o pacote marcar o elemento: card (.cx6-on), galeria (.cml-dots-on). A linha da nota ja nasce vazia junto com o sobretitulo.
+CSS8=[(".js-item-product .product-item-link:not(:has(>.cx6-ov)){padding-top:22px}",""),
+ (".js-item-product .product-item-link:not(:has(>.c2-rt))>.product-item-price-container{margin-top:22px}",""),
+ ("@media(max-width:767px){#single-product .product-images-slider:has(.js-product-slide+.js-product-slide):not(:has(.cml-dots)){padding-bottom:31px}}","")]
+s=open('site.css').read()
+for a,b in CSS8:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS8: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+s+=(".js-item-product .product-item-link::before{content:\"\";display:block;height:22px;order:-4;flex:none}.js-item-product .product-item-link.cx6-on::before{display:none}"
+    "@media(max-width:767px){#single-product .product-images-slider:not(.cml-dots-on){padding-bottom:31px}}")
+open('site.css','w').write(s)
+JS8=[('var e=t.querySelectorAll(".js-product-slide").length;if(!(e<2)){var r=t.parentNode.querySelector(".cml-dots");',
+      'var e=t.querySelectorAll(".js-product-slide").length;t.parentNode.classList.add("cml-dots-on");if(!(e<2)){var r=t.parentNode.querySelector(".cml-dots");'),
+     ('r||((r=e.createElement("span")).className="cx6-ov",t.parentNode.insertBefore(r,t)),r.textContent!==a[0]&&(r.textContent=a[0])',
+      'r||((r=e.createElement("span")).className="cx6-ov",t.parentNode.insertBefore(r,t)),r.textContent!==a[0]&&(r.textContent=a[0]),t.parentNode.classList.add("cx6-on"),t.parentNode.querySelector(":scope>.c2-rt")||function(){var q=e.createElement("span");q.className="c2-rt",q.innerHTML="&nbsp;";var k=t.parentNode.querySelector(":scope>.product-item-price-container");t.parentNode.insertBefore(q,k||t.nextSibling)}()')]
+s=open('pack.js').read()
+for a,b in JS8:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS8: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('pack.js','w').write(s); print('reservas ok')
