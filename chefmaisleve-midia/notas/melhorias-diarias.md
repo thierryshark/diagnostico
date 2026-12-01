@@ -31,6 +31,9 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 
 - [x] 01/12: v39 (cabeçalho fosco no celular e menu do celular compacto com WhatsApp) no ar, conferido.
 - [x] 01/12: v40 (menu do celular espaçado; corrige "Para você agora" por cima de "Acessórios" no iPhone) no ar, conferido.
+- [x] 01/12: menu nativo "Monte seu presente" (principal e Seu espaço) agora leva ao montador /monte-seu-presente/#cml-mt (feito no painel, já no ar).
+- [ ] 01/12: v41 (links do Monte seu presente no código, sacola e carrinho do celular: fotos, quantidade, entrega, Complete o seu pedido, combo, bolinha do cashback): aguardando OK. Rascunho 15020467.
+- [ ] Atenção: com a troca de endereço para /monte-seu-presente/, os códigos que testam /presentes-de-natal/ (frete por região, passos, #cml-natal) não rodam mais nessa página. Revisar se algo da página de Natal deixou de funcionar.
 - [ ] Limpeza: o custom_css do cabeçalho ainda tem estilo antigo do menu do celular (botões com borda), hoje anulado pelo site.css. Tirar numa próxima versão.
 
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
