@@ -1474,7 +1474,7 @@ var CSS=[
 /* janela padrao */
 '.c7-md{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(255,250,245,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .2s}',
 '.c7-md.in{opacity:1}',
-'.c7-mb{position:relative;width:100%;max-width:440px;max-height:calc(100vh - 40px);overflow:auto;padding:30px 26px 24px;border-radius:26px;background:radial-gradient(120% 80% at 20% 0%,#fffaf5,#fffaf5 60%);border:1px solid rgba(166,90,20,.28);box-shadow:0 30px 70px -20px #000;color:#2b2916;font-family:Poppins,sans-serif;transform:translateY(10px);transition:transform .25s}',
+'.c7-mb{position:relative;width:100%;max-width:440px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;padding:30px 26px 24px;border-radius:26px;background:radial-gradient(120% 80% at 20% 0%,#fffaf5,#fffaf5 60%);border:1px solid rgba(166,90,20,.28);box-shadow:0 30px 70px -20px #000;color:#2b2916;font-family:Poppins,sans-serif;transform:translateY(10px);transition:transform .25s}',
 '.c7-md.in .c7-mb{transform:none}',
 '.c7-x{position:absolute;top:14px;right:14px;display:grid;place-items:center;width:34px;height:34px;padding:0;border-radius:50%;border:1px solid rgba(166,90,20,.45)!important;background:rgba(255,250,245,.4)!important;color:#a65a14!important;cursor:pointer;z-index:5}',
 '.c7-x svg{width:16px;height:16px}',
@@ -1492,7 +1492,7 @@ var CSS=[
 '.c7-bt{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 26px;border-radius:999px;border:1px solid '+G+'!important;background:#a65a14!important;color:#f6efe9!important;font:600 14px/1 Poppins,sans-serif!important;text-decoration:none!important;cursor:pointer}',
 '.c7-bt.o{background:transparent!important;color:#a65a14!important}',
 '.c7-mb .c7-bt{width:100%;margin-top:18px}',
-'@media(max-width:600px){.c7-md{align-items:flex-end;padding:0}.c7-mb{max-width:none;border-radius:26px 26px 0 0;padding:28px 20px 26px;max-height:88vh}}',
+'@media(max-width:600px){.c7-md{align-items:flex-end;padding:0}.c7-mb{max-width:none;border-radius:26px 26px 0 0;padding:28px 20px 26px;max-height:88vh;max-height:88dvh}}',
 /* faixa de beneficios: frete clicavel */
 '.c1-ben>a.c7-fr{cursor:pointer;text-decoration:none!important;color:inherit}',
 '.c1-ben>a.c7-fr small:after{content:" ›";color:#a65a14}',
@@ -2027,7 +2027,7 @@ var CSS=[
 '@media(max-width:820px){#cml-natal .cmn-bar.c11-b{grid-template-columns:minmax(0,1fr);gap:8px;margin-left:-4px;margin-right:-4px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px))!important}#cml-natal .c11-act{justify-content:space-between}#cml-natal .c11-act .cmn-btn{flex:1;justify-content:center}#cml-natal .c11-bn{display:none}#cml-natal .c11-inf small{font-size:12px;margin-top:2px}html.c11-hasbar [data-slot=corner_bottom_left]{display:none!important}#cml-natal .c11-sl{max-width:none}#cml-natal .c11-sl i{width:28px;height:28px}#cml-natal .c11-bx{width:42px;height:42px}}',
 '.c11-md{position:fixed;inset:0;z-index:100001;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(43,41,22,.55);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);font-family:Poppins,system-ui,sans-serif;opacity:0;transition:opacity .2s}',
 '.c11-md.in{opacity:1}',
-'.c11-mb{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:24px;width:100%;max-width:860px;max-height:calc(100vh - 40px);overflow:auto;padding:24px;border-radius:24px;background:#fff;color:#2b2916;box-shadow:0 30px 70px -20px rgba(43,41,22,.45)}',
+'.c11-mb{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:24px;width:100%;max-width:860px;max-height:calc(100vh - 40px);max-height:calc(100dvh - 40px);overflow:auto;padding:24px;border-radius:24px;background:#fff;color:#2b2916;box-shadow:0 30px 70px -20px rgba(43,41,22,.45)}',
 '.c11-x{position:absolute;top:12px;right:12px;z-index:2;display:grid;place-items:center;width:36px;height:36px;padding:0;border-radius:50%;border:1px solid #e8ddd0;background:#fff;color:#2b2916;cursor:pointer}',
 '.c11-x svg{width:16px;height:16px}',
 '.c11-ph{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:18px;background:#f6efe9}',
