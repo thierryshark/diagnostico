@@ -50,3 +50,13 @@ for a,b in JS3:
     if c!=1: sys.exit('trocas-dist JS3: esperava 1, achei %d'%c)
     s=s.replace(a,b)
 open('pack.js','w').write(s); print('amb ok')
+
+# Ranking da home (01/12/2026): ordem dos ultimos 90 dias e numero total de pedidos; o sobretitulo deixa de dizer "do mes" quando o arquivo traz "total"
+JS4=[('l.setAttribute("aria-label",s?"Os favoritos da casa":"Os mais pedidos do mês")','l.setAttribute("aria-label",s?"Os favoritos da casa":r.total?"Os mais pedidos":"Os mais pedidos do mês")'),
+     ('(s?"Da nossa produção":"Ranking do mês")','(s?"Da nossa produção":r.total?"Ranking da casa":"Ranking do mês")')]
+s=open('pack.js').read()
+for a,b in JS4:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS4: esperava 1, achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('pack.js','w').write(s); print('ranking ok')
