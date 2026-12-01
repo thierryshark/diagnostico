@@ -30,7 +30,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [ ] Linha Verão no menu e redirecionamento de /presentes-de-natal/: aguardando decisão.
 
 - [x] 01/12: v39 (cabeçalho fosco no celular e menu do celular compacto com WhatsApp) no ar, conferido.
-- [ ] 01/12: v40 (menu do celular espaçado; corrige "Para você agora" por cima de "Acessórios" no iPhone): aguardando OK. Rascunho 15020200.
+- [x] 01/12: v40 (menu do celular espaçado; corrige "Para você agora" por cima de "Acessórios" no iPhone) no ar, conferido.
 - [ ] Limpeza: o custom_css do cabeçalho ainda tem estilo antigo do menu do celular (botões com borda), hoje anulado pelo site.css. Tirar numa próxima versão.
 
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
