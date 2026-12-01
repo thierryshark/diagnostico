@@ -17,23 +17,19 @@ for a,b in JS:
     s=s.replace(a,b)
 open(p,'w').write(s); print('trocas-dist ok')
 
-# Enderecos novos das categorias (01/12/2026): o codigo aceita o endereco antigo e o novo ate a troca terminar
-JS2=[
- (']]},a=0;!function t(){try{if(function(){var a=location.pathname',
-  ']]},a=(e["/snacks/"]=e["/snacks-granolas/"],e["/kits/"]=e["/kits-presentes/"],0);!function t(){try{if(function(){var a=location.pathname'),
- ('"/chaleiras/":[e,r]},l=a.createElement("style");',
-  '"/chaleiras/":[e,r]},l=(c["/fas-de-cha/"]=c["/para-fas-de-chas/"],c["/exclusivos/"]=c["/kitexclusivos/"],c["/raspador-de-lingua/"]=c["/raspadores/"],a.createElement("style"));'),
- ('/^\\/kits-presentes\\//.test(t)', '/^\\/kits(-presentes)?\\//.test(t)'),
-]
+# Enderecos novos das categorias (01/12/2026). Snacks e Kits ficaram em /snacks-granolas/ e /kits-presentes/ (o navegador de quem visitou guardou /kits/ e /snacks/ apontando para eles);
+# mudaram so as subcategorias: as chaves e os links do codigo passam para os enderecos novos (sem alias: o endereco antigo so existe como redirecionamento 301)
+JS2=[('"/para-fas-de-chas/":[','"/fas-de-cha/":['),('"/kitexclusivos/":[','"/exclusivos/":['),('"/raspadores/":[','"/raspador-de-lingua/":[')]
 s=open('pack.js').read()
 for a,b in JS2:
     c=s.count(a)
-    if c!=1: sys.exit('trocas-dist JS2: esperava 1, achei %d: %s'%(c,a[:80]))
+    if c!=1: sys.exit('trocas-dist JS2: esperava 1, achei %d: %s'%(c,a))
     s=s.replace(a,b)
+LINKS=[('/snacks-granolas/snacks-saudaveis/chips-saudaveis/','/snacks-granolas/frutas-e-doces/frutas-desidratadas/'),('/snacks-granolas/snacks-saudaveis/','/snacks-granolas/frutas-e-doces/'),('/chas/chas-infusoes-naturais/','/chas/cha-na-fruta/'),('/chas/todos-os-chas/','/chas/fases-da-mulher/'),('/chas/bem-estar1/','/chas/bem-estar/'),('"Kits de presente","/kits/"','"Kits de presente","/kits-presentes/"')]
+for a,b in LINKS:
+    n=s.count(a); s=s.replace(a,b); print('link',a,n)
 open('pack.js','w').write(s)
-CSS=[('li.cxm-chas-infusoes-naturais:not(#cmlmm)','li.cxm-chas-infusoes-naturais:not(#cmlmm),html body .desktop-list-subitems>li.cxm-cha-na-fruta:not(#cmlmm)'),
-     ('li.cxm-bem-estar1:not(#cmlmm)','li.cxm-bem-estar1:not(#cmlmm),html body .desktop-list-subitems>li.cxm-bem-estar:not(#cmlmm)'),
-     ('li.cxm-todos-os-chas:not(#cmlmm)','li.cxm-todos-os-chas:not(#cmlmm),html body .desktop-list-subitems>li.cxm-fases-da-mulher:not(#cmlmm)')]
+CSS=[('li.cxm-chas-infusoes-naturais:not(#cmlmm)','li.cxm-cha-na-fruta:not(#cmlmm)'),('li.cxm-bem-estar1:not(#cmlmm)','li.cxm-bem-estar:not(#cmlmm)'),('li.cxm-todos-os-chas:not(#cmlmm)','li.cxm-fases-da-mulher:not(#cmlmm)')]
 s=open('site.css').read()
 for a,b in CSS:
     c=s.count(a)
