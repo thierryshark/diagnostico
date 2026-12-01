@@ -10,3 +10,4 @@ html body .cml-gft .vr:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){min-height:4
 html body .cml-gft .br:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){grid-column:1/-1;display:block;height:6px;border-radius:6px;background:#efe6da;overflow:hidden}
 html body .cml-gft .br i:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:block;height:100%;border-radius:6px;background:#a65a14;transition:width .4s}
 html body .cx13-side~.cml-gft:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5),html body .cml-gft+.cx13-side:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){margin-top:10px}
+html body [role=dialog] [style*="--gt-surface"] :is(.c7-lk,.c7-b):not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){white-space:nowrap!important;min-height:44px!important;height:auto!important;padding:0 14px!important;font:600 14px/1.2 Poppins,sans-serif!important;border-radius:10px!important}
