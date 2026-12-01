@@ -197,3 +197,27 @@ s=open('site.css').read()
 if 'fontes/poppins-700.woff2' in s: sys.exit('trocas-dist fontes: ja tem 700')
 s+=''.join('@font-face{font-family:Poppins;font-style:normal;font-weight:%d;font-display:swap;src:url(fontes/poppins-%d.woff2) format("woff2");%s'%(w,w,R) for w in (400,700))
 open('site.css','w').write(s); print('fontes ok')
+
+# PageSpeed (acessibilidade e SEO): taupe (#a99886) nao e cor de texto pela identidade e nao passa no contraste; texto pequeno passa a #6f6656.
+# Linha de cashback em ambar solido mais escuro. Botao "Comprar agora" da barra flutuante ganha endereco (#product_form) para ser rastreavel, sem pular a pagina.
+CSS10=[('.desktop-dropdown .nav-list-link-heading{font-size:14px!important;font-weight:600!important;letter-spacing:.14em;color:#a99886!important;','.desktop-dropdown .nav-list-link-heading{font-size:14px!important;font-weight:600!important;letter-spacing:.14em;color:#6f6656!important;'),
+ ('.cpvp .js-item-product .product-item-price-compare{color:#a99886!important}','.cpvp .js-item-product .product-item-price-compare{color:#6f6656!important}'),
+ ('.js-product-variants .form-label{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#a99886}','.js-product-variants .form-label{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:#6f6656}'),
+ ('#cml-qb .pz s{font-size:14px;color:#a99886}','#cml-qb .pz s{font-size:14px;color:#6f6656}'),
+ ('#cml-qb .sm small{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#a99886}','#cml-qb .sm small{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#6f6656}'),
+ ('body.template-blog-post .post-date{text-align:center;color:#a99886;','body.template-blog-post .post-date{text-align:center;color:#6f6656;'),
+ ('.c3-cb{display:block;margin:8px 0 0;font:300 14px/1.3 Poppins,sans-serif;color:#a65a14e6}','.c3-cb{display:block;margin:8px 0 0;font:300 14px/1.3 Poppins,sans-serif;color:#8f4d10}')]
+s=open('site.css').read()
+for a,b in CSS10:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS10: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('site.css','w').write(s)
+JS10=[('.c3-cb{display:block;margin:8px 0 0;font:300 14px/1.3 Poppins,sans-serif;color:rgba(166,90,20,.9)}','.c3-cb{display:block;margin:8px 0 0;font:300 14px/1.3 Poppins,sans-serif;color:#8f4d10}'),
+ ('t.innerHTML=\'<img alt="" src="\'+a+\'"><a>Comprar agora</a>\',t.querySelector("a").onclick=i','t.innerHTML=\'<img alt="" src="\'+a+\'"><a href="#product_form">Comprar agora</a>\',t.querySelector("a").onclick=function(e){e&&e.preventDefault&&e.preventDefault();return i.apply(this,arguments)}')]
+s=open('pack.js').read()
+for a,b in JS10:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS10: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('pack.js','w').write(s); print('contraste2 ok')
