@@ -110,3 +110,41 @@ open('site.css','w').write(s+CSS6)
 JS6='\ntry{!function(){var d=document,H=d.documentElement;function go(){var sp=d.getElementById("single-product");if(!sp||!d.body||!/template-product/.test(d.body.className))return H.classList.add("cml-pp");var t0=Date.now(),tm,done=0,mo;function fin(){if(!done){done=1;mo&&mo.disconnect();H.classList.add("cml-pp")}}function chk(){clearTimeout(tm);if(Date.now()-t0>1000)return fin();tm=setTimeout(function(){sp.querySelector(".c3-cb")?fin():chk()},150)}mo=new MutationObserver(chk);mo.observe(sp,{childList:!0,subtree:!0});chk()}"loading"===d.readyState?d.addEventListener("DOMContentLoaded",go):go()}()}catch(e){document.documentElement.classList.add("cml-pp")}\n'
 s=open('pack.js').read()
 open('pack.js','w').write(s.rstrip('\n')+JS6); print('pp ok')
+
+# Checagem de leveza (01/12/2026)
+# 1) Cards: o pacote criava 4 pecas por card que ficavam sempre escondidas (c2-ey, c2-cb, cx4-ov, cx4-sub; substituidas pelo cx6-ov e pela linha de cashback do preco).
+#    Deixam de ser criadas e o CSS delas sai.
+JS7=[('s=t.querySelector(".c2-ey");s||((s=e.createElement("p")).className="c2-ey",n.parentNode.insertBefore(s,n));var o=r.bs&&r.bs.textContent.trim()||l(n.textContent);s.textContent!==o&&(s.textContent=o),s.hidden!==!o&&(s.hidden=!o),t.classList','s=null;t.classList'),
+     ('a.money){var f=t.querySelector(".c2-cb");','0){var f=t.querySelector(".c2-cb");'),
+     ('a&&r(e.querySelector(".js-item-name"),a)','0')]
+s=open('pack.js').read()
+for a,b in JS7:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist JS7: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('pack.js','w').write(s)
+CSS7=[('html.cml-blk body .js-item-product .c2-ey{order:-2;margin:4px 0!important;font:500 14px/1.2 Poppins,sans-serif!important;letter-spacing:.18em!important;text-transform:uppercase!important;color:#a65a14!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}',''),
+ ('html body .c2-ey,html body .c3-ey,','html body .c3-ey,'),
+ ('html.cml-blk body .js-item-product .c2-ey.c2-ey,html body [data-slot] button.c7-cn','html body [data-slot] button.c7-cn'),
+ ('html body .js-item-product .c2-ey:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5),html body .js-item-product .c2-cb:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:none!important}',''),
+ ('html body #related-products-notification :is(.c2-ey,.c2-cb,.cml-esp-row,.cml-avq)','html body #related-products-notification :is(.cml-esp-row,.cml-avq)'),
+ ('html.cml-blk body .js-item-product .c2-cb{display:block;margin:5px 0 0;font:300 14px/1.3 Poppins,sans-serif;color:#a65a14d9!important}',''),
+ ('html.cml-blk body .js-item-product .c2-cb b{font-weight:500;color:#a65a14!important}',''),
+ ('.js-item-product .cx4-sub,.js-item-product .cx4-ov{display:none!important}',''),
+ ('.cx4-ov{display:block;margin:0 0 2px;font:600 14px/1.2 Poppins,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#a65a14}',''),
+ ('.product-item-link>.cx4-ov{order:-3}',''),
+ ('.product-item-link>.cx4-sub{order:-1;margin:0 0 4px}','')]
+s=open('site.css').read()
+for a,b in CSS7:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS7: achei %d: %s'%(c,a[:70]))
+    s=s.replace(a,b)
+# 2) Sem saltos: cards ja nascem com o espaco do sobretitulo, da nota e do preco; espacos vazios do app de cashback nos cards nunca aparecem;
+#    pontos do carrossel da home com altura fixa; na pagina do Clube o rodape so aparece depois da pagina montada.
+s+=(".js-item-product .product-item-link>.js-nubesdk-slot,.js-item-product [data-slot=product_after_title],.js-item-product [data-slot=product_after_price]{display:none!important}"
+ ".js-item-product .product-item-link:not(:has(>.cx6-ov)){padding-top:22px}"
+ ".js-item-product .product-item-link:not(:has(>.c2-rt))>.product-item-price-container{margin-top:22px}"
+ "@media(max-width:767px){html body .js-item-product .product-item-price-container{min-height:36px!important}}"
+ "#ns-section-slideshow .js-swiper-slideshow-pagination-bullets{min-height:24px}"
+ "html:has(link[rel=canonical][href*=\"/clube-chef\"]):not(:has(#cml-clube)) #ns-section-footer{display:none!important}")
+open('site.css','w').write(s); print('leveza ok')
