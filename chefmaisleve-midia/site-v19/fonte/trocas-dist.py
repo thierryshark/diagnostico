@@ -60,3 +60,10 @@ for a,b in JS4:
     if c!=1: sys.exit('trocas-dist JS4: esperava 1, achei %d: %s'%(c,a[:60]))
     s=s.replace(a,b)
 open('pack.js','w').write(s); print('ranking ok')
+
+# rank.json: o jsDelivr manda o navegador guardar o arquivo por 7 dias, entao o visitante via preco velho; agora o endereco muda a cada hora
+s=open('pack.js').read()
+a='/dados/rank.json"'; c=s.count(a)
+if c<1: sys.exit('trocas-dist rank: nenhuma ocorrencia')
+s=s.replace(a,'/dados/rank.json?v="+Math.floor(Date.now()/36e5)')
+open('pack.js','w').write(s); print('rank cache ok', c)
