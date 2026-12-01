@@ -172,3 +172,17 @@ for a,b in JS8:
     if c!=1: sys.exit('trocas-dist JS8: achei %d: %s'%(c,a[:60]))
     s=s.replace(a,b)
 open('pack.js','w').write(s); print('reservas ok')
+
+# Caixa do preco nos cards: havia 6 regras disputando a altura (48, 54, 0 e 36); ficam so a reserva de 36 px no celular. Reserva da linha da nota junto com o sobretitulo.
+CSS9=[('column-gap:8px;height:48px;margin-bottom:8px}','column-gap:8px;margin-bottom:8px}'),
+ ('.js-item-product .product-item-price-container{height:auto!important;min-height:48px;row-gap:2px}','.js-item-product .product-item-price-container{height:auto!important;row-gap:2px}'),
+ ('.js-item-product .product-item-price-container{min-height:54px!important}',''),
+ ('gap:2px 7px!important;margin:7px 0 0!important;min-height:0!important}','gap:2px 7px!important;margin:7px 0 0!important}'),
+ ('@media(max-width:767px){html body .js-item-product .product-item-price-container{min-height:36px!important}}','@media(max-width:767px){html.cml-blk body .js-item-product .product-item-price-container:not(#z0){min-height:36px!important}}'),
+ ('.js-item-product .product-item-link.cx6-on::before{display:none}','.js-item-product .product-item-link::after{content:"";display:block;height:22px;flex:none}.js-item-product .product-item-link.cx6-on::before,.js-item-product .product-item-link.cx6-on::after{display:none}')]
+s=open('site.css').read()
+for a,b in CSS9:
+    c=s.count(a)
+    if c!=1: sys.exit('trocas-dist CSS9: achei %d: %s'%(c,a[:60]))
+    s=s.replace(a,b)
+open('site.css','w').write(s); print('preco ok')
