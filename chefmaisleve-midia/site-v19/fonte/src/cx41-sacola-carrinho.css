@@ -1,0 +1,23 @@
+/*41) Sacola e carrinho no celular (01/12/2026): fotos sem moldura torta, quantidade centralizada, opcoes de entrega sem texto espremido, "Complete o seu pedido" dentro da tela, combo "Para tomar o cha" com fotos cheias e sem a bolinha vazia do cashback*/
+html body :is(#modal-cart,.cx13) .cart-item-image-container:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){border:0!important;border-radius:10px!important;overflow:hidden!important;position:relative!important;background:#fff!important;aspect-ratio:1/1}
+html body :is(#modal-cart,.cx13) .cart-item-image-container img:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;border:0!important;border-radius:0!important}
+html body :is(#modal-cart,.cx13) .js-quantity .grid:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:grid!important;grid-template-columns:40px 36px 40px!important;align-items:center!important;height:44px!important}
+html body :is(#modal-cart,.cx13) .js-quantity .cart-quantity-btn:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:flex!important;align-items:center!important;justify-content:center!important;width:40px!important;height:44px!important;padding:0!important;margin:0!important;line-height:1!important}
+html body :is(#modal-cart,.cx13) .js-quantity .cart-quantity-btn svg:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){width:16px!important;height:16px!important;margin:0!important}
+html body :is(#modal-cart,.cx13) .js-quantity input:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){height:44px!important;line-height:44px!important;padding:0!important;margin:0!important;text-align:center!important;font:500 16px/44px Poppins,sans-serif!important;-webkit-appearance:none;appearance:none}
+html body .cx13 .radio-button-text.d-grid:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){grid-template-columns:minmax(0,1fr) auto!important;gap:12px!important}
+html body .cx13 .shipping-option-details:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){min-width:0!important}
+html body .cx13 .cx13-tag:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){margin:0 0 0 8px!important;padding:2px 8px!important;font:500 14px/1.3 Poppins,sans-serif!important;white-space:nowrap!important;vertical-align:1px!important}
+@media(max-width:767px){html body .cx2-grid:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}}
+html body .cx2-c:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){min-width:0!important}
+html body .cx2-c .p:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;gap:2px 8px!important}
+html body .cx2-c .p s:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){margin:0!important}
+html body .cx2-c .n:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:-webkit-box!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em!important}
+html body .cx13 .mi-embla__slide .mi-flex.mi-items-center.mi-w-full:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){gap:12px!important}
+html body .cx13 .mi-embla__slide .mi-flex.mi-items-center.mi-w-full>.mi-flex:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){flex:1 1 0!important;min-width:0!important;position:relative!important}
+html body .cx13 .mi-embla__slide .mi-flex.mi-items-center.mi-w-full img:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){max-width:none!important;max-height:none!important;width:100%!important;height:auto!important;aspect-ratio:1/1!important;object-fit:cover!important;margin:0!important;border-radius:10px!important;border:1px solid #ece2d6!important;background:#fff}
+html body .cx13 .mi-embla__slide [class*=mi-ph-plus]:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){position:absolute!important;right:-20px!important;top:50%!important;transform:translateY(-50%)!important;margin:0!important;z-index:2!important;width:28px!important;height:28px!important}
+html body .cx13 .mi-embla__slide :is(p,span,strong,a):not(.cml-mi-cart):not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){color:#2b2916!important}
+html body .cx13 .mi-embla__slide :has(>.cml-mi-cart):not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){flex-wrap:wrap!important;gap:10px!important}
+html body .cx13 .mi-embla__slide .cml-mi-cart:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){flex:1 1 100%!important;white-space:nowrap!important;min-height:44px!important;padding:0 16px!important;font-size:14px!important}
+html.cml-dockcb body [data-slot=corner_bottom_left] [data-slot-item]:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}

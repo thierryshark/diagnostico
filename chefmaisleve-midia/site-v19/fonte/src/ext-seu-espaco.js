@@ -17,7 +17,7 @@ if(!d.getElementById('cml-se-css')){var st=d.createElement('style');st.id='cml-s
 '#cml-hl .cml-hl-c .nv{position:static!important;display:inline-block!important;width:max-content!important;margin:0 0 6px!important;font-size:9px!important;padding:3px 7px!important}}'
 ].join('');d.head.appendChild(st);}
 var G=[
- ['Descubra',[['Encontre seu chá','/encontre-seu-cha/'],['Monte seu presente','/presentes-de-natal/'],['Clube Chef','/clube-chef/']]],
+ ['Descubra',[['Encontre seu chá','/encontre-seu-cha/'],['Monte seu presente','/monte-seu-presente/#cml-mt'],['Clube Chef','/clube-chef/']]],
  ['Sua conta',[['Rastrear pedido','/account/'],['Como funciona o cashback','/politica-de-cashback/']]],
  ['Conteúdo',[['Blog','/blog/']]]
 ];
