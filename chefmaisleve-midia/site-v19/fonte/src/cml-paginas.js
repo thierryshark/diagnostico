@@ -2747,6 +2747,8 @@ var s=document.createElement("style");s.id="cx23";s.textContent=c;(document.head
 ;(function(){try{if(window.__cx24)return;window.__cx24=1;var N=":not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7)";
 var c="html body .js-head-main.head-main"+N+",html body .is-fixed .js-head-main.head-main"+N+"{position:relative;isolation:isolate;background:transparent!important;background-color:transparent!important;box-shadow:0 1px 0 rgba(86,82,41,.10)!important}"
 +"html body .js-head-main.head-main"+N+"::before{content:'';position:absolute;inset:0;z-index:-1;background:rgba(246,239,233,.82);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15);pointer-events:none}"
+/* 01/12: no computador o fosco fica na moldura fixa do topo; o view-transition-name dela impede o desfoque no ::before */
++"@media (min-width:768px){html body .sticky-header-wrapper"+N+":not(#a8){background:rgba(246,239,233,.5)!important;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}html body .js-head-main.head-main"+N+":not(#a8)::before{display:none!important}}"
 +"html body .adbar:has(a[href*='#black'])"+N+" .cx5-bar{display:flex!important}";
 var s=document.createElement("style");s.id="cx24";s.textContent=c;(document.head||document.documentElement).appendChild(s)}catch(e){}})();
 
