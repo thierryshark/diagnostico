@@ -97,7 +97,7 @@ if c!=1: sys.exit('trocas-dist clube: achei %d'%c)
 open('pack.js','w').write(s.replace(a,'diagnostico@44c2449eb9e587f049fa912eb8df44d40d74c86d/chefmaisleve-midia/clube/clube.js')); print('clube ok')
 
 # Pagina de produto sem arrastar (01/12/2026): o pacote acrescenta sobretitulo, linha de avaliacoes, cashback, pontos da galeria e reorganiza o frete
-# depois que a pagina ja apareceu, e tudo descia e subia. Agora a coluna de informacoes aparece pronta (some ate o pacote terminar, no maximo ~1,2 s;
+# depois que a pagina ja apareceu, e tudo descia e subia. Agora a coluna de informacoes aparece pronta (some ate o pacote terminar, no maximo ~1 s;
 # se o pacote falhar, aparece sozinha em 3 s), a galeria ja reserva o espaco dos pontos e o espaco do app de cashback abaixo do titulo nunca aparece.
 CSS6=("@keyframes cmlpp{to{opacity:1}}"
  "html.cml-blk:not(.cml-pp) body.template-product #single-product .js-product-info{opacity:0;animation:cmlpp .2s 3s forwards}"
@@ -107,6 +107,6 @@ CSS6=("@keyframes cmlpp{to{opacity:1}}"
 s=open('site.css').read()
 if 'cmlpp' in s: sys.exit('trocas-dist pp: ja aplicado')
 open('site.css','w').write(s+CSS6)
-JS6='\ntry{!function(){var d=document,H=d.documentElement;function go(){var sp=d.getElementById("single-product");if(!sp||!d.body||!/template-product/.test(d.body.className))return H.classList.add("cml-pp");var t0=Date.now(),tm,done=0,mo;function fin(){if(!done){done=1;mo&&mo.disconnect();H.classList.add("cml-pp")}}function chk(){clearTimeout(tm);if(Date.now()-t0>1200)return fin();tm=setTimeout(function(){sp.querySelector(".c3-cb")?fin():chk()},150)}mo=new MutationObserver(chk);mo.observe(sp,{childList:!0,subtree:!0});chk()}"loading"===d.readyState?d.addEventListener("DOMContentLoaded",go):go()}()}catch(e){document.documentElement.classList.add("cml-pp")}\n'
+JS6='\ntry{!function(){var d=document,H=d.documentElement;function go(){var sp=d.getElementById("single-product");if(!sp||!d.body||!/template-product/.test(d.body.className))return H.classList.add("cml-pp");var t0=Date.now(),tm,done=0,mo;function fin(){if(!done){done=1;mo&&mo.disconnect();H.classList.add("cml-pp")}}function chk(){clearTimeout(tm);if(Date.now()-t0>1000)return fin();tm=setTimeout(function(){sp.querySelector(".c3-cb")?fin():chk()},150)}mo=new MutationObserver(chk);mo.observe(sp,{childList:!0,subtree:!0});chk()}"loading"===d.readyState?d.addEventListener("DOMContentLoaded",go):go()}()}catch(e){document.documentElement.classList.add("cml-pp")}\n'
 s=open('pack.js').read()
 open('pack.js','w').write(s.rstrip('\n')+JS6); print('pp ok')
