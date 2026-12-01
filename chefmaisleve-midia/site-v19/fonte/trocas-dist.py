@@ -94,4 +94,4 @@ open('pack.js','w').write(s); print('menu ok')
 # Clube Chef (01/12/2026): pagina com a secao Planos; o pacote passa a carregar o clube.js novo
 s=open('pack.js').read(); a='diagnostico@3c5edfd8185acd2c718a9fee577bfe01c1e3fbd1/chefmaisleve-midia/clube/clube.js'; c=s.count(a)
 if c!=1: sys.exit('trocas-dist clube: achei %d'%c)
-open('pack.js','w').write(s.replace(a,'diagnostico@ceb6b0840a9f3bb087a1dc744f9254cf1f320942/chefmaisleve-midia/clube/clube.js')); print('clube ok')
+open('pack.js','w').write(s.replace(a,'diagnostico@44c2449eb9e587f049fa912eb8df44d40d74c86d/chefmaisleve-midia/clube/clube.js')); print('clube ok')
