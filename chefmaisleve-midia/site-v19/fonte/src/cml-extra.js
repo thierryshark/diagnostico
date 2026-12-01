@@ -597,7 +597,7 @@ function menu(){var h=D.getElementById("nav-hamburger");if(!h)return D.readyStat
  var acc=logged()?"/account/info/":"/account/login/";
  var m=D.createElement("div");m.className="c1-mn";
  m.innerHTML='<p class="k">Para você agora</p><div class="c"><a class="nat" href="/presentes-de-natal/">'+IC.gift+'<span>Monte seu presente<small>Família e empresas</small></span></a><a href="/ofertas/">'+IC.tag+'<span>Esquenta Black<small>Preços de Black até 22/11</small></span></a><a href="/encontre-seu-cha/">'+IC.cup+'<span>Encontre seu chá<small>Em 1 minuto</small></span></a></div>'
- +'<p class="k">Sua conta</p><div class="acc"><a href="'+acc+'">'+IC.user+'Minha conta <i aria-hidden="true">›</i></a><a href="/rastrear/">'+IC.box+'Rastrear pedido <i aria-hidden="true">›</i></a></div>';
+ +'<p class="k">Conta e ajuda</p><div class="acc"><a href="'+acc+'">'+IC.user+'Minha conta <i aria-hidden="true">›</i></a><a href="/rastrear/">'+IC.box+'Rastrear pedido <i aria-hidden="true">›</i></a><a href="https://wa.me/5547991571974" target="_blank" rel="noopener"><svg class="c1-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>Tirar dúvida no WhatsApp <i aria-hidden="true">›</i></a></div>';
  l.parentNode.insertBefore(m,l.nextSibling);return true}
 function all(){var a=true;[hero,home,mkDock,menu].forEach(function(f){try{if(!f())a=false}catch(e){}});return a}
 var n=0;(function loop(){if(!all()&&++n<60)setTimeout(loop,150)})();

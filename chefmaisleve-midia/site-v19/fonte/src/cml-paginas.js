@@ -319,7 +319,7 @@
   /* Menu: cores, ordem e selo NOVO ficam so no CSS do tema (22/11). Aqui so o menu do celular. */
   "html body #nav-hamburger .nav-list>.nav-item>a .cml-nv-ic{display:none}",
   "html body #nav-hamburger .nav-list>.nav-item.cml-nv-club{display:none!important}",
-  "html body #nav-hamburger .c1-mn .c a.cml-club span .cml-nv-new{margin-left:6px;vertical-align:1px}",
+  "html body #nav-hamburger .c1-mn .c a.cml-club span .cml-nv-new{display:inline-block;margin-left:6px;padding:4px 7px;border-radius:6px;background:#dfae58;color:#0b0a08!important;-webkit-text-fill-color:#0b0a08;font:600 12px/1 Poppins,sans-serif;font-style:normal;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap;vertical-align:2px}",
   /* ---------- Dock unico: Cashback entra na mesma fileira (Cashback / Presente / Compra rapida / WhatsApp / Topo) ---------- */
   "html.cml-dockcb body [data-slot='corner_bottom_left'] button[aria-label='Meu cashback']{position:absolute!important;left:-9999px!important;opacity:0!important;pointer-events:none!important}",
   "html body .c1-dock>.cb{position:relative}html body .c1-dock>.cb .c1-ico{color:#a65a14}html body .c1-dock>.cb .bd{position:absolute;top:1px;right:6px;min-width:18px;height:16px;padding:0 5px;border-radius:999px;background:" + G + ";color:#f6efe9;font:600 9.5px/16px Poppins,sans-serif;text-align:center}",
@@ -2029,18 +2029,18 @@ var css=""
 +"html body .c1-ben b"+X+"{font:600 13px/1.2 Poppins,sans-serif!important;white-space:normal!important}"
 +"html body .c1-ben small"+X+"{font:300 11px/1.3 Poppins,sans-serif!important;white-space:normal!important}}"
 +"html body #nav-hamburger .c1-mlogo"+X+"{filter:none!important}"
-+"html body #nav-hamburger .modal-body"+X+"{padding:4px 16px 16px!important;align-content:start!important;grid-auto-rows:auto!important}"+"html body #nav-hamburger .modal-body>.nav-list"+X+"{height:auto!important;min-height:0!important;flex:none!important}"
++"html body #nav-hamburger .modal-body"+X+"{padding:4px 16px 16px!important;align-content:start!important;grid-auto-rows:auto!important;grid-template-rows:none!important}"+"html body #nav-hamburger .modal-body>.nav-list"+X+"{height:auto!important;min-height:0!important;flex:none!important}"
 +"html body #nav-hamburger .nav-list .nav-list-link"+X+"{padding:11px 4px!important}"
-+"html body #nav-hamburger .c1-mn .k"+X+"{margin:14px 0 8px!important}"
++"html body #nav-hamburger .c1-mn .k"+X+"{margin:22px 0 10px!important}"
 +"html body #nav-hamburger .c1-mn .c"+X+"{display:grid!important;grid-template-columns:1fr 1fr!important;gap:8px!important}"
-+"html body #nav-hamburger .c1-mn .c a"+X+"{flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:11px 12px!important;border-radius:16px!important;min-height:0!important}"
++"html body #nav-hamburger .c1-mn .c a"+X+"{flex-direction:column!important;align-items:flex-start!important;gap:6px!important;padding:11px 12px!important;border-radius:10px!important;min-height:0!important}"
 +"html body #nav-hamburger .c1-mn .c a svg"+X+"{width:20px!important;height:20px!important}"
 +"html body #nav-hamburger .c1-mn .c a span"+X+"{font:600 13.5px/1.2 Poppins,sans-serif!important}"
 +"html body #nav-hamburger .c1-mn .c a small"+X+"{display:block;margin-top:2px;font:300 11px/1.3 Poppins,sans-serif!important}"
 +"html body #nav-hamburger .c1-mn .c a.nat small"+X+",html body #nav-hamburger .c1-mn .c a.nat span"+X+"{color:#f6efe9!important;-webkit-text-fill-color:#f6efe9!important}"
 +"html body #nav-hamburger .c1-mn .c a.nat svg"+X+"{color:#f3d48b!important}"
-+"html body #nav-hamburger .c1-mn .acc"+X+"{display:grid!important;grid-template-columns:1fr 1fr!important;gap:0 12px}"
-+"html body #nav-hamburger .c1-mn .acc a"+X+"{padding:11px 4px!important;font-size:14px!important}";
++"html body #nav-hamburger .c1-mn .acc"+X+"{display:grid!important;grid-template-columns:1fr!important;gap:0}"
++"html body #nav-hamburger .c1-mn .acc a"+X+"{padding:13px 4px!important;min-height:48px;font-size:15px!important}";
 function add(){if(D.getElementById("cml-36"))return;var s=D.createElement("style");s.id="cml-36";s.textContent=css;(D.head||H).appendChild(s)}
 function ben(){[].forEach.call(D.querySelectorAll(".c1-ben"),function(b){var n=b.children.length;if(n&&b.style.getPropertyValue("--n")!=String(n))b.style.setProperty("--n",n)})}
 function mv(){[].forEach.call(D.querySelectorAll(".js-item-product"),function(it){var s=it.querySelector(":scope .js-item-submit-container"),im=it.querySelector(".product-item-image-container");if(s&&im&&s.parentNode!==im)im.appendChild(s)})}
@@ -2747,8 +2747,8 @@ var s=document.createElement("style");s.id="cx23";s.textContent=c;(document.head
 ;(function(){try{if(window.__cx24)return;window.__cx24=1;var N=":not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7)";
 var c="html body .js-head-main.head-main"+N+",html body .is-fixed .js-head-main.head-main"+N+"{position:relative;isolation:isolate;background:transparent!important;background-color:transparent!important;box-shadow:0 1px 0 rgba(86,82,41,.10)!important}"
 +"html body .js-head-main.head-main"+N+"::before{content:'';position:absolute;inset:0;z-index:-1;background:rgba(246,239,233,.82);-webkit-backdrop-filter:blur(14px) saturate(1.15);backdrop-filter:blur(14px) saturate(1.15);pointer-events:none}"
-/* 01/12: no computador o fosco fica na moldura fixa do topo; o view-transition-name dela impede o desfoque no ::before */
-+"@media (min-width:768px){html body .sticky-header-wrapper"+N+":not(#a8){background:rgba(246,239,233,.5)!important;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}html body .js-head-main.head-main"+N+":not(#a8)::before{display:none!important}}"
+/* 01/12: no computador e no celular o fosco fica na moldura fixa do topo; o view-transition-name dela impede o desfoque no ::before */
++"html body .sticky-header-wrapper"+N+":not(#a8){background:rgba(246,239,233,.5)!important;-webkit-backdrop-filter:blur(28px) saturate(1.6);backdrop-filter:blur(28px) saturate(1.6)}html body .js-head-main.head-main"+N+":not(#a8)::before{display:none!important}"
 +"html body .adbar:has(a[href*='#black'])"+N+" .cx5-bar{display:flex!important}";
 var s=document.createElement("style");s.id="cx24";s.textContent=c;(document.head||document.documentElement).appendChild(s)}catch(e){}})();
 
