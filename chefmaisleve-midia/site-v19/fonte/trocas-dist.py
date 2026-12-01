@@ -189,3 +189,11 @@ open('site.css','w').write(s); print('preco ok')
 
 # Contraste (PageSpeed): nota do ranking da home em ambar um pouco mais escuro, para passar de 4,5:1 sobre o papel.
 s=open('site.css').read(); s+="html body .c2-rk .rc .cml-avr{color:#8f4d10!important}"; open('site.css','w').write(s); print('contraste ok')
+
+# Fontes: o tema puxava Poppins 400 e 700 do Google (por @import, tarde) e o resto vinha daqui; a troca tardia mexia o texto (salto de 0,05 a 0,12 no computador).
+# Agora 400 e 700 tambem saem daqui (declaradas por ultimo, valem sobre as do Google) e o cabecalho pre-carrega 300, 500 e 700.
+R='unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}'
+s=open('site.css').read()
+if 'fontes/poppins-700.woff2' in s: sys.exit('trocas-dist fontes: ja tem 700')
+s+=''.join('@font-face{font-family:Poppins;font-style:normal;font-weight:%d;font-display:swap;src:url(fontes/poppins-%d.woff2) format("woff2");%s'%(w,w,R) for w in (400,700))
+open('site.css','w').write(s); print('fontes ok')
