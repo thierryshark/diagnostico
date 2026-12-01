@@ -458,3 +458,6 @@ html body :is(.product-item-price,.js-price-display,.js-compare-price-display,.c
 /* toque no celular sem o quadrado azul do navegador; texto selecionado na cor da marca */
 html body :is(a,button,[role=button],summary):not(#z0){-webkit-tap-highlight-color:rgba(86,82,41,.12)}
 html body ::selection{background:#dfae58;color:#2b2916}
+
+/* 30/11: setas do banner principal escondidas no celular (a regra global das setas vencia) */
+@media (max-width:767px){html body #ns-section-slideshow .swiper-button-prev:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9),html body #ns-section-slideshow .swiper-button-next:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9){display:none!important}}
