@@ -29,7 +29,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 01/12: v38 (cabeçalho fosco e Clube Chef em vidro) no ar, conferido no site publicado.
 - [ ] Linha Verão no menu e redirecionamento de /presentes-de-natal/: aguardando decisão.
 
-- [ ] v39 (cabeçalho fosco no celular e menu do celular compacto com WhatsApp): aguardando OK. Rascunho 15020135.
+- [x] 01/12: v39 (cabeçalho fosco no celular e menu do celular compacto com WhatsApp) no ar, conferido.
 
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
 - [ ] "Em 10 segundos" logo abaixo do preço: para que momento é, sabor, quanto rende (em xícaras), preço por xícara, tem ou não cafeína. Ícone com texto, uma linha cada.
