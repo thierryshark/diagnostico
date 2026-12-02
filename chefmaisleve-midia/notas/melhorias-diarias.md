@@ -107,3 +107,6 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 
 - [x] 02/12: Kit Ternura leva 4 roscas de Maçã Chocoleve e 4 fatias de Laranja Chocoleve (Thierry). Página do produto já dizia 4; página de Presentes de Natal corrigida no rascunho v47 (antes 5 un. e 5 fatias).
 - [ ] Ternura: texto alternativo da 6ª foto ainda diz "5 fatias". Só dá para trocar no painel, e salvar o produto no painel regrava a descrição (regra: não editar descrição pelo painel). Pedir ao Thierry ou achar outro caminho.
+
+- [x] 02/12 11h: v47 publicado e conferido no celular (kits de Presentes de Natal 2 por linha, Ternura com 4 roscas e 4 fatias). v45 apagado. Temas: v47 no ar, v46 anterior.
+- [ ] Páginas da live (/live-stroop/ e /live-natal/): o código está no tema, mas as categorias "Live Stroop" e "Live Natal" não existem na loja, então os endereços dão página não encontrada (feito em outra conversa).
