@@ -116,3 +116,9 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 02/12 11h55: v49 publicado pelo Thierry e conferido no ar (pacote 608d878); v47 apagado (no ar v49, anterior v48). Rascunho v49 15026294 "Enquadramento geral" (pacote 608d878): janela Seus presentes com botões empilhados dentro do cartão e sem reticências; opções do produto numa linha (Caixa com 10 fatias); preços da página Presentes de Natal sem quebra; carrinho: linha "Brinde: Stroopwafel" e aviso da chaleira descontando o brinde. Auditoria automática de 20 páginas em 390 e 1280 px feita. Aguardando OK.
 - [ ] Checkout (plataforma): item do brinde mostra "gifts: 19167" (propriedade do Cashing) e nomes quebram na coluna do resumo; ver se o Cashing deixa esconder a propriedade.
 - [ ] Sacola (gaveta): "Frete grátis: faltam" ainda conta o preço do brinde.
+
+## 02/12/2026: páginas da live (v50 e v51 publicadas)
+- Stroopwafel grátis: /stroopwafel-gratis/ (categoria 42422267, modelo STROOP). Chaleira grátis: /chaleira-gratis/ (categoria 42422268, modelo CHALEIRA). Fora de todos os menus.
+- v51: o Kit Natal Feliz não traz variantes na vitrine (tabela de preço por quantidade); a página busca na página do produto. Testado: carrinho família R$ 677,16 com chaleira e frete grátis; sacola esvaziada.
+- Apagar as duas páginas cerca de 09/12 (Thierry pediu uma semana): apagar as categorias e os modelos category.STROOP/CHALEIRA no próximo rascunho.
+- Fila: o selo flutuante "Brinde" cobre a etiqueta do primeiro card no celular.
