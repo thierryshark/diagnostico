@@ -1,4 +1,4 @@
-# Melhoria diária do site, por blocos da jornada (atualizado 01/12/2026)
+# Melhoria diária do site, por blocos da jornada (atualizado 02/12/2026)
 
 ## Como funciona
 - O trabalho anda por BLOCOS da jornada do cliente, não por detalhes soltos. Cada bloco é uma etapa inteira
@@ -36,14 +36,19 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 01/12: v41 inclui também o brinde do Cashing (chaleira acima de R$ 599): cores da Chef, sem botão flutuante no celular, linha na sacola e no carrinho.
 - [x] 01/12: v41 inclui também os cartões da sacola e do carrinho resumidos (frete, brinde, cashback, Pix) com botões do mesmo tamanho (96x44, oliva).
 - [x] 01/12: v42 (no ar, publicado pelo Thierry) (brinde minimizado: etiqueta "Brinde" no canto que abre a janela; aviso grande do Cashing escondido; sacola e carrinho só com o contador): aguardando OK. Rascunho 15020912.
-- [ ] 01/12: v43 (lixeira da sacola aparece já com 1 item; caixa de quantidade no tamanho certo no computador): aguardando OK. Rascunho 15023576.
+- [x] 01/12: v43 (lixeira da sacola com 1 item; caixa de quantidade no computador): no ar (publicado, visto em 02/12).
+- [ ] 02/12: v44 (dúvidas rápidas na página de produto, Bloco 1): aguardando OK. Rascunho 15025030, pacote 96a187b.
 - [ ] Investigar: no carrinho (/comprar/) o final do pack.js não chega a rodar (algo no meio do pacote para a execução). O brinde foi posto no começo do pacote para não depender disso.
 - [ ] Atenção: com a troca de endereço para /monte-seu-presente/, os códigos que testam /presentes-de-natal/ (frete por região, passos, #cml-natal) não rodam mais nessa página. Revisar se algo da página de Natal deixou de funcionar.
 - [ ] Limpeza: o custom_css do cabeçalho ainda tem estilo antigo do menu do celular (botões com borda), hoje anulado pelo site.css. Tirar numa próxima versão.
 
 ### Bloco 1. Decisão: página de produto (maior perda, 7 em 10 não adicionam ao carrinho)
-- [ ] "Em 10 segundos" logo abaixo do preço: para que momento é, sabor, quanto rende (em xícaras), preço por xícara, tem ou não cafeína. Ícone com texto, uma linha cada.
-- [ ] Dúvidas rápidas que derrubam objeção, por tipo de produto (chá misto, chá na fruta, Chocoleve, granola, kit): "é saquinho ou erva solta?", "como preparo?" (3 passos com desenho), "quanto rende?", "tem açúcar ou cafeína?", "gestante e quem toma remédio", "quanto tempo chega na minha região?", "e se eu não gostar?" (troca), "serve de presente?". Curto, aberto por padrão só o essencial.
+- [ ] "Em 10 segundos" logo abaixo do preço (02/12: já existe em parte, o bloco "Para quem é" com Ideal para, Sabor, Cafeína e Rende, e o preço por xícara; falta conferir se está perto o bastante do preço no celular e se aparece em todos os chás): para que momento é, sabor, quanto rende (em xícaras), preço por xícara, tem ou não cafeína. Ícone com texto, uma linha cada.
+- [x] 02/12 (rascunho v44, 15025030; pacote e site.css no commit 96a187b): dúvidas rápidas na página de produto, lidas da ficha técnica de cada produto (nada fixo por produto, nada inventado). Chás mistos (os 11 e a lata Durex): "É saquinho ou erva solta?" (aberta, com link do infusor), como preparar, "Quanto rende?" (do campo Rendimento), "Tem cafeína?" (só quando a ficha diz), "Tem açúcar ou conservantes?" (Maturidade: adoçado com stévia), grávida/amamentando/remédio (consultar médico ou nutricionista), "Quando chega na minha região?" (aponta o calculador de CEP), "E se eu não gostar?" (15 dias para troca de lacrado, 7 dias para desistir, link da política) e "Serve de presente?" (link Monte seu presente). Trouxinha, chá na fruta, Chocoleve e kits recebem as que valem para eles. Saíram as repetidas da lista geral (preparo, rendimento, conservantes, meios de envio, reduzir o café). Letra das dúvidas 16 px (antes 14 e 14,5), link sublinhado. Conferido em 390 px e 1024 px: sem vazamento lateral, sem erro novo no console.
+  - CORRIGIDO junto (informação errada no ar): a Durex 80 g (lata) dizia "Quanto rende um pacote de 40 g? Rende até 20 xícaras"; agora diz "Rende 40 xícaras por lata".
+  - Número antes (para comparar 14 dias depois de publicar; 25/11 a 01/12, semana da Black): produto para carrinho no celular 409 > 184 (45%); no computador 137 > 46 (34%). Semana anterior (18 a 24/11): celular 365 > 128 (35%), computador 82 > 31 (38%).
+  - Sobra: na trouxinha o preparo sai "Use 1 trouxinha (por xícara) para cada xícara" (texto antigo do preparo, corrigir na ficha ou no código); a Infusão na Tangerina não tem preparo nem rendimento na ficha técnica, então essas duas dúvidas não aparecem nela.
+- [ ] (antigo, mantido como referência) Dúvidas rápidas que derrubam objeção, por tipo de produto (chá misto, chá na fruta, Chocoleve, granola, kit): "é saquinho ou erva solta?", "como preparo?" (3 passos com desenho), "quanto rende?", "tem açúcar ou cafeína?", "gestante e quem toma remédio", "quanto tempo chega na minha região?", "e se eu não gostar?" (troca), "serve de presente?". Curto, aberto por padrão só o essencial.
 - [ ] Prova social perto do botão: nota e número de avaliações reais do produto, e "X pedidos" só com dado real.
 - [ ] Botão de compra no alcance do polegar no celular (barra fixa embaixo com preço e "Adicionar"), sem cobrir informação.
 - [ ] Prazo de entrega e frete grátis por região perto do preço, com os prazos de Natal enquanto durar a campanha.
@@ -67,11 +72,15 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [ ] Mais pontos de contato para compra: cada bloco da home termina num botão claro para um produto ou categoria.
 
 ### Bloco 5. Confiança e contato
+- [ ] 02/12 (decisão do Thierry): dois números de WhatsApp no site. A política de trocas, o FAQ geral e o rodapé usam (47) 99272-6557; a página de produto ("Tirar dúvida no WhatsApp") e a dúvida dos kits usam (47) 99157-1974. Qual é o oficial?
+- [ ] 02/12: ficha técnica do Chá Misto Maturidade diz "zero açúcar" (palavra evitada pela marca); trocar por "sem açúcar" na descrição.
 - [ ] Quem somos curto (família, produção em Santa Catarina, feito à mão) visível nas páginas de decisão.
 - [ ] Captação de contato sem pop-up agressivo (faixa ou bloco no rodapé e no carrinho vazio).
 - [ ] Política de troca e prazos explicados em linguagem simples.
 
 ### Bloco 6. Velocidade e saúde técnica (entra em todo bloco quando atrapalhar)
+- [ ] 02/12: a montagem pelo fonte (node build2.mjs) não reproduz mais o pacote publicado: o sites.json está velho desde a v35 (a montagem quebra no cml-extra.js) e, mesmo corrigido, o resultado fica cerca de 15 KB menor no site.css e 6 KB no pack.js (faltam os acréscimos 41, 42 e 43 e as fontes no jsDelivr). Desde a v42 as versões são feitas editando direto o pack.js e o site.css publicados, e a mesma mudança vai também para fonte/src. Antes de enxugar o pacote, juntar de novo fonte e publicado.
+- [ ] 02/12: a página de produto chama api.cashing.com.br/api/discounts/v2 e recebe 404 (erro do app do Cashing, não do tema).
 - [ ] PageSpeed (celular) da home, de um produto e de uma categoria: nota e pior item.
 - [ ] Imagem do botão de cashback do Cashing (1,8 MB em todas as páginas): trocar pela versão leve site-v19/img/moeda-cashback-400.webp.
 - [ ] Enxugar o pacote (pack.js cerca de 715 KB, site.css cerca de 590 KB) com a lista do fonte/LEIA.md.
