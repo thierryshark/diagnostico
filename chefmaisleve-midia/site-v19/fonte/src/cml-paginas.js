@@ -2357,11 +2357,11 @@ function qIn(){return D.querySelector("form.js-product-form input.js-quantity-in
 function setQ(n){var i=qIn();if(i){i.value=n;i.dispatchEvent(new Event("input",{bubbles:true}));i.dispatchEvent(new Event("change",{bubbles:true}))}var bi=D.querySelector(".cml-bar .q input");if(bi){bi.value=n;bi.dispatchEvent(new Event("input",{bubbles:true}))}mark(n)}
 function mark(n){[].forEach.call(D.querySelectorAll(".cx11-tiers button[data-n],.cml-bar .cx11-bc button"),function(b){b.classList.toggle("on",+b.getAttribute("data-n")===n)})}
 function tiers(){var k=kind(),pr=price(),pm=promo(),box=D.querySelector(".cx11-tiers");if(box||!pr)return;var vv=D.querySelector(".js-product-info .js-product-variants");if(vv&&vv.offsetHeight>20&&vv.querySelector("select,input,button,a"))return;var opts=[];
-if(pm&&(k==="misto"||k==="fruta"||k==="cha")){var u=pr*pm[1]/pm[0];opts=[[1,"1 pacote",brl(pr)],[3,"3 pacotes",brl(pr*3)],[pm[0],pm[0]+" pacotes",brl(u)+" cada"]]}
+if(pm&&(k==="misto"||k==="fruta"||k==="cha")){var u=pr*pm[1]/pm[0];opts=[[1,"1 pacote",brl(pr),brl(pr)+" cada"],[3,"3 pacotes",brl(pr*3),brl(pr)+" cada"],[pm[0],pm[0]+" pacotes",brl(pr*pm[1]),brl(u)+" cada"]]}
 else if(k==="lar"){opts=[[1,"1 pacote",brl(pr)],["L10","10 pacotes",brl(33.5)+" cada"],["L20","20 pacotes",brl(32)+" cada"]]}
 else if(k==="misto"||k==="fruta"){opts=[[1,"1 pacote",brl(pr)],[2,"2 pacotes",brl(pr*2)],[3,"3 pacotes",brl(pr*3)]]}
 if(!opts.length)return;var a=D.querySelector(".js-product-info .product-actions");if(!a)return;
-box=D.createElement("div");box.className="cx11-tiers";box.innerHTML='<div class="h">'+(k==="lar"||pm?"Mais pacotes, menos por pacote":"Quantidade")+'</div><div class="r">'+opts.map(function(o,i){return '<button type="button" data-n="'+o[0]+'"'+(i===0?' class="on"':'')+'>'+o[1]+'<small>'+o[2]+'</small></button>'}).join("")+'</div>';
+box=D.createElement("div");box.className="cx11-tiers";box.innerHTML='<div class="h">'+(k==="lar"||pm?"Mais pacotes, menos por pacote":"Quantidade")+'</div><div class="r">'+opts.map(function(o,i){return '<button type="button" data-n="'+o[0]+'"'+(i===0?' class="on"':'')+'>'+o[1]+'<small>'+o[2]+'</small>'+(o[3]?'<em>'+o[3]+'</em>':'')+'</button>'}).join("")+'</div>';
 a.parentNode.insertBefore(box,a);
 box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var v=b.getAttribute("data-n");
 if(v.charAt(0)==="L"){var t=LT[v==="L10"?0:1];mark(-1);b.classList.add("on");var old=b.innerHTML;b.innerHTML="Adicionando…";var q=new URLSearchParams();q.set("add_to_cart",LP);q.set("quantity","1");q.set("variation[0]",t[2]);
