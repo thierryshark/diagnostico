@@ -52,3 +52,4 @@ html body #cml-gfab:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){position:fixed;
 html body #cml-gfab svg:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){width:22px;height:22px;fill:none;stroke:#a65a14;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media(max-width:767px){html body #cml-gfab:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){left:12px;bottom:88px;height:40px;padding:0 12px 0 8px}}
 html body:has(#modal-cart.modal-show,#modal-cart[style*="display: block"]) #cml-gfab:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:none}
+html body :is(#modal-cart,.cx13) .js-quantity:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){display:inline-block!important;width:fit-content!important}
