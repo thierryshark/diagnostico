@@ -111,4 +111,4 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 02/12 11h: v47 publicado e conferido no celular (kits de Presentes de Natal 2 por linha, Ternura com 4 roscas e 4 fatias). v45 apagado. Temas: v47 no ar, v46 anterior.
 - [ ] Páginas da live (/live-stroop/ e /live-natal/): o código está no tema, mas as categorias "Live Stroop" e "Live Natal" não existem na loja, então os endereços dão página não encontrada (feito em outra conversa).
 
-- [ ] 02/12: rascunho v48 15026195 "Sem as paginas da live": código das páginas da live (/live-stroop/ e /live-natal/) tirado da categoria (Thierry vai passar o novo plano da live). Conferido: categoria Chás normal. Aguardando OK para publicar.
+- [x] 02/12 11h30: v48 publicado; v46 apagado (no ar v48, anterior v47). Rascunho v48 15026195 "Sem as paginas da live": código das páginas da live (/live-stroop/ e /live-natal/) tirado da categoria (Thierry vai passar o novo plano da live). Conferido: categoria Chás normal. Aguardando OK para publicar.
