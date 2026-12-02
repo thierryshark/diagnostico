@@ -101,3 +101,6 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 
 - [x] 02/12: brinde Stroopwafel (Ternura e Flowers): o Cashing não deixa escolher opção do produto, então criei o produto "Stroopwafel de brinde (1 unidade)" (não listado, R$ 14,50, sem controle de estoque) e troquei o brinde da regra STROOP. Testado no ar: entra sozinho no carrinho, sem escolha de quantidade, com desconto de -R$ 14,50.
 - [ ] Carrinho: os cartões "Chaleira de brinde: faltam" e "Stroopwafel no Pix: faltam" contam o preço do brinde no subtotal (faltam R$ 14,50 a menos). E a linha do brinde mostra R$ 14,50 em vez de "Grátis".
+
+- [x] 02/12: v46 (carrinho sem piscar + páginas da live) publicado. v44 apagado. Temas: v46 no ar, v45 anterior, v47 rascunho.
+- [ ] 02/12: rascunho v47 15025772 "Vitrines com 2 por linha no celular": Presentes de Natal (/monte-seu-presente/) com kits e linhas exclusivas em 2 por linha no celular (foto quadrada, nome, preço, botão; lista do que vem fica na página do kit). Página da live: "1 pacote de Stroopwafel" virou "1 Stroopwafel". Categorias já eram 2 por linha. Aguardando OK.
