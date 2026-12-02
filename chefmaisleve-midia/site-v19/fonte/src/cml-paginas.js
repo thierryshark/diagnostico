@@ -2357,7 +2357,7 @@ function qIn(){return D.querySelector("form.js-product-form input.js-quantity-in
 function setQ(n){var i=qIn();if(i){i.value=n;i.dispatchEvent(new Event("input",{bubbles:true}));i.dispatchEvent(new Event("change",{bubbles:true}))}var bi=D.querySelector(".cml-bar .q input");if(bi){bi.value=n;bi.dispatchEvent(new Event("input",{bubbles:true}))}mark(n)}
 function mark(n){[].forEach.call(D.querySelectorAll(".cx11-tiers button[data-n],.cml-bar .cx11-bc button"),function(b){b.classList.toggle("on",+b.getAttribute("data-n")===n)})}
 function tiers(){var k=kind(),pr=price(),pm=promo(),box=D.querySelector(".cx11-tiers");if(box||!pr)return;var vv=D.querySelector(".js-product-info .js-product-variants");if(vv&&vv.offsetHeight>20&&vv.querySelector("select,input,button,a"))return;var opts=[];
-if(pm&&(k==="misto"||k==="fruta"||k==="cha")){var u=pr*pm[1]/pm[0];opts=[[1,"1 pacote",brl(pr),brl(pr).replace(" ","\u00a0")+" cada"],[3,"3 pacotes",brl(pr*3),brl(pr).replace(" ","\u00a0")+" cada"],[pm[0],pm[0]+" pacotes",brl(pr*pm[1]),brl(u).replace(" ","\u00a0")+" cada"]]}
+if(pm&&(k==="misto"||k==="fruta"||k==="cha")){var u=pr*pm[1]/pm[0];opts=[[1,"1 pacote",brl(pr)],[3,"3 pacotes",brl(pr*3)],[pm[0],pm[0]+" pacotes",brl(pr*pm[1]),"-"+Math.round(100*(1-pm[1]/pm[0]))+"%"]]}
 else if(k==="lar"){opts=[[1,"1 pacote",brl(pr)],["L10","10 pacotes",brl(33.5)+" cada"],["L20","20 pacotes",brl(32)+" cada"]]}
 else if(k==="misto"||k==="fruta"){opts=[[1,"1 pacote",brl(pr)],[2,"2 pacotes",brl(pr*2)],[3,"3 pacotes",brl(pr*3)]]}
 if(!opts.length)return;var a=D.querySelector(".js-product-info .product-actions");if(!a)return;
