@@ -1,0 +1,25 @@
+/* cx47 (02/12/2026): bloco 1 da auditoria de 200 melhorias */
+/* cabecalho opaco: sem vidro (o desfoque com saturacao trazia manchas coloridas das fotos e pesa no celular) */
+html body .sticky-header-wrapper:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){background:#f6efe9!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:0 1px 0 #e8ddd0}
+html body .js-head-main:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6)::before{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#f6efe9!important}
+/* atalhos e botao do brinde sem desfoque (mesmo visual, menos trabalho para o celular) */
+html body nav.c1-dock:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6),html body #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#fffaf5!important}
+/* brinde dentro da barra de atalhos no celular */
+html body nav.c1-dock>.gb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) .c1-ico{color:#a65a14;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:767px){html.cml-gbd body #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}html.cml-gbd body nav.c1-dock>.tp:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}}
+/* pagina de produto: o brinde ja aparece na propria pagina, o botao flutuante cobria o preco */
+html body.template-product #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}
+/* depoimento: nome de quem avaliou numa linha so */
+html body footer.cml-hs b:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){white-space:nowrap}
+/* convite de creator: o link nao corta */
+html body .cml-crt a:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){flex:none;white-space:nowrap}
+/* rodape: links com area de toque maior e politicas legiveis */
+@media(max-width:767px){html body :is(.c7-fc,.c7-fb) a:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:inline-flex;align-items:center;min-height:40px}html body .c7-fp a:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:inline-flex;align-items:center;min-height:40px;padding:0 6px 0 0}}
+html body .c7-fp a:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){color:rgba(246,239,233,.9)!important}
+/* vitrine: desconto por quantidade numa linha */
+html body .cx16-pl:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){white-space:nowrap}
+/* sacola vazia: caminhos de volta */
+#cml-cvz{display:grid;gap:10px;margin:16px 0 8px}
+#cml-cvz p{margin:0 0 4px;font:600 18px/1.3 Poppins,sans-serif;color:#2b2916}
+#cml-cvz a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;border:1.5px solid #565229;border-radius:10px;color:#565229!important;font:600 15px/1 Poppins,sans-serif;text-decoration:none!important}
+#cml-cvz a:first-of-type{background:#a65a14;border-color:#a65a14;color:#fff!important}
