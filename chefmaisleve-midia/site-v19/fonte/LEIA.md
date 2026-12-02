@@ -87,3 +87,6 @@ Vários módulos montam uma vez só e dependem dessa ordem (o FAQ do produto cop
 - O repositório passou do limite de pacote do jsDelivr: para um commit novo, qualquer arquivo pode responder 403 ("Package size exceeded") por um tempo, e o tema carregaria a página sem estilo.
 - Antes de trocar o commit no cabeçalho do tema, buscar `site.css`, `pack.js` e `clube/clube.js` do commit novo até todos responderem 200 (e conferir o tipo: text/css e application/javascript). Se algum ficar em 403, fazer um commit vazio e testar o novo.
 - As fontes ficam com endereço fixo no commit 7f14e17 (todas conferidas). O cabeçalho pré-carrega 300, 500 e 700 desse mesmo endereço; não trocar esse commit a cada versão.
+
+## Regra de rascunho (02/12/2026, Thierry)
+Temas: só o publicado, a versão anterior e UM rascunho de trabalho. Antes de mexer, ver se já existe rascunho mais novo que o publicado e continuar nele (mesmo que outra conversa tenha criado), em cima do pacote que ele usa. Nunca criar um segundo rascunho. Nunca publicar nem apagar tema sem o OK do Thierry.
