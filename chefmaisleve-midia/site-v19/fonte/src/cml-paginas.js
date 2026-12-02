@@ -1134,7 +1134,7 @@
     var bx = D.createElement("span"); bx.className = "cmn-box"; bx.innerHTML = '<img alt="Caixa padrão do kit" width="480" height="360" loading="lazy" decoding="async">'; bx.firstChild.setAttribute("src", src);
     std.insertBefore(bx, std.firstChild);
   }
-  /* 24) WhatsApp oficial = o numero do Cashing (14/11/2026). Todo link de WhatsApp do site (tema, rodape, botoes, apps e codigos antigos com o 47 99272-6557) passa a abrir o 47 9157-1974, que e o numero conectado ao Cashing. O 6557 fica so de reserva, fora do site. Para desligar: tirar waFix da lista. */
+  /* 24) WhatsApp oficial = o numero do Cashing (14/11/2026). Todo link de WhatsApp do site (tema, rodape, botoes, apps e codigos antigos com o 47 99272-6557) passa a abrir o 47 99157-1974, que e o numero conectado ao Cashing. O 6557 fica so de reserva, fora do site. Para desligar: tirar waFix da lista. */
   var WA_NOVO = "554791571974";
   function waFix() {
     [].forEach.call(D.querySelectorAll('a[href*="92726557"]'), function (a) { var h = a.getAttribute("href"); var n = h.replace(/(wa\.me\/|phone=|whatsapp\.com\/send\?phone=)(55)?(47)?9?92726557/g, "$1" + WA_NOVO); if (n !== h) a.setAttribute("href", n); });
