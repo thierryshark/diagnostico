@@ -104,3 +104,6 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 
 - [x] 02/12: v46 (carrinho sem piscar + páginas da live) publicado. v44 apagado. Temas: v46 no ar, v45 anterior, v47 rascunho.
 - [ ] 02/12: rascunho v47 15025772 "Vitrines com 2 por linha no celular": Presentes de Natal (/monte-seu-presente/) com kits e linhas exclusivas em 2 por linha no celular (foto quadrada, nome, preço, botão; lista do que vem fica na página do kit). Página da live: "1 pacote de Stroopwafel" virou "1 Stroopwafel". Categorias já eram 2 por linha. Aguardando OK.
+
+- [x] 02/12: Kit Ternura leva 4 roscas de Maçã Chocoleve e 4 fatias de Laranja Chocoleve (Thierry). Página do produto já dizia 4; página de Presentes de Natal corrigida no rascunho v47 (antes 5 un. e 5 fatias).
+- [ ] Ternura: texto alternativo da 6ª foto ainda diz "5 fatias". Só dá para trocar no painel, e salvar o produto no painel regrava a descrição (regra: não editar descrição pelo painel). Pedir ao Thierry ou achar outro caminho.
