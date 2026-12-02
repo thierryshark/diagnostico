@@ -94,3 +94,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 
 ### Bloco 7. Recompra (depois que os anteriores estiverem fechados)
 - [ ] Página da conta e e-mails pós-compra levando à recompra do mesmo produto.
+
+- [x] 02/12: carrinho (/comprar/) piscava na Entrega: 3 laços de atualização (etiquetas Mais em conta/Mais rápido brigando com os nomes das entregas; resumo do passo reescrito sem parar por causa do espaço que não quebra; cartão do cashback). Tirei as etiquetas, guardei as comparações: 0 alterações em 3 s (antes 76 a 214). Passo 3 sem sugestões some; o botão Ir para o pagamento ficou só o do total. No rascunho v46 15025362 (pacote eb66f13). Aguardando OK.
+- [ ] Celular: a etiqueta flutuante Brinde cobre o texto do cartão da chaleira no fim do carrinho.
+- [ ] Stroopwafel: descrição diz 2, 4 ou 6 unidades, mas as opções são 2, 4 e 8.
