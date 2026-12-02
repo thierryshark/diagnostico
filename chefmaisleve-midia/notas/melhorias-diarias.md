@@ -37,7 +37,8 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [x] 01/12: v41 inclui também os cartões da sacola e do carrinho resumidos (frete, brinde, cashback, Pix) com botões do mesmo tamanho (96x44, oliva).
 - [x] 01/12: v42 (no ar, publicado pelo Thierry) (brinde minimizado: etiqueta "Brinde" no canto que abre a janela; aviso grande do Cashing escondido; sacola e carrinho só com o contador): aguardando OK. Rascunho 15020912.
 - [x] 01/12: v43 (lixeira da sacola com 1 item; caixa de quantidade no computador): no ar (publicado, visto em 02/12).
-- [ ] 02/12: v44 (dúvidas rápidas na página de produto, Bloco 1): aguardando OK. Rascunho 15025030, pacote 96a187b.
+- [x] 02/12: v44 (dúvidas rápidas na página de produto, Bloco 1): publicada pelo Thierry em 02/12. Comparar 14 dias depois (16/12), avisando que a semana de base teve a Black.
+- [ ] 02/12: v45 (telefone e WhatsApp oficial em todo o site: (47) 99157-1974, com o 9 na frente; o botão de ligar do Contato ligava para o número sem o 9): aguardando OK. Rascunho 15025162, pacote a56a0fa. A v42 foi apagada pelo Thierry.
 - [ ] Investigar: no carrinho (/comprar/) o final do pack.js não chega a rodar (algo no meio do pacote para a execução). O brinde foi posto no começo do pacote para não depender disso.
 - [ ] Atenção: com a troca de endereço para /monte-seu-presente/, os códigos que testam /presentes-de-natal/ (frete por região, passos, #cml-natal) não rodam mais nessa página. Revisar se algo da página de Natal deixou de funcionar.
 - [ ] Limpeza: o custom_css do cabeçalho ainda tem estilo antigo do menu do celular (botões com borda), hoje anulado pelo site.css. Tirar numa próxima versão.
@@ -72,8 +73,9 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [ ] Mais pontos de contato para compra: cada bloco da home termina num botão claro para um produto ou categoria.
 
 ### Bloco 5. Confiança e contato
-- [ ] 02/12 (decisão do Thierry): dois números de WhatsApp no site. A política de trocas, o FAQ geral e o rodapé usam (47) 99272-6557; a página de produto ("Tirar dúvida no WhatsApp") e a dúvida dos kits usam (47) 99157-1974. Qual é o oficial?
-- [ ] 02/12: ficha técnica do Chá Misto Maturidade diz "zero açúcar" (palavra evitada pela marca); trocar por "sem açúcar" na descrição.
+- [x] 02/12: número oficial do site é (47) 99157-1974 (decisão do Thierry). Na tela o cliente já via o final 1974 (o código troca o 99272-6557 que ainda está no texto da página de trocas), mas escrito sem o 9 e com o botão de ligar sem o 9; corrigido na v45.
+- [ ] Painel (Thierry): o texto da página "Política de troca" ainda traz (47) 99272-6557 por baixo, e o telefone de contato da loja está cadastrado como 4791571974 (sem o 9; aparece no Contato como link de ligar). Trocar os dois por (47) 99157-1974. Depois disso, a troca automática do número no código pode sair.
+- [x] 02/12: Chá Misto Maturidade, "zero açúcar" trocado por "sem açúcar" na ficha técnica (descrição antiga em notas/descricoes-antigas/).
 - [ ] Quem somos curto (família, produção em Santa Catarina, feito à mão) visível nas páginas de decisão.
 - [ ] Captação de contato sem pop-up agressivo (faixa ou bloco no rodapé e no carrinho vazio).
 - [ ] Política de troca e prazos explicados em linguagem simples.
