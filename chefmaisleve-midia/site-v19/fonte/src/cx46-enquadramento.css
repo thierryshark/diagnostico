@@ -1,0 +1,4 @@
+/*46) Enquadramento (02/12/2026): janela "Seus presentes" do Cashing com os dois botoes empilhados dentro do cartao (o "Ver os presentes" saia pela direita); botoes de opcao do produto com o nome numa linha so ("Caixa com 10 fatias")*/
+html body [style*="--gt-surface"] [class~="mi-mt-[10px]"][class~="mi-justify-between"]:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){flex-direction:column-reverse!important;align-items:stretch!important;gap:6px!important}
+html body [style*="--gt-surface"] [class~="mi-mt-[10px]"][class~="mi-justify-between"]>button:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){width:100%!important;max-width:100%!important;min-height:44px!important;justify-content:center!important;margin:0!important;box-sizing:border-box!important}
+html body #product_form .js-product-variants a.js-variant-button.btn-variant:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){padding-left:8px!important;padding-right:8px!important;text-wrap:balance}
