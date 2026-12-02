@@ -122,3 +122,8 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - v51: o Kit Natal Feliz não traz variantes na vitrine (tabela de preço por quantidade); a página busca na página do produto. Testado: carrinho família R$ 677,16 com chaleira e frete grátis; sacola esvaziada.
 - Apagar as duas páginas cerca de 09/12 (Thierry pediu uma semana): apagar as categorias e os modelos category.STROOP/CHALEIRA no próximo rascunho.
 - Fila: o selo flutuante "Brinde" cobre a etiqueta do primeiro card no celular.
+
+## 02/12/2026 (noite): auditoria de 200 melhorias
+- Lista completa no documento "Site Chef Mais Leve: 200 melhorias" (https://claude.ai/artifact/HWvDSBiBJVubW5VPBjdBi3).
+- Bloco 1 (itens 1 a 12) no rascunho v52 (tema 15030132), pacote 3a8aefb: cabeçalho opaco, brinde na barra do celular, produto sem botão flutuante, R$ com espaço, "Até 10% OFF", preço do Natal Feliz no Monte, faixa do topo para /monte-seu-presente/#prazos, sacola vazia com caminhos, rodapé. Aguardando validação do Thierry para publicar.
+- Redirecionamento 301 /presentes-de-natal/ -> /monte-seu-presente/ preparado, bloqueado até o OK do Thierry.
