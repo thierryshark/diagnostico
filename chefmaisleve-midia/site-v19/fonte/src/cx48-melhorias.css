@@ -1,0 +1,8 @@
+/* cx48 (02/12/2026): blocos 3 e 4 da auditoria */
+/* produto: avisos de apps (brinde do Cashing etc.) entram depois do preco e das formas de pagamento, nao antes do nome */
+html body .product-content>.js-nubesdk-slot:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){order:7}
+/* vitrine: botao Comprar sempre na base do card, alinhado entre os cards da linha */
+html body .js-item-product .product-item-information:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){flex:1 1 auto}
+html body .js-item-product .product-item-quick-shop-container:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){margin-top:auto}
+/* vitrine: etiqueta da categoria numa linha so */
+html body .js-item-product .cx6-ov:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
