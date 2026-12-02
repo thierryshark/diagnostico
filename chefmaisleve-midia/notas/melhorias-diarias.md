@@ -127,3 +127,4 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - Lista completa no documento "Site Chef Mais Leve: 200 melhorias" (https://claude.ai/artifact/HWvDSBiBJVubW5VPBjdBi3).
 - Bloco 1 (itens 1 a 12) no rascunho v52 (tema 15030132), pacote 3a8aefb: cabeçalho opaco, brinde na barra do celular, produto sem botão flutuante, R$ com espaço, "Até 10% OFF", preço do Natal Feliz no Monte, faixa do topo para /monte-seu-presente/#prazos, sacola vazia com caminhos, rodapé. Aguardando validação do Thierry para publicar.
 - Redirecionamento 301 /presentes-de-natal/ -> /monte-seu-presente/ preparado, bloqueado até o OK do Thierry.
+- 02/12 20h40: v52 publicada (tema 15030132), com a página Seja creator (category.CREATORS.json) trazida do rascunho paralelo "v52 Pagina Seja creator", que foi apagado. Temas: v52 no ar, v51 anterior. Itens 13 a 200 da lista continuam pendentes.
