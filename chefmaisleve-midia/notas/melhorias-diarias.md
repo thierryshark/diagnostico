@@ -112,3 +112,7 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - [ ] Páginas da live (/live-stroop/ e /live-natal/): o código está no tema, mas as categorias "Live Stroop" e "Live Natal" não existem na loja, então os endereços dão página não encontrada (feito em outra conversa).
 
 - [x] 02/12 11h30: v48 publicado; v46 apagado (no ar v48, anterior v47). Rascunho v48 15026195 "Sem as paginas da live": código das páginas da live (/live-stroop/ e /live-natal/) tirado da categoria (Thierry vai passar o novo plano da live). Conferido: categoria Chás normal. Aguardando OK para publicar.
+
+- [ ] 02/12: rascunho v49 15026294 "Enquadramento geral" (pacote 608d878): janela Seus presentes com botões empilhados dentro do cartão e sem reticências; opções do produto numa linha (Caixa com 10 fatias); preços da página Presentes de Natal sem quebra; carrinho: linha "Brinde: Stroopwafel" e aviso da chaleira descontando o brinde. Auditoria automática de 20 páginas em 390 e 1280 px feita. Aguardando OK.
+- [ ] Checkout (plataforma): item do brinde mostra "gifts: 19167" (propriedade do Cashing) e nomes quebram na coluna do resumo; ver se o Cashing deixa esconder a propriedade.
+- [ ] Sacola (gaveta): "Frete grátis: faltam" ainda conta o preço do brinde.
