@@ -141,3 +141,7 @@ html body .cml-sat>p{font-size:14px!important}
 .js-item-product .cx-mp{position:absolute;left:8px;bottom:8px;z-index:2;padding:4px 8px;border-radius:8px;background:#565229;color:#f6efe9;font:500 14px/1.2 Poppins,sans-serif;white-space:nowrap;pointer-events:none}
 .js-item-product .cx-rd.up{margin-top:-1.4em}
 
+/* tema v2 (Ipanema 2): página de produto em grupos */
+html body .js-product-info.product-info{gap:14px!important}
+html body #ns-block-product_prices.product-group-prices{gap:0!important}
+html body #ns-block-product_prices #ns-block-product_price{margin-top:0!important}
