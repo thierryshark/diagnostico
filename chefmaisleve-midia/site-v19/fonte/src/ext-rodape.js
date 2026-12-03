@@ -37,7 +37,7 @@ function go(){
   +'<input class="em" name="email" type="email" autocomplete="email" placeholder="Seu e-mail" required>'
   +'<input class="hp" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">'
   +'<button type="submit">Quero ser membro</button>'
-  +'<small>Novidades e lançamentos por e-mail e WhatsApp. Você pode sair quando quiser.</small>';
+  +'<small>Cadastre-se e receba o cupom na hora. Novidades por e-mail e WhatsApp; você sai quando quiser.</small>';
  if(nat)nat.parentNode.insertBefore(f,nat.nextSibling);else nl.appendChild(f);
  f.addEventListener('submit',function(e){
   e.preventDefault();

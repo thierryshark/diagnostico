@@ -651,7 +651,7 @@
     faq.innerHTML = '<p class="k">Dúvidas</p><h2>Antes de <em>escolher.</em></h2>'
       + '<details><summary>Posso refazer a escolha?</summary><p>Pode, quantas vezes quiser. Volte um passo ou comece de novo e veja outra combinação.</p></details>'
       + '<details><summary>Os chás têm cafeína?</summary><p>Temos chás mistos com e sem cafeína. Escolhendo "sem cafeína" ou "para a noite", a lista mostra só os livres de cafeína.</p></details>'
-      + '<details><summary>Como preparo o chá em casa?</summary><p>Uma colher de sopa por xícara, água entre 80 e 90°C (sem ferver) e 5 a 8 minutos abafado. Cada pacote de 40g rende até 20 xícaras.</p></details>';
+      + '<details><summary>Como preparo o chá em casa?</summary><p>Uma colher de sopa por xícara, água entre 80 e 90°C (sem ferver) e 5 a 8 minutos abafado. Cada pacote de 40 g rende até 20 xícaras.</p></details>';
     var end = D.createElement("section"); end.className = "cml-cx cml-cx-end"; end.setAttribute("aria-label", "Ver todos os chás");
     end.innerHTML = '<div class="in"><div><h2>Prefere escolher <em>sozinho?</em></h2><p>Todos os chás mistos, trouxinhas e infusões na fruta, com foto e descrição.</p></div><a class="b" href="/chas/">Ver todos os chás <span aria-hidden="true">→</span></a></div>';
     cef.parentNode.insertBefore(faq, cef.nextSibling); faq.parentNode.insertBefore(end, faq.nextSibling);
@@ -832,7 +832,7 @@
       });
       body.setAttribute("data-cur", cur);
       /* cartoes de resultado no padrao dos cards da loja: foto grande em arco, nome inteiro, preco, cashback e pilula dourada */
-      [].forEach.call(body.querySelectorAll(".cef-card"), function (c) { if (c.__nx) return; c.__nx = 1; var h = c.querySelector("h3"), pr = c.querySelector(".cef-pr b"), th = c.querySelector(".cef-th"); if (th && th.style.backgroundImage) th.style.backgroundImage = th.style.backgroundImage.replace(/-(240|480)-0\./, "-640-0."); if (h && !c.querySelector(".cef-eb2")) h.insertAdjacentHTML("beforebegin", '<span class="cef-eb2">Chá misto · 40g</span>'); if (pr) { var v = parseFloat((pr.textContent || "").replace(/[^0-9,]/g, "").replace(",", ".")); if (v) pr.parentNode.insertAdjacentHTML("beforeend", '<span class="cef-cb">+ <b>R$ ' + (v * 0.05).toFixed(2).replace(".", ",") + '</b> de cashback</span>'); } });
+      [].forEach.call(body.querySelectorAll(".cef-card"), function (c) { if (c.__nx) return; c.__nx = 1; var h = c.querySelector("h3"), pr = c.querySelector(".cef-pr b"), th = c.querySelector(".cef-th"); if (th && th.style.backgroundImage) th.style.backgroundImage = th.style.backgroundImage.replace(/-(240|480)-0\./, "-640-0."); if (h && !c.querySelector(".cef-eb2")) h.insertAdjacentHTML("beforebegin", '<span class="cef-eb2">Chá misto · 40 g</span>'); if (pr) { var v = parseFloat((pr.textContent || "").replace(/[^0-9,]/g, "").replace(",", ".")); if (v) pr.parentNode.insertAdjacentHTML("beforeend", '<span class="cef-cb">+ <b>R$ ' + (v * 0.05).toFixed(2).replace(".", ",") + '</b> de cashback</span>'); } });
       var pb = body.querySelector(".cef-pane .cef-btn[data-go]"), dis, ctaTx, href = "", hint = "";
       if (cur === 1) { dis = true; ctaTx = "Ver os chás que combinam"; hint = "Escolha ao lado como prefere"; }
       else if (cur === 2) { if (st.mode === "ingrediente") { dis = !pb || pb.disabled; ctaTx = ings.length ? "Ver chás com " + ings.length + (ings.length > 1 ? " ingredientes" : " ingrediente") : "Ver os chás que combinam"; hint = dis ? "Toque em pelo menos um ingrediente" : ""; } else { dis = true; ctaTx = "Ver os chás que combinam"; hint = "Toque na sua opção ao lado"; } }
@@ -842,7 +842,7 @@
         + '<div><dt>Sua escolha</dt><dd>' + (vals[2] ? E(vals[2]) : "<i>a definir</i>") + '</dd></div>'
         + '<div><dt>Só sem cafeína</dt><dd>' + (cur === 3 ? (caf ? "Sim" : "Não") : "<i>a definir</i>") + '</dd></div>'
         + '<div><dt>Chás que combinam</dt><dd>' + (cur === 3 ? (cnt ? cnt + (cnt > 1 ? " chás" : " chá") : "nenhum") : "<i>a definir</i>") + '</dd></div></dl>'
-        + '<div class="tt"><span>Chás mistos artesanais</span><b>11</b></div><p class="pz">40g · 20 xícaras por pacote · feitos à mão em SC</p>'
+        + '<div class="tt"><span>Chás mistos artesanais</span><b>11</b></div><p class="pz">40 g · 20 xícaras por pacote · feitos à mão em SC</p>'
         + '<button type="button" class="cx-go"' + (dis ? " disabled" : "") + (href ? ' data-href="' + href + '"' : "") + '>' + E(ctaTx) + '</button>' + (hint ? '<p class="hn">' + E(hint) + '</p>' : "")
         + '<p class="nt">Sem cadastro. Pode refazer quantas vezes quiser.</p>';
     }
@@ -2141,10 +2141,10 @@ setInterval(tick,1000);
 /* 21/11/2026: cards com sobretitulo (categoria) + nome do produto, sem descritivo */
 ;(function(){try{var D=document;if(window.__cmlCx6)return;window.__cmlCx6=1;
 var CM="Chá misto",CF="Chá na fruta",FD="Fruta desidratada",GR="Granola",XI="Xícara",PC="Presente corporativo";
-var C={224678493:[CM,"Sereníssimo 40g"],224678609:[CM,"Sport 40g"],228278848:[CM,"Intenso 40g"],343019488:[CM,"Gestação 40g"],343019491:[CM,"Lactação 40g"],343019493:[CM,"Ciclo 40g"],343019494:[CM,"Maturidade 40g"],343019497:[CM,"Performance 40g"],343019505:[CM,"Estética 40g"],350838426:[CM,"Quentão 40g"],345698613:[CM,"Durex 80g (lata)"],273215028:[CM,"Imuny 40g"],382699798:["Combo de chás mistos","Intenso, Sereníssimo e Performance"],382766044:["Combo de chás mistos","Intenso, Sereníssimo e Performance"],
+var C={224678493:[CM,"Sereníssimo 40 g"],224678609:[CM,"Sport 40 g"],228278848:[CM,"Intenso 40 g"],343019488:[CM,"Gestação 40 g"],343019491:[CM,"Lactação 40 g"],343019493:[CM,"Ciclo 40 g"],343019494:[CM,"Maturidade 40 g"],343019497:[CM,"Performance 40 g"],343019505:[CM,"Estética 40 g"],350838426:[CM,"Quentão 40 g"],345698613:[CM,"Durex 80 g (lata)"],273215028:[CM,"Imuny 40 g"],382699798:["Combo de chás mistos","Intenso, Sereníssimo e Performance"],382766044:["Combo de chás mistos","Intenso, Sereníssimo e Performance"],
  224679048:[CF],224679101:[CF],224679381:[CF],224679530:[CF],227899802:[CF],224679971:[CF],311682784:[CF],
- 224675737:["Chocoleve","Laranja"],382762068:["Chocoleve","Maçã"],382762073:["Chocoleve","Banana"],382762078:["Chocoleve","Abacaxi"],224676858:[GR,"Salgada 250g"],224676951:[GR,"Doce 250g"],355684676:[GR,"Low Carb 250g"],355685956:[GR,"Choconuts 250g"],
- 274973417:[FD,"Tangerina 50g"],274973736:[FD,"Banana 50g"],274973940:[FD,"Abacaxi 50g"],274987046:[FD,"Banacô 50g"],348235485:["Snack","Stroopwafel · 2 un"],
+ 224675737:["Chocoleve","Laranja"],382762068:["Chocoleve","Maçã"],382762073:["Chocoleve","Banana"],382762078:["Chocoleve","Abacaxi"],224676858:[GR,"Salgada 250 g"],224676951:[GR,"Doce 250 g"],355684676:[GR,"Low Carb 250 g"],355685956:[GR,"Choconuts 250 g"],
+ 274973417:[FD,"Tangerina 50 g"],274973736:[FD,"Banana 50 g"],274973940:[FD,"Abacaxi 50 g"],274987046:[FD,"Banacô 50 g"],348235485:["Snack","Stroopwafel · 2 un"],
  227621935:[XI,"Vidro Duplo"],343266132:[XI,"Good Morning"],343267114:[XI,"Bird"],343267777:[XI,"Flowers com Infusor"],227622893:["Infusor","Inox"],343268662:["Garrafa","Vidro com Infusor"],361795954:["Chaleira","Vidro com Infusor"],361796019:["Chaleira","Vidro com Filtro"],352096199:["Cuidado diário","Raspador de Cobre para Língua"],351015840:["Presente","Embalagem de Presente"],371646209:["Vale-presente","Cartão Presente"],
  313665100:["Presente mais famoso","Ternura"],343280690:["Presente querido","Flowers"],311670419:["Presente para mães","Materna"],344326858:["Presente exclusivo","Desdobramento"],345619388:["Kit degustação","Best Sellers"],379081240:["Presente de Natal","Natal Feliz"],382699778:["Presente executivo","Natal Feliz em quantidade"],382700088:[PC,"Flowers em quantidade"],
  381152450:[PC,"Pausa"],381152464:[PC,"Flowers Tropical"],381152487:[PC,"Snack Tropical"],381152499:[PC,"Café da Manhã"],381152515:[PC,"Queridinho"],381152535:[PC,"Para Aquela Pessoa"]};
