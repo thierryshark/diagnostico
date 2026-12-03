@@ -145,3 +145,5 @@ html body .cml-sat>p{font-size:14px!important}
 html body .js-product-info.product-info{gap:14px!important}
 html body #ns-block-product_prices.product-group-prices{gap:0!important}
 html body #ns-block-product_prices #ns-block-product_price{margin-top:0!important}
+html body #ns-block-product_purchase_form.product-group{gap:14px!important;padding-top:0!important}
+html body #ns-block-product_purchase_form #product_form{margin-top:0!important}
