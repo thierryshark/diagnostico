@@ -448,7 +448,6 @@ var n=0;(function l(){var a=false,b=false;try{a=head();b=body()}catch(e){a=b=tru
 })();
 
 /* Chef Mais Leve: no celular, o botao flutuante do WhatsApp some enquanto a barra do pedido do Montador de Presentes estiver na tela (evita cobrir o botao principal). 31/10/2026 */
-(function(){if(window.__cmlWaNatal)return;window.__cmlWaNatal=1;if(document.getElementById("cml-wa-natal"))return;var s=document.createElement("style");s.id="cml-wa-natal";s.textContent="@media(max-width:767px){body:has(.cmn-meter) a.btn-whatsapp,body:has(.cmn-meter) .js-btn-fixed-bottom.btn-whatsapp,body:has(.cmn-meter) [class*=btn-whatsapp]{display:none!important}}";(document.head||document.documentElement).appendChild(s)})();
 
 
 /* Chef Mais Leve: SITE PREMIUM ETAPA 1 (01/11/2026). Barrinha unica (Presente, Compra rapida, WhatsApp), topo fino, abertura da Black em tela cheia, faixa de beneficios, bloco do Natal com atalhos e menu. Para desfazer: apague este bloco inteiro (do comentario ate o fim). */

@@ -2715,21 +2715,6 @@ var mo=new MutationObserver(function(){fx()});var w=0;(function o(){var hd=D.que
 
 
 /* 22/11/2026: temporizador da Black nas paginas de produto de kits e combos (23/11: tirado das categorias). */
-;(function(){try{if(window.__cmlTk)return;window.__cmlTk=1;var D=document;
-var START=Date.UTC(2026,10,22,15,0,0),END=Date.UTC(2026,11,1,2,59,59);
-var RX=/^\/(produtos\/(kit|combo|kitl|ciclo-materna|trio-de-chas)[^\/]*\/?)$/;
-if(!RX.test(location.pathname))return;
-function z(n){return(n<10?"0":"")+n}
-function left(){var now=Date.now();if(now>END)return null;var pre=now<START;var s=Math.floor(((pre?START:END)-now)/1000);return{pre:pre,d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60}}
-var CSS=".cx5-kt{margin:14px 0 4px}.cx5-kt .cx5-in{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 14px;border-radius:14px;background:radial-gradient(120% 140% at 50% 0%,#1c1c1a 0%,#0b0b0a 70%);border:1px solid rgba(223,174,88,.28);font-family:Poppins,sans-serif;color:#f6efe9}.cx5-kt .t{display:flex;flex-direction:column;gap:3px}.cx5-kt .t span{font:500 10.5px/1.2 Poppins,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#dfae58}.cx5-kt .t b{font:600 14px/1.25 Poppins,sans-serif;color:#f6efe9}.cx5-kt .u{display:flex;gap:6px}.cx5-kt .u div{min-width:48px;padding:6px 4px;border-radius:10px;background:rgba(246,239,233,.06);border:1px solid rgba(223,174,88,.22);text-align:center}.cx5-kt .u b{display:block;font:600 19px/1 Poppins,sans-serif;color:#f3d48b;font-variant-numeric:tabular-nums}.cx5-kt .u small{display:block;margin-top:3px;font:500 9px/1 Poppins,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#cfc6b8}@media(max-width:767px){.cx5-kt .u div{min-width:44px}}";
-function css(){if(D.getElementById("cml-cx5k"))return;var s=D.createElement("style");s.id="cml-cx5k";s.textContent=CSS;(D.head||D.documentElement).appendChild(s)}
-function html(){return'<div class="cx5-in"><div class="t"><span>Black Friday na Chef</span><b></b></div><div class="u"><div><b class="d">00</b><small>dias</small></div><div><b class="h">00</b><small>horas</small></div><div><b class="m">00</b><small>min</small></div><div><b class="s">00</b><small>seg</small></div></div></div>'}
-function anchor(){if(/^\/produtos\//.test(location.pathname)){var c=D.querySelector(".dh .dh-txt .ctas");if(c)return{el:c,how:"before",cls:"cx5-kt"};return null}return null}
-function tick(){var t=left();var el=D.querySelector(".cx5-kt");if(!t){if(el)el.remove();return}var a=anchor();if(!a)return;css();
- if(!el){el=D.createElement("div");el.className=a.cls;el.innerHTML=html()}if(a.how==="before"){if(el.nextElementSibling!==a.el)a.el.parentNode.insertBefore(el,a.el)}else if(a.el.nextElementSibling!==el)a.el.parentNode.insertBefore(el,a.el.nextSibling)
- var tt=t.pre?"A Black começa em":"Preço de Black até 30/11 às 23h59";var q=function(c){return el.querySelector(c)};if(q(".t b").textContent!==tt)q(".t b").textContent=tt;q("b.d").textContent=z(t.d);q("b.h").textContent=z(t.h);q("b.m").textContent=z(t.m);q("b.s").textContent=z(t.s)}
-tick();setInterval(tick,1000);
-}catch(e){}})();
 
 
 /* 38) Cabecalho some ao descer e volta ao subir; as duas barras de anuncio ficam sempre fixas (22/11/2026) */
