@@ -728,7 +728,7 @@
         + '<a class="cml-hl-c t-blk" href="/ofertas/"><span class="k">Até 22/11</span><h3>Esquenta Black, <em>preços de Black</em></h3><p>Combos com 15% off e 5% no Pix, enquanto durar o estoque.</p><span class="ar" aria-hidden="true">→</span></a>'
         + '<a class="cml-hl-c t-nat" href="/monte-seu-presente/"><span class="k">Presentes · feito à mão</span><h3>Monte o presente <em>de quem você ama</em></h3><p>Caixa, itens e cartão escrito à mão, para a família, a equipe e clientes.</p><span class="ar" aria-hidden="true">→</span></a>'
         + '<a class="cml-hl-c t-cef" href="/encontre-seu-cha/"><span class="k">Em 1 minuto</span><h3>Encontre <em>o seu chá</em></h3><p>Dois toques e os chás que combinam com você.</p><span class="ar" aria-hidden="true">→</span></a>'
-        + '<a class="cml-hl-c t-clb" href="/clube-chef/"><span class="nv">Novo</span><span class="k">Assinatura</span><h3>Clube Chef, <em>um ritual por mês</em></h3><p>Uma caixa montada pela nossa curadoria para o seu paladar e o seu momento.</p><span class="ar" aria-hidden="true">→</span></a>'
+        + '<a class="cml-hl-c t-clb" href="/clube-chef/"><span class="nv">Novo</span><span class="k">Assinatura</span><h3>Clube Chef, <em>um ritual por mês</em></h3><p>Chá, infusão, snack e brinde todo mês, com frete grátis e sem fidelidade.</p><span class="ar" aria-hidden="true">→</span></a>'
         + '</div>';
       rk.parentNode.insertBefore(hl, rk.nextSibling);
     }
