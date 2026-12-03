@@ -102,10 +102,14 @@ html body nav.c1-dock .lb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){
 /* selo Novo do menu: 14 px */
 html body .cml-nv-new:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font-size:14px!important;line-height:1!important;letter-spacing:.02em!important}
 /* cx50 (03/12/2026): textos do Cashing com 14 px (selo do brinde nas fotos e bloco do brinde no produto); o selinho de 9,5 px sai, o texto ao lado ja diz Brinde gratis */
-html body [data-slot-item^=gifts-highlight] span:not(#a1):not(#a2){font-size:14px!important;line-height:1.2!important}
+html body [data-slot-item=gifts-highlight-pdp] span:not(#a1):not(#a2){font-size:14px!important;line-height:1.2!important}
+html body .js-item-product [data-slot-item^=gifts-highlight] span:not(#a1):not(#a2){font-size:12.5px!important;line-height:1.2!important;white-space:nowrap!important}
 html body [data-slot-item=gifts-offer] :is(span,p,small):not(#a1):not(#a2){font-size:14px!important;line-height:1.35!important}
 html body [data-slot-item=gifts-offer] span[class*="-mi-bottom-"]:not(#a1):not(#a2){display:none!important}
 /* cx51 (03/12/2026): titulos de cartao sem italico fino (o italico fica so nos titulos de secao); setas dos carrosseis com 44 px (regra original ajustada); bolinhas do banner com area de toque maior */
 html body :is(.cml-hl-c h3,.cv .t h3,div.t>h3,div.t h3) em:not(#a1):not(#a2):not(#a3){font-style:normal!important;font-weight:500!important}
 html body #ns-section-slideshow .swiper-pagination-bullet:not(#a1){position:relative}
 html body #ns-section-slideshow .swiper-pagination-bullet:not(#a1)::after{content:"";position:absolute;inset:-14px -6px}
+/* cx52 (03/12/2026): opcao escolhida do produto com sinal de check, alem da cor */
+html body .js-product-detail .js-variant-button.btn-variant.selected:not(#a1):not(#a2){position:relative}
+html body .js-product-detail .js-variant-button.btn-variant.selected:not(#a1):not(#a2)::after{content:"\2713";position:absolute;top:5px;right:8px;font:700 14px/1 Poppins,sans-serif;color:#a65a14}
