@@ -1027,8 +1027,9 @@ function head(pd){var h=pd.querySelector("h1.js-product-name");if(!h||h.__c3)ret
  h.innerHTML=html+(tail?'<span class="c3-vh"> '+esc(tail)+'</span>':"");h.setAttribute("aria-label",full);
  var ey=D.createElement("p");ey.className="c3-ey";var kd=kind(full);ey.textContent=[kd,tail.toLowerCase().replace(/\s+/g," ")].filter(Boolean).join(" · ");if(ey.textContent)h.parentNode.insertBefore(ey,h);
  return true}
+function pedidos(pd){var w=window,ip=document.querySelector('#product_form input[name="add_to_cart"],.js-product-form input[name="add_to_cart"]'),id=ip?String(ip.value):"",rk=w.__cmlRk,o=null;if(!rk&&!w.__cmlRkP){w.__cmlRkP=1;fetch("https://cdn.jsdelivr.net/gh/thierryshark/diagnostico@main/chefmaisleve-midia/dados/rank.json?v="+Math.floor(Date.now()/36e5)).then(function(x){return x.json()}).then(function(j){w.__cmlRk||(w.__cmlRk=j);var q=pd.querySelector(".c3-prt");q&&(q.__h="");proof(pd)}).catch(function(){})}if(!rk||!id)return"";if(rk.all&&rk.all[id]!=null)o=rk.all[id];else(rk.items||[]).forEach(function(i){String(i.id)===id&&(o=i.orders)});return o>=10?o+" pedidos":""}
 function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return false;var p=pd.querySelector(".c3-prt");
- var sold=pd.querySelector(".product-sold-count"),st=sold?sold.textContent.replace(/\s+/g," ").trim().toLowerCase():"";
+ var sold=pd.querySelector(".product-sold-count"),st=pedidos(pd);
  var cnt=[].filter.call(pd.querySelectorAll(".product-content span"),function(s){return/^\(\d+\)$/.test(s.textContent.trim())})[0];
  var n=-1,avg=0,box=null;if(cnt){box=cnt;while(box.parentElement&&box.parentElement!==h.parentElement)box=box.parentElement;n=parseInt(cnt.textContent.replace(/\D/g,""),10)||0;var s=0,ws=box.querySelectorAll("clipPath rect, clippath rect");[].forEach.call(ws,function(r){s+=(parseFloat(r.getAttribute("width"))||0)/20});avg=ws.length?s:0}
  var parts=[];if(n>0)parts.push('<span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></i><b>'+(avg?avg.toFixed(1).replace(".",","):"5,0")+'</b></span><span>'+n+(n===1?" avaliação":" avaliações")+'</span>');
