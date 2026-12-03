@@ -169,3 +169,5 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - 03/12 10h52 (13h52 UTC): v60 publicada pelo Thierry (pacote 65d823d, que soma a tarefa diária e as duas rodadas de outra conversa). Conferido no ar: pacote 65d823d, WhatsApp abaixo do Comprar, "Para quem é" com o aviso da artemísia no Ciclo, home sem erro no console. Temas: v60 no ar, v59 anterior (para voltar), "v59 (2)" sobrando (cópia da atualização da Nuvemshop, sem nada novo; apagar fica com o Thierry). Comparar 14 dias depois: 17/12.
 
 - 03/12 tarde: v61 nota Google, menu renomeado, página antiga eliminada
+
+- 03/12 12h: v61 publicada (foto da família Douglas, Thierry e Cris sem logo Shein; título "Feito em família"; menu "Presentes de Natal" via site.css, remover depois de 25/12). Rascunhos v59 apagados; novo rascunho v62 = 15035282.
