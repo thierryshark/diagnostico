@@ -1034,8 +1034,9 @@ function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return fal
  var n=-1,avg=0,box=null;if(cnt){box=cnt;while(box.parentElement&&box.parentElement!==h.parentElement)box=box.parentElement;n=parseInt(cnt.textContent.replace(/\D/g,""),10)||0;var s=0,ws=box.querySelectorAll("clipPath rect, clippath rect");[].forEach.call(ws,function(r){s+=(parseFloat(r.getAttribute("width"))||0)/20});avg=ws.length?s:0}
  var parts=[];if(n>0)parts.push('<span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></i><b>'+(avg?avg.toFixed(1).replace(".",","):"5,0")+'</b></span><span>'+n+(n===1?" avaliação":" avaliações")+'</span>');
  if(st)parts.push("<span>"+esc(st)+"</span>");
+ if(!p){p=D.createElement("div");p.className="c3-prt";h.parentNode.insertBefore(p,h.nextSibling)}
  var html=parts.join("");if(!html)return!!sold||D.readyState==="complete";
- if(!p){p=D.createElement("div");p.className="c3-prt";h.parentNode.insertBefore(p,h.nextSibling)}if(p.__h!==html){p.__h=html;p.innerHTML=html}
+if(p.__h!==html){p.__h=html;p.innerHTML=html}
  if(box&&box!==h&&!box.contains(h)&&!box.classList.contains("c3-hide"))box.classList.add("c3-hide");
  [].forEach.call(pd.querySelectorAll(".product-content *"),function(e){if(e.children.length<3&&/um dos mais vendidos/i.test(e.textContent)&&!e.classList.contains("c3-hide")){var t=e;while(t.parentElement&&t.parentElement.textContent.trim()===t.textContent.trim()&&t.parentElement!==h.parentElement)t=t.parentElement;t.classList.add("c3-hide")}});
  return n>=0}
