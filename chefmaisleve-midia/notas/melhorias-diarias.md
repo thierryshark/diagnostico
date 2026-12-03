@@ -167,3 +167,5 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
   - Já estavam feitos (itens da lista): sugestões ao abrir a busca ("Mais procurados"), CEP com teclado numérico, degradê nas abas que rolam, Encontre seu chá logo depois dos mais pedidos, banner abrindo com o Natal (gira sozinho a cada 7 s).
   - Depende do Thierry: link do perfil do Google (para a "Nota 5,0" virar link), texto do Clube Chef, menu Presentes de Natal, foto da Cris com ele, apagar a página antiga /presentes-de-natal/ do painel (ainda aparece no mapa do site, mesmo redirecionada).
 - 03/12 10h52 (13h52 UTC): v60 publicada pelo Thierry (pacote 65d823d, que soma a tarefa diária e as duas rodadas de outra conversa). Conferido no ar: pacote 65d823d, WhatsApp abaixo do Comprar, "Para quem é" com o aviso da artemísia no Ciclo, home sem erro no console. Temas: v60 no ar, v59 anterior (para voltar), "v59 (2)" sobrando (cópia da atualização da Nuvemshop, sem nada novo; apagar fica com o Thierry). Comparar 14 dias depois: 17/12.
+
+- 03/12 tarde: v61 nota Google, menu renomeado, página antiga eliminada
