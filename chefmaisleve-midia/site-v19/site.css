@@ -71,7 +71,7 @@ html body .js-head-main:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6)::b
 html body nav.c1-dock:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6),html body #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:#fffaf5!important}
 /* brinde dentro da barra de atalhos no celular */
 html body nav.c1-dock>.gb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6) .c1-ico{color:#a65a14;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-@media(max-width:767px){html.cml-gbd body #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}html.cml-gbd body nav.c1-dock>.tp:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6),html.cml-gbd body nav.c1-dock>.qb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}}
+html.cml-gbd body #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}@media(max-width:767px){html.cml-gbd body nav.c1-dock>.tp:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6),html.cml-gbd body nav.c1-dock>.qb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}}
 /* pagina de produto: o brinde ja aparece na propria pagina, o botao flutuante cobria o preco */
 html body.template-product #cml-gfab:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){display:none!important}
 /* convite de creator: o link nao corta */
