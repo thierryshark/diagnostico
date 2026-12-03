@@ -171,3 +171,5 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - 03/12 tarde: v61 nota Google, menu renomeado, página antiga eliminada
 
 - 03/12 12h: v61 publicada (foto da família Douglas, Thierry e Cris sem logo Shein; título "Feito em família"; menu "Presentes de Natal" via site.css, remover depois de 25/12). Rascunhos v59 apagados; novo rascunho v62 = 15035282.
+
+- 03/12 13h: rascunho v62 (15035282, pacote ebb6fef), lista das 200: selo "Mais pedido" no produto com mais pedidos de cada categoria (pedidos.json, embaixo da foto); chá misto 40 g com "Até 20 xícaras" no card (na 2a linha do nome, sem mudar altura); "caixa inclusa" saiu da linha de avaliações do produto (quebrava sozinho; a embalagem já diz); botões de fechar das janelas com nome "Fechar" para leitor de tela; "Mais procurados" da busca em 14 px. Testado em 390, 345 e 1920 px; console sem erro. Não deu: nome com "40 g" no card (outro módulo reescreve o nome; padronizar nomes no cadastro com o Thierry); "Já inclusa neste kit" / "Incluso" vem do app de embalagem, fora do tema; título da home "Chef Mais Leve" e descrição do blog vêm do painel.
