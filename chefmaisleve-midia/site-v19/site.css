@@ -128,5 +128,5 @@ html body a.cml-gl:not(#a1){display:block;color:inherit!important;text-decoratio
 html body a.cml-gl:not(#a1) small,html body a.cml-gl:not(#a1) span{text-decoration:underline;text-underline-offset:3px}
 /* cx56 (03/12/2026): foto da Cris e do Thierry no bloco Mae e filho */
 html body .cml-nc .cml-nc-ft:not(#a1){position:relative;margin:0 0 14px;border-radius:10px;overflow:hidden;background:#e8ddd0;aspect-ratio:5/3}
-html body .cml-nc .cml-nc-ft:not(#a1) img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+html body .cml-nc .cml-nc-ft:not(#a1) img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 html body .cml-nc .cml-nc-ft:not(#a1) figcaption{position:absolute;left:10px;bottom:10px;padding:6px 10px;border-radius:10px;background:rgba(246,239,233,.92);color:#2b2916;font:500 14px/1.2 Poppins,sans-serif}

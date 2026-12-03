@@ -745,7 +745,7 @@
     var nc = D.querySelector("main .cml-nc");
     if (nc && !nc.classList.contains("cml-nc2")) {
       nc.classList.add("cml-nc2");
-      var h2 = nc.querySelector("h2"); if (h2) h2.innerHTML = "Mãe e filho, <em>feito à mão em Santa Catarina</em>";
+      var h2 = nc.querySelector("h2"); if (h2) h2.innerHTML = "Feito em família, <em>à mão em Santa Catarina</em>";
       var pp = nc.querySelector(".cml-nc-p"); if (pp) pp.textContent = "Cada chá, snack e caixa sai da nossa cozinha, com ingredientes escolhidos com atenção.";
     }
   }
