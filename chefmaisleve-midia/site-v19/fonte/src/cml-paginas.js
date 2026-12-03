@@ -1274,7 +1274,7 @@ var CDN="https://acdn-us.mitiendanube.com/stores/005/060/752/products/";
 var RG=[["sp","São Paulo",249],["se","Sul, Sudeste e DF",299],["co","Centro-Oeste",359],["ne","Nordeste",459],["no","Norte",599]];
 /* [handle, produto, variante, opcao, nome, preco, foto] */
 var P=[
-["laranja-choco-leve",224675737,1001604994,"Caixa com 10 fatias","Laranja Chocoleve",45,"chatgpt-image-10_05_2026-01_17_27-9828d51df3d5722e8517783866624784"],
+["laranja-choco-leve",224675737,1644205966,"Pacote com 5 fatias","Laranja Chocoleve, 5 fatias",38,"chatgpt-image-10_05_2026-01_17_27-9828d51df3d5722e8517783866624784"],
 ["trouxinha-maca1",224679101,1001586967,null,"Trouxinha de Maçã",59,"chatgpt-image-11_05_2026-14_01_43-9740208ddf11644ef717785189091683",1],
 ["trouxinha-capim-limao",224679048,1001461715,null,"Trouxinha de Capim-Limão",59,"chatgpt-image-11_05_2026-13_29_58-1bdcdbc50476fe8e1117785170056355",1],
 ["trouxinha-frutas-vermelhas",224679381,1001587918,null,"Trouxinha de Frutas Vermelhas",59,"chatgpt-image-11_05_2026-13_44_46-012a958c8d9d0aa41c17785178915547",1],
