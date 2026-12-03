@@ -94,3 +94,5 @@ Temas: só o publicado, a versão anterior e UM rascunho de trabalho. Antes de m
 03/12/2026: limpeza feita direto no pack.js (o fonte não reproduz mais o pacote): funções da página antiga de Natal (/presentes-de-natal/, #cml-natal, CML_NST, natf, natw), da página de Ofertas (/ofertas/, #cml-bk) e do card da Black (#cml-bko) esvaziadas; links "Ofertas" e "Em oferta" tirados da árvore de categorias; Compra rápida não busca mais /ofertas/. Ao reconstruir pelo fonte, repetir essas remoções.
 
 - NATAL-2026: regra no fim do site.css troca o nome do menu "Monte seu presente" por "Presentes de Natal" (o painel não grava o nome em pt_BR). Remover depois de 25/12.
+
+- 03/12 (v65): site.css dividido. site-home.css (regras usadas só na home) e site-prod.css (só na página de produto) carregam só nessas páginas, pelo script logo depois do site.css no header.json. Classificação feita medindo, em 20 páginas, quais regras encontram elementos (ferramenta em /tmp/split). Regra nova: estilo que só serve à home vai no site-home.css; só ao produto, no site-prod.css; o resto no site.css.
