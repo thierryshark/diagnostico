@@ -1036,7 +1036,7 @@ function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return fal
  if(st)parts.push("<span>"+esc(st)+"</span>");
  if(!p){p=D.createElement("div");p.className="c3-prt";h.parentNode.insertBefore(p,h.nextSibling)}
  var html=parts.join("");if(!html)return!!sold||D.readyState==="complete";
-if(p.__h!==html){p.__h=html;p.innerHTML=html}
+if(p.__h!==html){p.__h=html;var gl=p.querySelector(".cmlgl");p.innerHTML=html;gl&&p.appendChild(gl)}
  if(box&&box!==h&&!box.contains(h)&&!box.classList.contains("c3-hide"))box.classList.add("c3-hide");
  [].forEach.call(pd.querySelectorAll(".product-content *"),function(e){if(e.children.length<3&&/um dos mais vendidos/i.test(e.textContent)&&!e.classList.contains("c3-hide")){var t=e;while(t.parentElement&&t.parentElement.textContent.trim()===t.textContent.trim()&&t.parentElement!==h.parentElement)t=t.parentElement;t.classList.add("c3-hide")}});
  return n>=0}
