@@ -1039,7 +1039,7 @@ function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return fal
  if(box&&box!==h&&!box.classList.contains("c3-hide"))box.classList.add("c3-hide");
  [].forEach.call(pd.querySelectorAll(".product-content *"),function(e){if(e.children.length<3&&/um dos mais vendidos/i.test(e.textContent)&&!e.classList.contains("c3-hide")){var t=e;while(t.parentElement&&t.parentElement.textContent.trim()===t.textContent.trim()&&t.parentElement!==h.parentElement)t=t.parentElement;t.classList.add("c3-hide")}});
  return n>=0}
-function price(pd){var pc=pd.querySelector(".js-price-container");if(!pc)return false;var pr=pd.querySelector("#price_display")||pd.querySelector(".js-price-display");var v=pr?num(pr.textContent):0;var ins=pd.querySelector(".js-max-installments-container");if(ins)ins.classList.toggle("c3-hide",v>0&&v<50);
+function price(pd){var pc=pd.querySelector(".js-price-container");if(!pc)return false;var pr=pd.querySelector("#price_display")||pd.querySelector(".js-price-display");var v=pr?num(pr.textContent):0;var ins=pd.querySelector(".js-max-installments-container");if(ins)ins.style.setProperty("display",v>0&&v<50?"none":"","important");
  var pix=pd.querySelector(".product-payment-discount");if(pix){var pct=(pix.textContent.match(/(\d+)\s*%/)||[])[1];if(pct&&pix.getAttribute("data-c3")!==pct+"% off no Pix")pix.setAttribute("data-c3",pct+"% off no Pix")}
  var cb=pc.querySelector(".c3-cb");if(!cb){cb=D.createElement("p");cb.className="c3-cb";pc.appendChild(cb)}var hh=v>0?'+ <b>'+brl(Math.round(v*5)/100)+'</b> de cashback':"";if(cb.__h!==hh){cb.__h=hh;cb.innerHTML=hh;cb.hidden=!hh}
  if(pr&&!pr.__c3o){pr.__c3o=1;try{new MutationObserver(function(){price(pd)}).observe(pr,{childList:true,characterData:true,subtree:true})}catch(e){}}
