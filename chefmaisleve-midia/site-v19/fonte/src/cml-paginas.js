@@ -302,7 +302,7 @@
   "html body .cml-hl-c p{margin:0;font:300 13.5px/1.5 Poppins,sans-serif;color:rgba(246,239,233,.8);max-width:30ch}",
   "html body .cml-hl-c .ar{margin-top:auto;align-self:flex-end;width:40px;height:40px;border-radius:50%;border:1px solid rgba(223,174,88,.6);display:grid;place-items:center;color:#f3d48b;font:300 18px/1 Poppins,sans-serif;transition:background .2s,color .2s}html body .cml-hl-c:hover .ar{background:#dfae58;color:#0b0a08}",
   "html body .cml-hl-c.t-blk{background:radial-gradient(120% 90% at 20% 0%,#24211a 0%,#121109 58%,#0c0b08 100%);border-color:rgba(223,174,88,.5)}",
-  "html body .cml-hl-c.t-blk:before{content:'BLACK';position:absolute;right:-6px;bottom:-14px;z-index:-1;font:800 64px/1 Poppins,sans-serif;letter-spacing:.04em;color:rgba(223,174,88,.07);pointer-events:none}",
+  "html body .cml-hl-c.t-blk:before{content:'BLACK';position:absolute;right:-6px;bottom:-14px;z-index:-1;font:700 64px/1 Poppins,sans-serif;letter-spacing:.04em;color:rgba(223,174,88,.07);pointer-events:none}",
   "html body .cml-hl-c.t-nat{background:radial-gradient(110% 90% at 20% 15%,#5b5730 0%,#565229 55%,#403d1e 100%)}",
   "html body .cml-hl-c.t-cef{background:radial-gradient(120% 90% at 25% 15%,#b8651a 0%,#8f4d12 55%,#6b3a0c 100%);border-color:rgba(243,212,139,.4)}html body .cml-hl-c.t-cef .k{color:#f3d48b}",
   "html body .cml-hl-c.t-clb{background:radial-gradient(110% 90% at 35% 25%,#565229 0%,#565229 45%,#403d1e 100%)}",
@@ -1377,38 +1377,7 @@ css();load(function(){run();try{new MutationObserver(soon).observe(D.body||D.doc
    Mostra onde a pessoa esta (Inicio, Mais pedidos, Explorar, Quem provou, Nossa historia, Duvidas, Nossa rotina, Contato)
    e leva direto para a etapa clicada. Cada etapa encaixa no topo da tela ao rolar (encaixe suave, nao trava a rolagem).
    Para desligar: HOME_NAV = 0 (guia) e HOME_SNAP = 0 (encaixe). */
-;(function(){try{var HOME_NAV=1,HOME_SNAP=0;if(!HOME_NAV||window.__cmlHomeNav)return;if(location.pathname!=="/")return;window.__cmlHomeNav=1;var D=document;
-var css=".cml-hn{position:fixed;right:8px;top:50%;transform:translateY(-50%);z-index:40;display:none;flex-direction:column;gap:2px;padding:8px 4px;border-radius:999px;background:rgba(255,250,245,.42);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(166,90,20,.14);font-family:Poppins,system-ui,sans-serif}"
-+".cml-hn a{position:relative;display:flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;text-decoration:none!important;outline:0}"
-+".cml-hn a i{display:block;width:7px;height:7px;border-radius:50%;background:rgba(255,250,245,.38);transition:width .25s,height .25s,background .25s,box-shadow .25s}"
-+".cml-hn a:hover i{background:#a65a14}"
-+".cml-hn a.on i{width:11px;height:11px;background:#a65a14;box-shadow:0 0 0 4px rgba(166,90,20,.18)}"
-+".cml-hn a b{position:absolute;right:36px;top:50%;transform:translate(6px,-50%);white-space:nowrap;padding:6px 12px;border-radius:999px;background:rgba(255,250,245,.88);border:1px solid rgba(166,90,20,.22);color:#2b2916;font:500 12px/1 Poppins,sans-serif;letter-spacing:.02em;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}"
-+".cml-hn a b em{font-style:normal;color:#a65a14;margin-right:6px;font-weight:600}"
-+".cml-hn a:hover b,.cml-hn a:focus-visible b{opacity:1;transform:translate(0,-50%)}"
-+".cml-hn:hover a.on b{opacity:0}.cml-hn a.on b{opacity:.0}.cml-hn a.on:hover b{opacity:1}"
-+".cml-hn a:focus-visible i{box-shadow:0 0 0 3px #a65a14}.cml-hn a.fl b{opacity:1!important;transform:translate(0,-50%)!important}"
-+"@media(min-width:1024px){.cml-hn{display:flex}"+(HOME_SNAP?"html.cml-hsnap{scroll-snap-type:y proximity}html.cml-hsnap .cml-hs{scroll-snap-align:start;scroll-margin-top:var(--cml-hh,90px)}":"")+"}"
-+"@media(prefers-reduced-motion:reduce){html.cml-hsnap{scroll-snap-type:none}}";
-var st=D.createElement("style");st.id="cml-hn-css";st.textContent=css;(D.head||D.documentElement).appendChild(st);
-var STEPS=[["Início",function(m){return m.querySelector('[id^="ns-section-custom"]:not([id="ns-section-custom_1793296994543"])')||m.firstElementChild}],
-["Mais pedidos",function(m){return D.getElementById("ns-section-icon_text")||m.querySelector(".c2-rk")}],
-["Explorar",function(){return D.getElementById("cml-hl")||D.getElementById("cml-cats")}],
-["Quem provou",function(m){var k=[].filter.call(m.children,function(x){return x.shadowRoot&&x.offsetHeight>100})[0];return k||null}],
-["Nossa história",function(m){return m.querySelector(".cml-nc")}],
-["Dúvidas",function(m){return m.querySelector('[id^="ns-section-faq"]')}],
-["Nossa rotina",function(m){return m.querySelector('[id^="ns-section-instagram-feed"]')}],
-["Contato",function(){return D.querySelector("footer")}]];
-var nav=null,els=[],io=null;
-function hh(){var h=D.querySelector(".js-head-main");var v=h?Math.round(h.getBoundingClientRect().height):90;D.documentElement.style.setProperty("--cml-hh",(v+8)+"px")}
-function build(){var m=D.querySelector("main");if(!m||!D.body)return false;var found=STEPS.map(function(s){try{var e=s[1](m);return e&&(e.offsetHeight>0||/instagram/.test(e.id||""))?e:null}catch(x){return null}});var sig=found.map(function(e){return e?1:0}).join("");if(nav&&nav.__sig===sig)return found.filter(Boolean).length>=8;
-if(!nav){nav=D.createElement("nav");nav.className="cml-hn";nav.setAttribute("aria-label","Etapas da página");D.body.appendChild(nav);nav.addEventListener("click",function(ev){var a=ev.target.closest("a[data-i]");if(!a)return;ev.preventDefault();var e=els[+a.getAttribute("data-i")];if(!e)return;hh();var top=e.getBoundingClientRect().top+scrollY-(parseInt(getComputedStyle(D.documentElement).getPropertyValue("--cml-hh"))||90);if(e.tagName==="FOOTER")top=Math.min(top,D.documentElement.scrollHeight-innerHeight);scrollTo({top:Math.max(0,top),behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})})}
-nav.__sig=sig;els=[];var h="",n=0;found.forEach(function(e,i){if(!e)return;e.classList.add("cml-hs");var k=els.length;els.push(e);n++;h+='<a href="#" data-i="'+k+'" aria-label="'+STEPS[i][0]+'"><i></i><b><em>'+(n<10?"0":"")+n+'</em>'+STEPS[i][0]+'</b></a>'});nav.innerHTML=h;
-if(HOME_SNAP)D.documentElement.classList.add("cml-hsnap");hh();watch();active();return found.filter(Boolean).length>=8}
-function active(){if(!nav||!els.length)return;var line=innerHeight*0.38,cur=0;for(var i=0;i<els.length;i++){var r=els[i].getBoundingClientRect();if(r.height<10&&i<els.length-1)continue;if(r.top-line<=0)cur=i}if(innerHeight+scrollY>=D.documentElement.scrollHeight-4)cur=els.length-1;if(nav.__cur!==cur){nav.__cur=cur;var fa=nav.querySelectorAll("a")[cur];if(fa){[].forEach.call(nav.querySelectorAll("a.fl"),function(x){x.classList.remove("fl")});fa.classList.add("fl");clearTimeout(nav.__ft);nav.__ft=setTimeout(function(){fa.classList.remove("fl")},1800)}}[].forEach.call(nav.querySelectorAll("a"),function(a,i){var on=i===cur;a.classList.toggle("on",on);if(on)a.setAttribute("aria-current","step");else a.removeAttribute("aria-current")})}
-var raf=0;function onScroll(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;active()})}
-var w=false;function watch(){if(w)return;w=true;addEventListener("scroll",onScroll,{passive:true});addEventListener("resize",function(){hh();onScroll()})}
-var k=0;(function loop(){var done=false;try{done=build()}catch(e){}if(++k<90&&!done)setTimeout(loop,k<20?500:2000)})()}catch(e){}})();
+;
 
 /* 28) bfMode (21/11/2026): BLACKFRIDAY na Chef. So age com window.__cmlBF ligado (previa ?previa-black=1 ou automatico de 23 a 30/11, ver cml-extra).
    Site claro; a Black aparece em preto e dourado na faixa do topo, no banner principal, nos selos de desconto e na pagina /ofertas/ (que segue escura).
@@ -1541,7 +1510,7 @@ var css=""
 +"html body .cml-faq .accordion-item-toggle-icon svg"+X+",html body .cml-faq .accordion-item-toggle-icon svg *"+X+"{fill:#a65a14!important;color:#a65a14!important}"
 +"html body #ns-section-footer .footer-logos-wrapper"+X+"{display:flex!important;flex-wrap:wrap!important;gap:8px!important;align-items:center}"
 +"html body #ns-section-footer .footer-logos-wrapper img"+X+"{width:56px!important;min-width:56px!important;max-width:none!important;flex:none!important;height:36px!important;object-fit:contain!important;padding:3px 5px!important;box-sizing:border-box!important;background:#fffaf5!important;border-radius:8px!important;image-rendering:auto!important;margin:0!important}"
-+"html body #ns-section-custom_1793321998482 .c1-hand"+X+"{display:block!important;font:800 clamp(52px,7.4vw,112px)/.9 Poppins,sans-serif!important;letter-spacing:.04em!important;text-transform:uppercase!important;padding:0 .06em!important;margin:0 0 -.02em!important;transform:none!important;background-image:linear-gradient(100deg,#b8955a 0%,#e9c77f 30%,#fff3d6 44%,#ffb15c 50%,#fff3d6 56%,#e9c77f 70%,#b8955a 100%)!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:esqSh 5s cubic-bezier(.45,0,.25,1) infinite!important}"
++"html body #ns-section-custom_1793321998482 .c1-hand"+X+"{display:block!important;font:700 clamp(52px,7.4vw,112px)/.9 Poppins,sans-serif!important;letter-spacing:.04em!important;text-transform:uppercase!important;padding:0 .06em!important;margin:0 0 -.02em!important;transform:none!important;background-image:linear-gradient(100deg,#b8955a 0%,#e9c77f 30%,#fff3d6 44%,#ffb15c 50%,#fff3d6 56%,#e9c77f 70%,#b8955a 100%)!important;background-size:260% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;animation:esqSh 5s cubic-bezier(.45,0,.25,1) infinite!important}"
 +"html body #ns-section-custom_1793321998482 h2.c1-blk"+X+"{font-size:clamp(86px,12.4vw,178px)!important;line-height:.92!important;padding:0 .1em .04em!important;margin:0!important;overflow:visible!important;animation-delay:.6s!important}"
 +"html body #ns-section-footer .footer-copyright"+X+",html body #ns-section-footer .cml-fx .lb"+X+"{color:rgba(246,239,233,.82)!important;-webkit-text-fill-color:rgba(246,239,233,.82)!important}"
 +"html body [data-slot=corner_bottom_left] button .c7-cl"+X+"{background:#a65a14!important;color:#fff!important;-webkit-text-fill-color:#fff!important}"
