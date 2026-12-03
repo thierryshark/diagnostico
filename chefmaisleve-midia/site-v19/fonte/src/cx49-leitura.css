@@ -1,0 +1,9 @@
+/* cx49 (02/12/2026): bloco 5 da auditoria, leitura e contraste */
+/* rodape: texto de exemplo dos campos e aviso do cadastro mais legiveis, letra menos fina */
+html body #ns-section-footer#ns-section-footer .c7-fm input::placeholder{color:#f6efe9cc!important}
+html body #ns-section-footer#ns-section-footer .c7-fm input[type=text]:not(#a1),html body #ns-section-footer#ns-section-footer .c7-fm input[type=email]:not(#a1),html body #ns-section-footer#ns-section-footer .c7-fm input[type=tel]:not(#a1){font-weight:400!important}
+html body #ns-section-footer#ns-section-footer .c7-fm p:not(.c7-fe):not(#a1),html body #ns-section-footer#ns-section-footer .c7-fm small:not(#a1),html body #ns-section-footer#ns-section-footer .c7-fm .c4-nt:not(#a1){font-weight:400!important;color:#f6efe9cc!important}
+/* barra de atalhos: rotulos em 400 */
+html body nav.c1-dock .lb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font-weight:400}
+/* selo Novo do menu: 14 px */
+html body .cml-nv-new:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font-size:14px!important;line-height:1!important;letter-spacing:.02em!important}
