@@ -568,7 +568,7 @@ function hero(){var b=D.getElementById("cml-bko");if(!b)return!!(D.body&&!HOME()
 function top(){var b=D.getElementById("cml-bko");if(!b)return;var t=Math.round(b.getBoundingClientRect().top+(window.scrollY||0));if(t>0&&t<400)b.style.setProperty("--c1top",t+"px")}
 function home(){if(!HOME())return true;var s=D.getElementById("ns-section-icon_text");if(!s)return D.readyState!=="loading";if(s.querySelector(".c1-home"))return true;
  var w=D.createElement("div");w.className="c1-home";
- w.innerHTML='<div class="c1-ben"><a href="#frete" class="c7-fr" role="button">'+IC.truck+'<span><b>Frete grátis</b><small>consulte sua região</small></span></a><div>'+IC.card+'<span><b>Até 5x</b><small>ou 5% off no Pix</small></span></div><a href="/politica-de-cashback/">'+IC.coins+'<span><b>5% de volta</b><small>em cashback</small></span></a></div>'
+ w.innerHTML='<div class="c1-ben"><a href="#frete" class="c7-fr" role="button">'+IC.truck+'<span><b>Frete grátis</b><small>a partir de R$\u00a0249 em SP</small></span></a><div>'+IC.card+'<span><b>Até 5x</b><small>ou 5% off no Pix</small></span></div><a href="/politica-de-cashback/">'+IC.coins+'<span><b>5% de cashback</b><small>em todas as compras</small></span></a></div>'
  +'<div class="c1-sc"><a class="c1-feat" href="/monte-seu-presente/"><img src="'+TERNURA+'" alt="Caixa de presente Chef Mais Leve" loading="lazy" decoding="async"><span class="bd"><span class="t">Natal · feito à mão</span><h3>Monte o presente <em>de quem você ama</em></h3><p>Caixa, itens e cartão escrito à mão. Validade com folga para o Natal.</p><span class="go">Montar presente <span aria-hidden="true">→</span></span></span></a>'
  +'<div class="c1-rows"><a href="/ofertas/"><span class="tx"><span class="tt">Até 22/11</span><span class="ti">Esquenta Black, <em>preços de Black</em></span></span><span class="ar" aria-hidden="true">→</span></a><a href="/encontre-seu-cha/"><span class="tx"><span class="tt">Em 1 minuto</span><span class="ti">Encontre <em>o seu chá</em></span></span><span class="ar" aria-hidden="true">→</span></a><a class="c1-dk" href="/kits-presentes/"><span class="tx"><span class="tt">Pronto para presentear</span><span class="ti">Kits <em>com caixa inclusa</em></span></span><span class="ar" aria-hidden="true">→</span></a></div></div>';
  s.appendChild(w);return true}
@@ -760,7 +760,7 @@ function write(c,o,r){var nm=o.nm,link=r.link;
  if(c.classList.contains("c2-oos")!==r.oos)c.classList.toggle("c2-oos",r.oos);
  var im=c.querySelector(".product-item-image-container"),off=c.querySelector(".c2-off");
  if(im&&r.pct>0){if(!off){off=D.createElement("span");off.className="c2-off";im.appendChild(off)}if(off.textContent!=="-"+r.pct+"%")off.textContent="-"+r.pct+"%"}else if(off)off.remove();
- if(r.n>=0){if(r.box&&!r.box.classList.contains("c2-hide"))r.box.classList.add("c2-hide");var rt=c.querySelector(".c2-rt");var h=r.n>0?'<i aria-hidden="true">★</i> '+(r.avg?r.avg.toFixed(1).replace(".",","):"5,0")+' <em>('+r.n+')</em>':"ainda sem avaliações";
+ if(r.n>=0){if(r.box&&!r.box.classList.contains("c2-hide"))r.box.classList.add("c2-hide");var rt=c.querySelector(".c2-rt");var h=r.n>0?'<i aria-hidden="true">★</i> '+(r.avg?r.avg.toFixed(1).replace(".",","):"5,0")+(r.n>=3?' <em>('+r.n+')</em>':""):"ainda sem avaliações";
   if(!rt){rt=D.createElement("span");rt.className="c2-rt";var pc=c.querySelector(".product-item-price-container");if(pc&&pc.parentNode===nm.parentNode)nm.parentNode.insertBefore(rt,pc);else nm.parentNode.insertBefore(rt,nm.nextSibling)}
   if(rt.__h!==h){rt.__h=h;rt.innerHTML=h;rt.classList.toggle("z",r.n===0);rt.setAttribute("aria-label",r.n>0?"Nota "+(r.avg?r.avg.toFixed(1):"5")+" de 5, "+r.n+(r.n===1?" avaliação":" avaliações"):"Ainda sem avaliações")}}
  if(r.cbox&&r.cbox!==nm&&!r.cbox.classList.contains("c2-hide"))r.cbox.classList.add("c2-hide");
@@ -1039,7 +1039,7 @@ function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return fal
  if(box&&box!==h&&!box.classList.contains("c3-hide"))box.classList.add("c3-hide");
  [].forEach.call(pd.querySelectorAll(".product-content *"),function(e){if(e.children.length<3&&/um dos mais vendidos/i.test(e.textContent)&&!e.classList.contains("c3-hide")){var t=e;while(t.parentElement&&t.parentElement.textContent.trim()===t.textContent.trim()&&t.parentElement!==h.parentElement)t=t.parentElement;t.classList.add("c3-hide")}});
  return n>=0}
-function price(pd){var pc=pd.querySelector(".js-price-container");if(!pc)return false;var pr=pd.querySelector("#price_display")||pd.querySelector(".js-price-display");var v=pr?num(pr.textContent):0;
+function price(pd){var pc=pd.querySelector(".js-price-container");if(!pc)return false;var pr=pd.querySelector("#price_display")||pd.querySelector(".js-price-display");var v=pr?num(pr.textContent):0;var ins=pd.querySelector(".js-max-installments-container");if(ins)ins.classList.toggle("c3-hide",v>0&&v<50);
  var pix=pd.querySelector(".product-payment-discount");if(pix){var pct=(pix.textContent.match(/(\d+)\s*%/)||[])[1];if(pct&&pix.getAttribute("data-c3")!==pct+"% off no Pix")pix.setAttribute("data-c3",pct+"% off no Pix")}
  var cb=pc.querySelector(".c3-cb");if(!cb){cb=D.createElement("p");cb.className="c3-cb";pc.appendChild(cb)}var hh=v>0?'+ <b>'+brl(Math.round(v*5)/100)+'</b> de cashback':"";if(cb.__h!==hh){cb.__h=hh;cb.innerHTML=hh;cb.hidden=!hh}
  if(pr&&!pr.__c3o){pr.__c3o=1;try{new MutationObserver(function(){price(pd)}).observe(pr,{childList:true,characterData:true,subtree:true})}catch(e){}}
@@ -1905,7 +1905,7 @@ function hero(){
  var inf=D.getElementById("c9-info");
  if(!inf){inf=D.createElement("section");inf.id="c9-info";inf.className="c9-info";
   inf.innerHTML='<p class="c9-ey">Black Friday · 23 a 30/11</p><h2>Preço de Black, <em>antes da Black</em></h2><p class="c9-tx">Até 22 de novembro, os chás, snacks e kits da casa estão com preço de Black. Tudo continua feito à mão, em família, em Santa Catarina. Os produtos estão separados por faixa de desconto, começando pelos maiores.</p>'
-  +'<div class="c9-bn"><a href="#frete"><b>Frete grátis</b><small>veja o valor da sua região</small></a><a href="/politica-de-cashback/"><b>5% de volta</b><small>em cashback</small></a><a href="#c9-s0"><b>Até 5x sem juros</b><small>ou 5% off no Pix</small></a></div>'
+  +'<div class="c9-bn"><a href="#frete"><b>Frete grátis</b><small>veja o valor da sua região</small></a><a href="/politica-de-cashback/"><b>5% de cashback</b><small>em todas as compras</small></a><a href="#c9-s0"><b>Até 5x sem juros</b><small>ou 5% off no Pix</small></a></div>'
   +'<p class="c9-nt">Preços válidos até 22/11/2026 ou enquanto durar o estoque.</p>';
   h.parentNode.insertBefore(inf,h.nextSibling)}
  var ofs=h.querySelector(".c2-ofs");if(ofs){if(inf.querySelector(".c2-ofs"))ofs.style.display="none";else inf.insertBefore(ofs,inf.querySelector(".c9-bn"))}
