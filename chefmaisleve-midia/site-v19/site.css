@@ -147,3 +147,4 @@ html body #ns-block-product_prices.product-group-prices{gap:0!important}
 html body #ns-block-product_prices #ns-block-product_price{margin-top:0!important}
 html body #ns-block-product_purchase_form.product-group{gap:14px!important;padding-top:0!important}
 html body #ns-block-product_purchase_form #product_form{margin-top:0!important}
+html body .product-button-block>:is(.c3-wal,.cml-shb,.product-shipping-wrapper){order:0!important}
