@@ -2212,7 +2212,7 @@ var CSS=""
 +".cx8-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:5;display:flex;align-items:center;justify-content:center;width:42px;height:42px;border:0;border-radius:10px;background:rgba(255,250,245,.92);color:#2b2916;cursor:pointer;box-shadow:0 6px 18px -8px rgba(43,41,22,.4)}"
 +".cx8-nav.p{left:14px}.cx8-nav.n{right:14px}.cx8-nav svg{width:18px;height:18px}.cx8-nav:disabled{opacity:.35;cursor:default}"
 +"@media(min-width:992px){html body .js-product-info"+N+"{position:sticky;top:120px;align-self:start}}"
-+"html body .cml-shb"+N+",html body .cx8-hide{display:none!important}"
++"html body .cml-shb"+N+"{display:none!important}"
 +"html body #ns-section-product_description :is(.cml-f-cards,.cml-f-row,.cml-f-exp,.cml-side)"+N+"{display:none!important}"
 +"html body #ns-section-product_description"+N+"{padding-top:48px!important;padding-bottom:24px!important}"
 +".cml-acc.cx8-prep .cml-prep{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 0;padding:0;list-style:none}.cml-acc.cx8-prep .cml-prep li{flex:1 1 30%;padding:10px;border-radius:10px;background:#f6efe9;text-align:center}.cml-acc.cx8-prep .cml-prep b{display:block;font:700 16px/1.2 Poppins,sans-serif;color:#2b2916}.cml-acc.cx8-prep .cml-prep span{display:block;font:400 12px/1.3 Poppins,sans-serif;color:#6f6656}"
@@ -2236,7 +2236,7 @@ function side(){var s=D.querySelector(".cml-side");if(!s||s.querySelector(".cx8-
  var rows=D.querySelectorAll(".cml-f-row > div");var prep=null;[].forEach.call(rows,function(r){var h=r.querySelector("h4");if(h&&/preparar/i.test(h.textContent))prep=r});if(!prep)return;
  var a=D.createElement("div");a.className="cml-acc cx8-prep";var h=D.createElement("h4");h.setAttribute("data-b","1");h.textContent="Como preparar";var b=D.createElement("div");var ul=prep.querySelector("ul");if(ul)b.appendChild(ul.cloneNode(true));
  a.appendChild(h);a.appendChild(b);h.addEventListener("click",function(){a.classList.toggle("on")});accs[accs.length-1].parentNode.insertBefore(a,accs[accs.length-1].nextSibling)}
-function clean(){[].forEach.call(D.querySelectorAll(".js-product-info p,.js-product-info div,.js-product-info small"),function(e){if(e.children.length<=3&&/^\s*Prefere comprar pelo WhatsApp/i.test(e.textContent||"")&&(e.textContent||"").length<90)e.classList.add("cx8-hide")});[].forEach.call(D.querySelectorAll("form.js-product-form *"),function(e){if(e.children.length<=2&&/Prefere comprar pelo WhatsApp/i.test(e.textContent||"")){var p=e.closest("form.js-product-form>*")||e;if(!p.classList.contains("cx8-hide"))p.classList.add("cx8-hide")}})}
+function clean(){}
 window.__cx4ok=function(btn,j){try{var c=(j&&j.cart)||{},n=0;(c.products||[]).forEach(function(p){n+=+p.quantity||0});if(n)[].forEach.call(D.querySelectorAll(".js-cart-widget-amount"),function(e){e.textContent=n});var L=D.querySelector(".js-ajax-cart-list");if(L&&j&&j.html_cart_items)L.innerHTML=j.html_cart_items}catch(e){}
  if(!btn)return;btn.disabled=false;btn.classList.add("ok");var lab=btn.querySelector("span");var old=btn.__t;btn.innerHTML='<span>Adicionado à sacola</span><b>✓</b>';setTimeout(function(){btn.classList.remove("ok");btn.innerHTML=old},2600)};
 function run(){try{css()}catch(e){}if(/^\/produtos\//.test(location.pathname)){try{gallery()}catch(e){}try{side()}catch(e){}try{clean()}catch(e){}}}
@@ -2249,7 +2249,7 @@ var N=":not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6)";
 var css="@media(min-width:900px){html body #ns-section-main_product .product-columns"+N+"{display:flex!important;justify-content:center!important;gap:64px!important;max-width:1280px!important;margin:0 auto!important;padding:24px 32px 0!important}"
 +"html body #ns-section-main_product .js-product-images"+N+"{flex:0 0 min(52vw,600px)!important;width:min(52vw,600px)!important;max-width:600px!important}"
 +"html body #ns-section-main_product .product-columns>*:not(.js-product-images)"+N+"{flex:1 1 auto!important;max-width:520px!important;width:auto!important}"
-+"html body #ns-section-main_product .js-product-images img"+N+"{border-radius:16px!important}}html body .cx8-hide"+N+"{display:none!important}";
++"html body #ns-section-main_product .js-product-images img"+N+"{border-radius:16px!important}}";
 var st=D.createElement("style");st.id="cx9-css";st.textContent=css;(D.head||D.documentElement).appendChild(st);
 function rs(){try{window.dispatchEvent(new Event("resize"))}catch(e){}}
 setTimeout(rs,300);setTimeout(rs,1500);

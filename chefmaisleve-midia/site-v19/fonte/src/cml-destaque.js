@@ -1,6 +1,6 @@
 /* Chef Mais Leve: cml-destaque v1 (07/11/2026)
    1) Pop-up "Formas de pagamento" no padrao da loja
-   2) "Prefere comprar pelo WhatsApp?" logo abaixo do botao Comprar
+   2) "Ficou com dúvida? Chamar no WhatsApp" logo abaixo do botao Comprar
    3) Topo da pagina de busca alinhado com a grade, no padrao da loja
    4) Paginas de destaque: apresentacao antes da compra, CTAs espalhados e barra fixa reforcada
    Para desligar uma pagina de destaque: apagar a entrada dela em DATA. */
@@ -192,7 +192,7 @@
   "html.cml-blk body .js-item-product .c2-ey.c2-ey,html body [data-slot] button.c7-cn .c7-cl.c7-cl,html body #ns-section-footer#ns-section-footer .c7-fe.c7-fe{font-size:10.5px!important}",
   "html body .c3-rb,html body .c3-rb *,html body [class*='mi-'] button{font-family:Poppins,sans-serif!important}",
   "html body .cml-ig-g a:nth-child(2n){top:0!important}",
-  "html body a.c3-wal.cml-wn{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;margin:10px 0 4px!important;padding:6px 0!important;font:300 13px/1.35 Poppins,sans-serif!important;text-align:center!important}",
+  "html body a.c3-wal.cml-wn{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;margin:10px 0 4px!important;padding:8px 0!important;font:400 16px/1.4 Poppins,sans-serif!important;text-align:center!important;min-height:44px!important}",
   "html body a.c3-wal.cml-wn u{font-weight:500!important;color:#a65a14!important;text-decoration:none!important;border-bottom:1px solid currentColor}",
   "html:not(.cml-blk) body a.c3-wal.cml-wn u{color:#a65a14!important}",
   "body.template-search .section-page-header .page-header-title-row,body.template-search .products-grid-header{max-width:1240px!important;margin-left:auto!important;margin-right:auto!important;padding-left:16px!important;padding-right:16px!important;box-sizing:border-box!important}",
