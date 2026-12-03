@@ -92,3 +92,5 @@ Vários módulos montam uma vez só e dependem dessa ordem (o FAQ do produto cop
 Temas: só o publicado, a versão anterior e UM rascunho de trabalho. Antes de mexer, ver se já existe rascunho mais novo que o publicado e continuar nele (mesmo que outra conversa tenha criado), em cima do pacote que ele usa. Nunca criar um segundo rascunho. Nunca publicar nem apagar tema sem o OK do Thierry.
 
 03/12/2026: limpeza feita direto no pack.js (o fonte não reproduz mais o pacote): funções da página antiga de Natal (/presentes-de-natal/, #cml-natal, CML_NST, natf, natw), da página de Ofertas (/ofertas/, #cml-bk) e do card da Black (#cml-bko) esvaziadas; links "Ofertas" e "Em oferta" tirados da árvore de categorias; Compra rápida não busca mais /ofertas/. Ao reconstruir pelo fonte, repetir essas remoções.
+
+- NATAL-2026: regra no fim do site.css troca o nome do menu "Monte seu presente" por "Presentes de Natal" (o painel não grava o nome em pt_BR). Remover depois de 25/12.
