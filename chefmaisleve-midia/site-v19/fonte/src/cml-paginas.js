@@ -1274,16 +1274,16 @@ var CDN="https://acdn-us.mitiendanube.com/stores/005/060/752/products/";
 var RG=[["sp","São Paulo",249],["se","Sul, Sudeste e DF",299],["co","Centro-Oeste",359],["ne","Nordeste",459],["no","Norte",599]];
 /* [handle, produto, variante, opcao, nome, preco, foto] */
 var P=[
-["laranja-choco-leve",224675737,1001604994,null,"Laranja Chocoleve",45,"chatgpt-image-10_05_2026-01_17_27-9828d51df3d5722e8517783866624784"],
+["laranja-choco-leve",224675737,1001604994,"Caixa com 10 fatias","Laranja Chocoleve",45,"chatgpt-image-10_05_2026-01_17_27-9828d51df3d5722e8517783866624784"],
 ["trouxinha-maca1",224679101,1001586967,null,"Trouxinha de Maçã",59,"chatgpt-image-11_05_2026-14_01_43-9740208ddf11644ef717785189091683",1],
 ["trouxinha-capim-limao",224679048,1001461715,null,"Trouxinha de Capim-Limão",59,"chatgpt-image-11_05_2026-13_29_58-1bdcdbc50476fe8e1117785170056355",1],
 ["trouxinha-frutas-vermelhas",224679381,1001587918,null,"Trouxinha de Frutas Vermelhas",59,"chatgpt-image-11_05_2026-13_44_46-012a958c8d9d0aa41c17785178915547",1],
 ["infusao-trouxinha-de-abacaxi",227899802,1004386241,null,"Trouxinha de Abacaxi",59,"trouxinha-7368fc7e08c6db418117895731278503",1],
 ["trouxinha-calendula",224679530,1001158319,null,"Trouxinha de Calêndula",59,"chatgpt-image-11_05_2026-14_23_35-904c0069cedf0549d617785203493705",1],
-["infusao-rose-na-tangerina",224679971,1599860368,"01 un.","Infusão na Tangerina Rosé",39,"chatgpt-image-11_05_2026-13_07_51-78d83c8113d0146a0617785156790535"],
-["infusor-inox",227622893,1003148337,null,"Infusor Inox",39,"4-014d5452f88466d4e417254775213969"],
-["cha-blend-serenissimo",224678493,1568041929,null,"Chá Misto Sereníssimo",48,"aa99458c07b0c03fc664783c439ea3f6-a139cfddb7d8f2170717849861066454"],
-["xicara-de-vidro-duplo",227621935,1003141024,null,"Xícara Vidro Duplo",53,"chatgpt-image-11_05_2026-14_20_03-bc0a1d3fac9aaab95117785200217570"],
+["infusao-rose-na-tangerina",224679971,1599860368,"01 un.","Infusão na Tangerina Rosé",42,"chatgpt-image-11_05_2026-13_07_51-78d83c8113d0146a0617785156790535"],
+["infusor-inox",227622893,1003148337,null,"Infusor Inox",30,"4-014d5452f88466d4e417254775213969"],
+["cha-blend-serenissimo",224678493,1568041929,null,"Chá Misto Sereníssimo",39,"aa99458c07b0c03fc664783c439ea3f6-a139cfddb7d8f2170717849861066454"],
+["xicara-de-vidro-duplo",227621935,1003141024,null,"Xícara Vidro Duplo",49,"chatgpt-image-11_05_2026-14_20_03-bc0a1d3fac9aaab95117785200217570"],
 ["tangerina-desidratada",274973417,1521633520,null,"Tangerina Desidratada",29,"chatgpt-image-10_05_2026-00_59_00-2d0da915322283092817783855632287"],
 ["rosa-de-maca-para-cha-delicadeza-e-sabor",311682784,1521626496,"02 Un.","Rosa de Maçã para Chá",35,"chatgpt-image-11_05_2026-12_55_06-0663a3a923894791f617785149576049"]];
 function brl(v){return"R$ "+v.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g,".")}
@@ -1308,12 +1308,12 @@ var CSS=".cml-fg{margin:0 0 12px;padding:12px 14px 14px;border-radius:16px;backg
 var busy=0,last="";
 function items(){return[].slice.call(D.querySelectorAll("#modal-cart .js-ajax-cart-list .js-cart-item"))}
 function state(){var sub=0,has={};items().forEach(function(it){var s=it.querySelector(".js-cart-item-subtotal");if(/de brinde/i.test(it.textContent))return;sub+=num(s&&s.textContent);[].forEach.call(it.querySelectorAll("a[href*='/produtos/']"),function(a){var m=a.getAttribute("href").match(/\/produtos\/([^\/?#]+)/);if(m)has[m[1]]=1})});return{sub:sub,has:has,n:items().length}}
-function sugs(has){var out=[],tr=0;P.forEach(function(p){if(p[7]&&has[p[0]])tr=1});for(var i=0;i<P.length&&out.length<3;i++){var p=P[i];if(has[p[0]])continue;if(p[7]){if(tr)continue;tr=1}out.push(p)}return out}
+function sugs(has,gap){var out=[],tr=0,Q=P.slice().sort(function(x,y){var a=x[5]>=gap,b=y[5]>=gap;return a!==b?(a?-1:1):a?x[5]-y[5]:y[5]-x[5]});P.forEach(function(p){if(p[7]&&has[p[0]])tr=1});for(var i=0;i<Q.length&&out.length<3;i++){var p=Q[i];if(has[p[0]])continue;if(p[7]){if(tr)continue;tr=1}out.push(p)}return out}
 function box(){var l=D.querySelector("#modal-cart .js-ajax-cart-list");if(!l)return null;var b=D.getElementById("cml-fg");if(!b){if(!D.getElementById("cml-fg-css")){var s=D.createElement("style");s.id="cml-fg-css";s.textContent=CSS;D.head.appendChild(s)}b=D.createElement("div");b.id="cml-fg";b.className="cml-fg";b.setAttribute("aria-live","polite");b.addEventListener("click",click);b.addEventListener("change",function(e){if(e.target.tagName==="SELECT"){try{localStorage.setItem("cml-fg-rg",e.target.value)}catch(x){}last="";sync()}})}
  var e=D.getElementById("cml-esv"),ref=e&&e.parentNode===l.parentNode?e:l;if(b.nextSibling!==ref||b.parentNode!==ref.parentNode)ref.parentNode.insertBefore(b,ref);return b}
 function sync(){var b=box();if(!b||busy)return;var s=state();if(!s.n){b.hidden=true;sbox().hidden=true;last="";return}
  var k=getRg(),r=RG[0];RG.forEach(function(x){if(x[0]===k)r=x});var meta=r[2],falta=Math.max(0,meta-s.sub),ok=falta<=0,pct=Math.min(100,Math.round(s.sub/meta*100));
- var sg=ok?[]:sugs(s.has),key=[k,s.sub,sg.map(function(p){return p[0]}).join()].join("|");if(key===last&&!b.hidden)return;last=key;b.hidden=false;b.classList.toggle("ok",ok);
+ var sg=ok?[]:sugs(s.has,falta),key=[k,s.sub,sg.map(function(p){return p[0]}).join()].join("|");if(key===last&&!b.hidden)return;last=key;b.hidden=false;b.classList.toggle("ok",ok);
  var h='<p class="t">'+(ok?'<b>Frete grátis liberado</b> para '+r[1]:'Faltam <b>'+brl(falta)+'</b> em produtos para o frete grátis')+'</p><div class="br"><i style="width:'+pct+'%"></i></div>'
  +'<div class="rg"><span>Entrega:</span><select aria-label="Região de entrega">'+RG.map(function(x){return'<option value="'+x[0]+'"'+(x[0]===k?" selected":"")+'>'+x[1]+'</option>'}).join("")+'</select><span>· grátis a partir de '+brl(meta).replace(",00","")+'</span></div>';
  var g=sbox();g.hidden=!sg.length;g.innerHTML=!sg.length?"":'<p class="h">Complete e ganhe o frete</p><div class="rw">'+sg.map(function(p){return'<div class="c"><img src="'+CDN+p[6]+'-240-0.webp" alt="" loading="lazy" width="120" height="120"><b>'+p[4]+'</b><em>'+brl(p[5])+'</em><button type="button" data-h="'+p[0]+'">Adicionar</button></div>'}).join("")+'</div>';
