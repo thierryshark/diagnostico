@@ -101,3 +101,7 @@ html body #ns-section-footer#ns-section-footer .c7-fm p:not(.c7-fe):not(#a1),htm
 html body nav.c1-dock .lb:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font-weight:400}
 /* selo Novo do menu: 14 px */
 html body .cml-nv-new:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font-size:14px!important;line-height:1!important;letter-spacing:.02em!important}
+/* cx50 (03/12/2026): textos do Cashing com 14 px (selo do brinde nas fotos e bloco do brinde no produto); o selinho de 9,5 px sai, o texto ao lado ja diz Brinde gratis */
+html body [data-slot-item^=gifts-highlight] span:not(#a1):not(#a2){font-size:14px!important;line-height:1.2!important}
+html body [data-slot-item=gifts-offer] :is(span,p,small):not(#a1):not(#a2){font-size:14px!important;line-height:1.35!important}
+html body [data-slot-item=gifts-offer] span[class*="-mi-bottom-"]:not(#a1):not(#a2){display:none!important}
