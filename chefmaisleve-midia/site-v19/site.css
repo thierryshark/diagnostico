@@ -105,3 +105,8 @@ html body .cml-nv-new:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6){font
 html body [data-slot-item^=gifts-highlight] span:not(#a1):not(#a2){font-size:14px!important;line-height:1.2!important}
 html body [data-slot-item=gifts-offer] :is(span,p,small):not(#a1):not(#a2){font-size:14px!important;line-height:1.35!important}
 html body [data-slot-item=gifts-offer] span[class*="-mi-bottom-"]:not(#a1):not(#a2){display:none!important}
+/* cx51 (03/12/2026): titulos de cartao sem italico fino (o italico fica so nos titulos de secao); setas do banner com 44 px; bolinhas do banner com area de toque maior */
+html body :is(.cml-hl-c h3,.cv .t h3,div.t>h3,div.t h3) em:not(#a1):not(#a2):not(#a3){font-style:normal!important;font-weight:500!important}
+html body #ns-section-slideshow :is(.swiper-button-prev,.swiper-button-next,.js-swiper-slideshow-prev,.js-swiper-slideshow-next):not(#a1):not(#a2){width:44px!important;height:44px!important}
+html body #ns-section-slideshow .swiper-pagination-bullet:not(#a1){position:relative}
+html body #ns-section-slideshow .swiper-pagination-bullet:not(#a1)::after{content:"";position:absolute;inset:-14px -6px}
