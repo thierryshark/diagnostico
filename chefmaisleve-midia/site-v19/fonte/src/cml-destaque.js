@@ -1,6 +1,6 @@
 /* Chef Mais Leve: cml-destaque v1 (07/11/2026)
    1) Pop-up "Formas de pagamento" no padrao da loja
-   2) "Ficou com dúvida? Chamar no WhatsApp" logo abaixo do botao Comprar
+   2) "Dúvidas? Chamar no WhatsApp" logo abaixo do botao Comprar
    3) Topo da pagina de busca alinhado com a grade, no padrao da loja
    4) Paginas de destaque: apresentacao antes da compra, CTAs espalhados e barra fixa reforcada
    Para desligar uma pagina de destaque: apagar a entrada dela em DATA. */
