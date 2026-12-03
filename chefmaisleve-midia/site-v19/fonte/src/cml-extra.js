@@ -38,7 +38,7 @@ window.__cmlHzInfo=function(){return{tokens:T.length,classes:T.map(function(t){r
 (function(){if(window.__cmlCi)return;window.__cmlCi=1;
 var T={"/chas/":["Chás e infusões artesanais","Ervas inteiras, flores e frutas que a gente mesmo desidrata. São 11 chás mistos para cada momento do dia, além das trouxinhas de fruta, prontas para a xícara.",["Ervas inteiras","0 açúcar e 0 aromatizante","40 g rendem 20 xícaras"]],
 "/snacks-granolas/":["Snacks e granolas","Fruta comprada in natura, fatiada e desidratada aqui, e granolas crocantes feitas em pequenos lotes. Tem opção doce, salgada e low carb.",["Fruta desidratada por nós","Sem conservantes","Feito em pequenos lotes"]],
-"/kits-presentes/":["Kits e presentes","Caixas montadas à mão com chás, snacks e acessórios, prontas para presentear quem você quer cuidar.",["Montados à mão","Embalagem de presente","Para empresas, sob consulta"]],
+"/kits-presentes/":["Kits de presente","Caixas montadas à mão com chás, snacks e acessórios, prontas para presentear quem você quer cuidar.",["Montados à mão","Embalagem de presente","Para empresas, sob consulta"]],
 "/acessorios/":["Acessórios para o seu ritual","Infusores, xícaras e chaleiras de vidro para preparar o chá de folhas soltas do jeito certo, em casa ou no trabalho.",["Para chá de folhas soltas","Vidro e inox","Combina com qualquer chá misto"]]};
 var CSS=".cml-ci{padding-top:20px;padding-bottom:4px;font-family:Poppins,system-ui,sans-serif}.cml-ci h2{margin:0 0 8px;font:700 26px/1.15 Poppins,sans-serif;letter-spacing:-.01em;color:#565229;text-wrap:balance}.cml-ci p{margin:0;max-width:640px;font-size:15px;line-height:1.55;color:#2b2916}.cml-ci ul{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}.cml-ci li{display:inline-flex;align-items:center;min-height:30px;padding:4px 14px;border-radius:999px;background:#e8e9d6;color:#565229;font-size:13px;font-weight:500}@media(min-width:900px){.cml-ci h2{font-size:36px}.cml-ci p{font-size:16px}}";
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
@@ -595,7 +595,7 @@ function menu(){var h=D.getElementById("nav-hamburger");if(!h)return D.readyStat
  [].forEach.call(l.querySelectorAll(":scope>.nav-item"),function(it){var a=it.querySelector(":scope>a.nav-list-link");if(a&&/encontre-seu|ofertas|presentes-de/.test(a.getAttribute("href")||""))it.classList.add("c1-camp")});
  var acc=logged()?"/account/info/":"/account/login/";
  var m=D.createElement("div");m.className="c1-mn";
- m.innerHTML='<p class="k">Para você agora</p><div class="c"><a class="nat" href="/monte-seu-presente/#cml-mt">'+IC.gift+'<span>Monte seu presente<small>Caixa, recheio e cartão</small></span></a><a href="/ofertas/">'+IC.tag+'<span>Esquenta Black<small>Preços de Black até 22/11</small></span></a><a href="/encontre-seu-cha/">'+IC.cup+'<span>Encontre seu chá<small>Em 1 minuto</small></span></a></div>'
+ m.innerHTML='<p class="k">Para você agora</p><div class="c"><a class="nat" href="/monte-seu-presente/#cml-mt">'+IC.gift+'<span>Monte seu kit<small>Caixa, recheio e cartão</small></span></a><a href="/ofertas/">'+IC.tag+'<span>Esquenta Black<small>Preços de Black até 22/11</small></span></a><a href="/encontre-seu-cha/">'+IC.cup+'<span>Encontre seu chá<small>Em 1 minuto</small></span></a></div>'
  +'<p class="k">Conta e ajuda</p><div class="acc"><a href="'+acc+'">'+IC.user+'Minha conta <i aria-hidden="true">›</i></a><a href="/rastrear/">'+IC.box+'Rastrear pedido <i aria-hidden="true">›</i></a><a href="https://wa.me/5547991571974" target="_blank" rel="noopener"><svg class="c1-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5z"/></svg>Tirar dúvida no WhatsApp <i aria-hidden="true">›</i></a></div>';
  l.parentNode.insertBefore(m,l.nextSibling);return true}
 function all(){var a=true;[hero,home,mkDock,menu].forEach(function(f){try{if(!f())a=false}catch(e){}});return a}
@@ -1085,7 +1085,7 @@ addEventListener("load",function(){all()});
 })();
 
 
-/* Chef Mais Leve: SITE PREMIUM ETAPA 4 (01/11/2026). Rodape oliva unico, faixas da home (Esquenta, compromisso, perguntas, Instagram), titulos na assinatura, blog, Nossa trajetoria, Encontre seu cha e Monte seu presente. Para desfazer: apague este bloco inteiro. */
+/* Chef Mais Leve: SITE PREMIUM ETAPA 4 (01/11/2026). Rodape oliva unico, faixas da home (Esquenta, compromisso, perguntas, Instagram), titulos na assinatura, blog, Nossa trajetoria, Encontre seu cha e Monte seu kit. Para desfazer: apague este bloco inteiro. */
 (function(){if(window.__cmlE4)return;window.__cmlE4=1;
 var FT="html body #ns-section-footer#ns-section-footer ",D=document,G="#a65a14",GL="#a65a14",K="#f6efe9",BO="#6b1e2a",B="html.cml-blk body ",P=location.pathname.replace(/\/+$/,"/");
 function svg(s,c){return'url("data:image/svg+xml,'+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='none' stroke='"+(c||G)+"' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'>"+s+"</svg>")+'")'}
@@ -1307,7 +1307,7 @@ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;
 function sig(el,cut){if(!el||el.__c4s||el.querySelector("em"))return;var t=el.textContent.replace(/\s+/g," ").trim();if(!t)return;var i=cut?t.indexOf(cut):-1,a,b;
  if(i>0){a=t.slice(0,i).trim();b=t.slice(i).trim()}else{var w=t.split(" ");if(w.length<2){if(t.length<6)return;var h=Math.floor(t.length/2);a=t.slice(0,h);b=t.slice(h);el.__c4s=1;el.innerHTML=esc(a)+"<em>"+esc(b)+"</em>";el.classList.add("c4-sig");return}var k=Math.max(1,Math.floor(w.length/2));a=w.slice(0,k).join(" ");b=w.slice(k).join(" ")}
  el.__c4s=1;el.innerHTML=esc(a)+" <em>"+esc(b)+"</em>";el.classList.add("c4-sig")}
-var MAP={"Chás blends":"blends","Infusões naturais":"naturais","Kits e presentes":"e presentes","Snacks saudáveis":"saudáveis","Granolas naturais":"naturais","Perguntas frequentes":"frequentes","Nosso compromisso é com quem nos recebe":"com quem","Acompanhe a nossa rotina":"a nossa","Acessórios":"","Chás e infusões":"e infusões"};
+var MAP={"Chás blends":"blends","Infusões naturais":"naturais","Kits de presente":"de presente","Snacks saudáveis":"saudáveis","Granolas naturais":"naturais","Perguntas frequentes":"frequentes","Nosso compromisso é com quem nos recebe":"com quem","Acompanhe a nossa rotina":"a nossa","Acessórios":"","Chás e infusões":"e infusões"};
 function rodape(){var f=D.getElementById("ns-section-footer");if(!f)return D.readyState==="complete";
  var sl=f.querySelector(".cml-brand .sl");if(sl&&!sl.__c4){sl.__c4=1;sl.innerHTML='Nutrindo corpo <em>e alma</em>'}
  var L={"nossa trajetória":"Nossa trajetória","dúvidas":"Dúvidas","termos":"Termos de uso","seja um creator":"Seja um creator","meus pedidos":"Meus pedidos","rastrear pedido":"Rastrear pedido","comprar pelo whatsapp":"Comprar pelo WhatsApp","contatos":"Contato","blog":"Blog","politíca de devolução":"Devolução","política de devolução":"Devolução","politíca de privacidade":"Privacidade","política de privacidade":"Privacidade","politíca de reembolso":"Reembolso","política de reembolso":"Reembolso","politíca de cashback":"Cashback","política de cashback":"Cashback"};
@@ -1974,8 +1974,8 @@ function build(){
 var n=0;(function loop(){if(build()&&n>6)return;if(++n<30)setTimeout(loop,n<10?120:500)})();
 })();
 
-/* SITE PREMIUM AJUSTES 11 (03/11/2026): Monte seu presente.
-   1) Todos os kits e presentes (lista CML_KITS, definida no natal_patch junto do montador) em carrossel.
+/* SITE PREMIUM AJUSTES 11 (03/11/2026): Monte seu kit.
+   1) Todos os kits de presente (lista CML_KITS, definida no natal_patch junto do montador) em carrossel.
    2) Clique na foto escolhe o kit (antes abria a pagina do produto). "Ver detalhes" abre janela com fotos, descricao e "O que vem no kit", lidos da pagina do produto.
    3) CML_NFX: ajustes de texto aplicados no HTML que o montador gera (antes eram feitos na tela depois, e o texto piscava a cada clique).
    4) CML_BAR: barra do pedido com a caixa e os espacos preenchidos, valor por presente e frete por regiao (sem a linha de progresso).
@@ -2175,7 +2175,7 @@ try{new MutationObserver(function(){if(pend)return;pend=1;setTimeout(function(){
 var rw=0;addEventListener("resize",function(){clearTimeout(rw);rw=setTimeout(function(){[].forEach.call(D.querySelectorAll("#cml-bk .c12-g"),function(g){g.__c12=""});run()},250)});
 })();
 
-/* SITE PREMIUM AJUSTES 11b (03/11/2026): Monte seu presente. Atualiza preco, preco riscado e estoque dos kits (CML_KITS) com a lista ao vivo do cml-ofertas, para nao depender dos precos fixos do natal_patch. */
+/* SITE PREMIUM AJUSTES 11b (03/11/2026): Monte seu kit. Atualiza preco, preco riscado e estoque dos kits (CML_KITS) com a lista ao vivo do cml-ofertas, para nao depender dos precos fixos do natal_patch. */
 (function(){
 if(window.__cmlE11b)return;window.__cmlE11b=1;
 if(!/^\/presentes-de-natal/.test(location.pathname))return;

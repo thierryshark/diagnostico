@@ -261,7 +261,7 @@
   "@media (max-width:900px){html body.cml-cef .cef-res{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}}@media (max-width:640px){html body.cml-cef .cef-card:not(#cmlx):not(#cmly){padding:8px 8px 12px!important;border-radius:18px!important}html body.cml-cef .cef-th:not(#cmlx):not(#cmly){border-radius:999px 999px 14px 14px;margin-bottom:8px}html body.cml-cef .cef-card h3:not(#cmlx):not(#cmly){font-size:14.5px!important}html body.cml-cef .cef-card .cef-lead:not(#cmlx){font-size:12.5px}html body.cml-cef .cef-card .cef-ings:not(#cmlx){display:none}html body.cml-cef .cef-pr b:not(#cmlx){font-size:19px}html body.cml-cef .cef-card .cef-btn:not(#cmlx):not(#cmly){min-height:42px;font-size:14px}html body.cml-cef .cef-tag:not(#cmlx){font-size:10px;padding:2px 7px}}",
   "@media (max-width:900px){html body.cml-cef .cml-cx-hero .in{grid-template-columns:minmax(0,1fr);gap:22px}html body.cml-cef .cml-cx-hero .pic{order:-1;justify-self:stretch;width:100%;padding:8px;border-radius:22px}html body.cml-cef .cml-cx-hero .pic img{aspect-ratio:16/9;max-height:220px;border-radius:16px}html body.cml-cef .st3{grid-template-columns:minmax(0,1fr)}}",
   "@media (max-width:640px){html body.cml-cef .cml-cx{width:calc(100% - 24px);margin-bottom:20px}html body.cml-cef .cml-cx-h{margin-top:40px!important}html body.cml-cef .cml-cx-faq{margin-top:40px}html body.cml-cef .cml-cx-hero .in{padding:18px 18px 22px;border-radius:26px}html body.cml-cef .cml-cx-hero .cta{gap:10px 16px}html body.cml-cef .cml-cx-hero .cta .b:not(#cmlx){width:100%;justify-content:center}html body.cml-cef .cml-cx-steps{margin-top:24px}html body.cml-cef .st3>div{padding:16px 16px 16px 62px}html body.cml-cef .st3 b{left:16px;top:16px}html body.cml-cef .cml-cx-end .in{flex-direction:column;align-items:stretch;padding:22px 18px}html body.cml-cef .cml-cx-end .b:not(#cmlx){justify-content:center}}",
-  /* ---------- Monte seu presente (Natal): pagina no padrao do Clube, tema claro (papel) com os tons de Natal nos moldes: abertura bordo, resumo bordo, detalhes em bordo e dourado (11/11/2026) ---------- */
+  /* ---------- Monte seu kit (Natal): pagina no padrao do Clube, tema claro (papel) com os tons de Natal nos moldes: abertura bordo, resumo bordo, detalhes em bordo e dourado (11/11/2026) ---------- */
   "html body #cml-natal .cmn-hero:not(#cmlx):not(#cmly){display:grid!important;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center;padding:clamp(28px,4vw,52px)!important;background:radial-gradient(110% 90% at 20% 15%,#5b5730 0%,#565229 55%,#403d1e 100%)!important;border:1px solid rgba(223,174,88,.3);box-shadow:0 24px 50px -36px rgba(64,61,30,.7)}html body #cml-natal .cmn-hero:before{opacity:.35}",
   "html body #cml-natal .cmn-hero .cmn-lights{grid-column:1/-1;position:absolute;left:0;right:0;top:0}",
   "html body #cml-natal .cmn-hero .nx-tx{position:relative;z-index:1;min-width:0}html body #cml-natal .cmn-hero .nx-tx>h1:not(#cmlx):not(#cmly){margin:0 0 14px!important;font-size:clamp(32px,4.4vw,54px)!important;line-height:1.08!important;color:#fff!important}html body #cml-natal .cmn-hero .nx-tx>h1 em{color:#f3d48b!important;font-weight:300;font-style:italic}html body #cml-natal .cmn-hero .nx-tx>.cmn-lead{margin:0 0 22px!important;max-width:46ch;color:rgba(246,239,233,.9)!important}html body #cml-natal .cmn-hero .cmn-eb{color:#dfae58!important}",
@@ -389,7 +389,7 @@
   var MM = {
     "/chas/": { k: "Chás e infusões", t: "Para cada <em>momento do dia</em>", p: "Chás mistos, trouxinhas e infusões na fruta, feitos à mão em Florianópolis.", b: ["Ver todos os chás", "/chas/"], l: ["Encontre o seu chá em 1 minuto", "/encontre-seu-cha/"] },
     "/snacks-granolas/": { k: "Snacks e granolas", t: "A pausa <em>que faz bem</em>", p: "Crocantes, frutas desidratadas e granolas sem açúcar refinado.", b: ["Ver todos os snacks", "/snacks-granolas/"], l: ["Preços de Black até 30/11", "/ofertas/"] },
-    "/kits-presentes/": { k: "Kits e presentes", t: "Presentear <em>com cuidado</em>", p: "Caixas montadas à mão, com cartão escrito e entrega para todo o Brasil.", b: ["Ver todos os kits", "/kits-presentes/"], l: ["Montar o meu presente", "/presentes-de-natal/"] },
+    "/kits-presentes/": { k: "Kits de presente", t: "Presentear <em>com cuidado</em>", p: "Caixas montadas à mão, com cartão escrito e entrega para todo o Brasil.", b: ["Ver todos os kits", "/kits-presentes/"], l: ["Montar o meu presente", "/presentes-de-natal/"] },
     "/acessorios/": { k: "Acessórios", t: "O ritual <em>completo</em>", p: "Xícaras, infusores, garrafas e chaleiras para a hora do chá.", b: ["Ver todos os acessórios", "/acessorios/"], l: ["Dúvidas sobre preparo", "/faq/"] }
   };
   function megaMenu() {
@@ -657,7 +657,7 @@
     cef.parentNode.insertBefore(faq, cef.nextSibling); faq.parentNode.insertBefore(end, faq.nextSibling);
     hero.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest('a[href="#cef-quiz"]'); if (!a) return; e.preventDefault(); var top = cef.getBoundingClientRect().top + window.scrollY - 90; try { window.scrollTo({ top: top, behavior: "smooth" }); } catch (x) { window.scrollTo(0, top); } });
   }
-  /* 14) Monte seu presente (Natal) no padrao do Clube: abertura com foto e chamada, "como funciona", o montador (igual), duvidas e fechamento */
+  /* 14) Monte seu kit (Natal) no padrao do Clube: abertura com foto e chamada, "como funciona", o montador (igual), duvidas e fechamento */
   function natPlus() {
     if (!/^\/presentes-de-natal/.test(P)) return;
     var root = D.getElementById("cml-natal"); var cmn = root && root.querySelector(".cmn"); var hero = cmn && cmn.querySelector(".cmn-hero");
@@ -995,7 +995,7 @@
     }
     render();
   }
-  /* 21) Passo a passo no padrao do Clube (13/11/2026): Encontre seu cha e Monte seu presente com os mesmos moldes, numeros, icones, espacamentos e escolhas do montador do Clube Chef. Cada pagina mantem a sua cor (oliva no Encontre, bordo no presente). Para abrir a todos: PX_TODOS = 1. Para desligar: tirar pxPadrao da lista. */
+  /* 21) Passo a passo no padrao do Clube (13/11/2026): Encontre seu cha e Monte seu kit com os mesmos moldes, numeros, icones, espacamentos e escolhas do montador do Clube Chef. Cada pagina mantem a sua cor (oliva no Encontre, bordo no presente). Para abrir a todos: PX_TODOS = 1. Para desligar: tirar pxPadrao da lista. */
   var PX_TODOS = 1;
   function pxPadrao() {
     if (!/^\/(encontre-seu-cha|presentes-de-natal)/.test(P)) return;
@@ -1117,7 +1117,7 @@
       } else if (row) row.remove();
     }
   }
-  /* 23) Monte seu presente: fotos dos moldes sempre preenchendo a moldura (sem fundo sobrando) e foto tambem na opcao "Manter a caixa padrao" do kit (usa a foto do proprio kit). 14/11/2026. Para desligar: tirar natFotos da lista. */
+  /* 23) Monte seu kit: fotos dos moldes sempre preenchendo a moldura (sem fundo sobrando) e foto tambem na opcao "Manter a caixa padrao" do kit (usa a foto do proprio kit). 14/11/2026. Para desligar: tirar natFotos da lista. */
   function natFotos() {
     if (!/^\/presentes-de-natal/.test(P)) return;
     if (!D.getElementById("cml-natf-css")) {
@@ -1161,7 +1161,7 @@
     D.addEventListener("DOMContentLoaded", function () { try { igInit(); } catch (e) {} });
   }
   try { lazyHome(); } catch (e) {}
-  /* 16) Monte seu presente: enquanto a funcao cml-natal nao chega (1 a 3 s no celular), a pagina mostrava o texto cru do tema e o rodape. Agora o tema fica escondido e um cartao bordo "Montando a sua caixa" segura o lugar; natSkel tira o cartao quando o montador aparece. Se cml-natal nao vier em 12 s, o tema volta. Para desligar: apagar a chamada natPre() e tirar natSkel da lista. */
+  /* 16) Monte seu kit: enquanto a funcao cml-natal nao chega (1 a 3 s no celular), a pagina mostrava o texto cru do tema e o rodape. Agora o tema fica escondido e um cartao bordo "Montando a sua caixa" segura o lugar; natSkel tira o cartao quando o montador aparece. Se cml-natal nao vier em 12 s, o tema volta. Para desligar: apagar a chamada natPre() e tirar natSkel da lista. */
   function natPre() {
     if (!/^\/presentes-de-natal/.test(P) || D.getElementById("cml-natw")) return;
     var st = D.createElement("style"); st.id = "cml-natw"; st.textContent = "html.cml-natw #ns-section-heading,html.cml-natw #ns-section-page_content{display:none!important}html:not(.cml-blk) body.template-page{background-color:#f6efe9!important}#cml-nat-skel{width:min(1318px,calc(100% - 32px));margin:18px auto 40px;min-height:62vh;padding:clamp(28px,4vw,52px);border-radius:28px;background:radial-gradient(110% 90% at 20% 15%,#565229 0%,#565229 55%,#403d1e 100%);color:#2b2916;font-family:Poppins,sans-serif}#cml-nat-skel .k{margin:0 0 12px;font:500 10.5px/1.2 Poppins,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a65a14}#cml-nat-skel h1{margin:0 0 14px;font:700 clamp(32px,4.4vw,54px)/1.08 Poppins,sans-serif;color:#2b2916}#cml-nat-skel h1 em{font-weight:300;font-style:italic;color:#a65a14}#cml-nat-skel p{margin:0 0 26px;max-width:46ch;font:300 16px/1.55 Poppins,sans-serif;color:rgba(43,41,22,.85)}#cml-nat-skel .ld{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 Poppins,sans-serif;color:#a65a14}#cml-nat-skel .ld i{width:10px;height:10px;border-radius:50%;background:#a65a14;animation:cmlns 1s ease-in-out infinite}@keyframes cmlns{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}@media (max-width:640px){#cml-nat-skel{width:calc(100% - 24px);margin:12px auto 28px;min-height:52vh;padding:22px 18px}}";
@@ -1179,7 +1179,7 @@
     m.insertBefore(k, m.firstChild);
   }
   try { natPre(); } catch (e) {}
-  /* 18) Monte seu presente no padrao do Clube: passos em sanfona a esquerda (cada passo mostra o que foi escolhido) e resumo fixo a direita, em bordo, com o total e o botao. Usa os ganchos CML_NFX (html de cada render) e CML_NST (estado antes de cada render) do montador. Para desligar: apagar a chamada natHooks(). */
+  /* 18) Monte seu kit no padrao do Clube: passos em sanfona a esquerda (cada passo mostra o que foi escolhido) e resumo fixo a direita, em bordo, com o total e o botao. Usa os ganchos CML_NFX (html de cada render) e CML_NST (estado antes de cada render) do montador. Para desligar: apagar a chamada natHooks(). */
   function natHooks() {
     if (!/^\/presentes-de-natal/.test(P) || window.CML_NST) return;
     var FG = [[249, "São Paulo"], [299, "Sul, Sudeste e DF"], [359, "Centro-Oeste"], [459, "Nordeste"], [599, "Norte"]];
@@ -1333,7 +1333,7 @@ var n=0;(function l(){if(!start()&&++n<40)setTimeout(l,250)})();
 
 /* v2: conversor do modo claro removido (o site ja e claro na origem). */
 /* 25) celFix (18/11/2026): enquadramento no celular (ate 640 px).
-   Monte seu presente: contador de pessoas em 5 colunas iguais com o selo de escolhido no canto; caixas da embalagem com foto em cima e texto embaixo.
+   Monte seu kit: contador de pessoas em 5 colunas iguais com o selo de escolhido no canto; caixas da embalagem com foto em cima e texto embaixo.
    Encontre seu cha: menos recuo lateral, e a tabela "O que tem em 1 xicara" vira lista (titulo em cima, valor embaixo), sem passar para o card vizinho.
    Para desligar: CEL_FIX = 0. */
 ;(function(){try{var CEL_FIX=1;if(!CEL_FIX||document.getElementById("cml-celfix"))return;var N="html body #cml-natal:not(#q1):not(#q2):not(#q3)",C="html body #cef-quiz:not(#q1):not(#q2):not(#q3)";
@@ -1479,7 +1479,7 @@ var k=0;function loop(){font();try{ig()}catch(e){}try{ben()}catch(e){}try{cat()}
 if(D.body)loop();else D.addEventListener("DOMContentLoaded",loop)}catch(e){}})();
 
 
-/* 32) Acabamentos e contraste do site claro (21/11/2026): faixas oliva e bordo com letra clara (Encontre seu cha, Monte seu presente), selo de desconto legivel, Espiar, carrinho com um so molde, FAQ fechado com seta visivel, icones de pagamento nitidos, Black Friday com as duas palavras equilibradas e fotos ambientadas no ranking. */
+/* 32) Acabamentos e contraste do site claro (21/11/2026): faixas oliva e bordo com letra clara (Encontre seu cha, Monte seu kit), selo de desconto legivel, Espiar, carrinho com um so molde, FAQ fechado com seta visivel, icones de pagamento nitidos, Black Friday com as duas palavras equilibradas e fotos ambientadas no ranking. */
 ;(function(){try{if(window.__cml32)return;window.__cml32=1;var D=document,H=D.documentElement;
 var X=":not(#q1):not(#q2):not(#q3):not(#q4)";
 function light(scope){var t=["h1","h2","h3","h4","p","li","span","dt","dd","b","strong","i","small","em","a:not(.btn):not([class*=bt])"];return t.map(function(s){return scope+" "+s+X}).join(",")}
@@ -1536,7 +1536,7 @@ if(B)Q.push(["Posso tomar grávida, amamentando ou usando remédio?","<p>Convers
 if(k==="lar")Q.push(["Vale a pena comprar mais pacotes?","<p>Sim. Em 10 pacotes cada um sai a R$ 33,50 e em 20 pacotes a R$ 32,00. Escolha a quantidade logo abaixo do preço.</p>"]);
 if(k==="kit")Q.push(["Dá para mandar para vários endereços ou personalizar?","<p>Sim. Fale com a gente no <a href=\"https://wa.me/554791571974\" target=\"_blank\" rel=\"noopener\">WhatsApp</a> e montamos o pedido com você.</p>"]);
 if(k!=="out"){Q.push(["Quando chega na minha região?","<p>Digite seu CEP em <b>Calcular frete e prazo</b>, logo abaixo do preço: aparecem o valor e o prazo para o seu endereço.</p>"]);Q.push(["E se eu não gostar?","<p>Produto lacrado pode ser trocado em até 15 dias depois de receber, por outro produto ou por crédito na loja. E você pode desistir da compra em até 7 dias, sem custo. <a href=\"/politica-de-troca/\">Ver trocas e devoluções</a></p>"])}
-if(k==="misto"||k==="lar"||k==="fruta")Q.push(["Serve de presente?","<p>Sim. Se quiser um presente já montado, veja os kits em <a href=\"/monte-seu-presente/\">Monte seu presente</a>.</p>"]);
+if(k==="misto"||k==="lar"||k==="fruta")Q.push(["Serve de presente?","<p>Sim. Se quiser um presente já montado, veja os kits em <a href=\"/monte-seu-presente/\">Monte seu kit</a>.</p>"]);
 var Z=Q.length>2?/preparar|rende|conservante|a[çc][úu]car|meios de envio|reduzir o caf/i:/^$/;
 if(sec){[].forEach.call(sec.querySelectorAll(".accordion-item"),function(it){var b=it.querySelector(".accordion-item-toggle-text"),c=it.querySelector(".accordion-item-body, .accordion-item-content")||it.children[1];if(b&&c&&!Z.test(b.textContent))Q.push([b.textContent.trim(),c.innerHTML])})}
 if(Q.length<2)return;var box=D.createElement("section");box.className="cx11-faq";box.innerHTML='<p class="ey">Dúvidas</p><h2>Perguntas <em>frequentes</em></h2><div class="g">'+Q.slice(0,10).map(function(q){return '<details'+(q[2]?' open':'')+'><summary>'+esc(q[0])+'</summary><div class="a">'+q[1]+'</div></details>'}).join("")+'</div>';
@@ -1554,7 +1554,7 @@ function mount(){var hero=D.getElementById("ns-section-category_hero"),pl=D.getE
  root.innerHTML='<div class="of3-in"><header class="of3-hero"><h1 class="of3-lk" aria-label="Black Friday"><span class="b">Black</span><span class="f">Friday</span></h1><p class="of3-sub">Preço de Black, <em>cuidado de sempre.</em></p><p class="of3-ate">Só até 30/11</p><a class="of3-go" href="#of3-combos">Ver os combos</a></header>'
  +'<div class="of3-sh" id="of3-combos"><div><span class="k">Combos da Black</span><h2>Vale mais <em>levar junto</em><span class="of3-hw">em quantidade</span></h2><p>Escolha a quantidade e coloque tudo na sacola com um toque. Cada item entra com o preço de Black.</p></div></div><div class="of3-cb">'+[0,1,2].map(function(){return'<div class="of3-sk"></div>'}).join("")+'</div>'
  +'<div class="of3-sh"><div><span class="k">Por categoria</span><h2>Todos os produtos <em>em oferta</em></h2></div></div><div class="of3-f"></div><div class="of3-list"><div class="of3-gr">'+[0,1,2,3].map(function(){return'<div class="of3-sk"></div>'}).join("")+'</div></div>'
- +'<section class="of3-faq" id="of3-faq"><h2>Dúvidas rápidas</h2><details><summary>Até quando vale?</summary><p>De 23 a 30/11/2026 ou enquanto durar o estoque.</p></details><details><summary>Preciso de cupom?</summary><p>Não. O desconto já aparece no preço de cada produto e de cada combo.</p></details><details><summary>Tem desconto no Pix?</summary><p>Sim, 5% a mais, aplicado na hora do pagamento.</p></details><details><summary>Quero presentear. Como faço?</summary><p>Monte uma caixa do seu jeito em <a href="/presentes-de-natal/">Monte seu presente</a>.</p></details></section><p class="of3-foot">Preços válidos de 23 a 30/11/2026 ou enquanto durar o estoque. O desconto do Pix é aplicado no pagamento.</p></div>';
+ +'<section class="of3-faq" id="of3-faq"><h2>Dúvidas rápidas</h2><details><summary>Até quando vale?</summary><p>De 23 a 30/11/2026 ou enquanto durar o estoque.</p></details><details><summary>Preciso de cupom?</summary><p>Não. O desconto já aparece no preço de cada produto e de cada combo.</p></details><details><summary>Tem desconto no Pix?</summary><p>Sim, 5% a mais, aplicado na hora do pagamento.</p></details><details><summary>Quero presentear. Como faço?</summary><p>Monte uma caixa do seu jeito em <a href="/presentes-de-natal/">Monte seu kit</a>.</p></details></section><p class="of3-foot">Preços válidos de 23 a 30/11/2026 ou enquanto durar o estoque. O desconto do Pix é aplicado no pagamento.</p></div>';
  anchor.parentNode.insertBefore(root,anchor);
  root.addEventListener("click",function(e){var gt=e.target.closest("[data-go]");if(gt){var tg=D.getElementById(gt.getAttribute("data-go"));if(tg){window.scrollTo({top:tg.getBoundingClientRect().top+window.pageYOffset-(innerWidth<768?150:200),behavior:"smooth"})}return}
   var mo=e.target.closest("[data-more]");if(mo){var cc=mo.getAttribute("data-more");LIM[cc]=(LIM[cc]||4)+4;list();return}
@@ -1577,7 +1577,7 @@ var n=0;(function l(){var ok=false;try{ok=mount()}catch(e){ok=true}if(!ok&&++n<8
 var n=0;(function l(){if(u()){try{new ResizeObserver(u).observe(D.querySelector('.sticky-header-wrapper'))}catch(e){}addEventListener('resize',u)}else if(++n<60)setTimeout(l,100)})()}catch(e){}})();
 
 
-/* 34) Encontre seu cha e Monte seu presente no esqueleto do Clube Chef (21/11/2026): abertura em oliva de ponta a ponta com foto em moldura e legenda, titulos de secao centralizados, faixa "Como funciona", montador sem caixa extra, duvidas e fechamento no padrao do Clube. Monte seu presente sem tema de Natal (presentes corporativos, familia, Natal do jeito certo). Minha conta no tema claro. */
+/* 34) Encontre seu cha e Monte seu kit no esqueleto do Clube Chef (21/11/2026): abertura em oliva de ponta a ponta com foto em moldura e legenda, titulos de secao centralizados, faixa "Como funciona", montador sem caixa extra, duvidas e fechamento no padrao do Clube. Monte seu kit sem tema de Natal (presentes corporativos, familia, Natal do jeito certo). Minha conta no tema claro. */
 ;(function(){try{if(window.__cml34)return;window.__cml34=1;var D=document,H=D.documentElement,P=location.pathname;
 var X=":not(#r1):not(#r2):not(#r3):not(#r4):not(#r5)";
 var OL="radial-gradient(120% 120% at 18% 0%,#5b5730 0%,#565229 42%,#403d1e 100%)";
@@ -2330,7 +2330,7 @@ if(pm&&(k==="misto"||k==="fruta"||k==="cha")){var u=pr*pm[1]/pm[0];opts=[[1,"1 p
 else if(k==="lar"){opts=[[1,"1 pacote",brl(pr)],["L10","10 pacotes",brl(33.5)+" cada"],["L20","20 pacotes",brl(32)+" cada"]]}
 else if(k==="misto"||k==="fruta"){opts=[[1,"1 pacote",brl(pr)],[2,"2 pacotes",brl(pr*2)],[3,"3 pacotes",brl(pr*3)]]}
 if(!opts.length)return;var a=D.querySelector(".js-product-info .product-actions");if(!a)return;
-box=D.createElement("div");box.className="cx11-tiers";box.innerHTML='<div class="h">'+(k==="lar"||pm?"Mais pacotes, menos por pacote":"Quantidade")+'</div><div class="r">'+opts.map(function(o,i){return '<button type="button" data-n="'+o[0]+'"'+(i===0?' class="on"':'')+'>'+o[1]+'<small>'+o[2]+'</small>'+(o[3]?'<em>'+o[3]+'</em>':'')+'</button>'}).join("")+'</div>';
+box=D.createElement("div");box.className="cx11-tiers";box.innerHTML='<div class="h">'+(pm?"Leve "+pm[0]+", pague "+pm[1]:k==="lar"?"Mais pacotes, menos por pacote":"Quantidade")+'</div><div class="r">'+opts.map(function(o,i){return '<button type="button" data-n="'+o[0]+'"'+(i===0?' class="on"':'')+'>'+o[1]+'<small>'+o[2]+'</small>'+(o[3]?'<em>'+o[3]+'</em>':'')+'</button>'}).join("")+'</div>'+(pm&&k==="misto"?'<p class="mx">Pode misturar os sabores do chá misto.</p>':'');
 a.parentNode.insertBefore(box,a);
 box.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var v=b.getAttribute("data-n");
 if(v.charAt(0)==="L"){var t=LT[v==="L10"?0:1];mark(-1);b.classList.add("on");var old=b.innerHTML;b.innerHTML="Adicionando…";var q=new URLSearchParams();q.set("add_to_cart",LP);q.set("quantity","1");q.set("variation[0]",t[2]);
@@ -2701,7 +2701,7 @@ D.addEventListener("focusin",function(e){if(e.target&&e.target.closest&&e.target
 })();
 
 
-/* 37) Ajustes do celular (21/11/2026): faixa de anuncio em uma linha, BLACK centralizado no banner, Encontre seu cha e Monte seu presente sem a foto da abertura no celular, montador do Encontre seu cha com respiro e um so molde. */
+/* 37) Ajustes do celular (21/11/2026): faixa de anuncio em uma linha, BLACK centralizado no banner, Encontre seu cha e Monte seu kit sem a foto da abertura no celular, montador do Encontre seu cha com respiro e um so molde. */
 ;(function(){try{if(window.__cml37)return;window.__cml37=1;var D=document,H=D.documentElement;
 var X=":not(#v1):not(#v2):not(#v3):not(#v4):not(#v5)";
 var css=""
@@ -2709,7 +2709,7 @@ var css=""
 /* BLACK centralizado: o espacamento entre letras deixa um respiro so no fim; compensa no inicio */
 +"html body #ns-section-custom_1793321998482 .c1-hand"+X+X+"{text-indent:.04em!important;padding:0 .04em!important}"
 +".of3-lk .b"+X+"{margin-right:0!important;padding-left:.2em!important;padding-right:.08em!important}"
-/* Encontre seu cha e Monte seu presente: no celular a abertura fica so com o texto */
+/* Encontre seu cha e Monte seu kit: no celular a abertura fica so com o texto */
 +"@media(max-width:900px){html body.cml-cef .cml-cx-hero figure.pic"+X+X+",html body #cml-natal .cmn-hero figure.nx-pic"+X+X+"{display:none!important}html body.cml-cef .cml-cx-hero .in"+X+X+",html body #cml-natal .cmn-hero"+X+X+"{padding:36px 20px 40px!important}}"
 /* montador do Encontre seu cha no celular */
 +"@media(max-width:640px){html body.cml-cef section.cef"+X+"{padding:18px 16px 0!important}html body.cml-cef .cef-pane"+X+"{padding:18px 16px 20px!important;border-radius:24px!important;border:1px solid #e8ddd0!important;box-shadow:0 18px 40px -32px rgba(43,41,22,.45)!important;outline:0!important}html body.cml-cef .cef-pane"+X+":before,html body.cml-cef .cef-pane"+X+":after{display:none!important}html body.cml-cef .cef-q"+X+"{font-size:20px!important;line-height:1.25!important}html body.cml-cef .cef-step.on"+X+"{border:0!important;background:transparent!important;box-shadow:none!important;padding:4px 6px 8px!important;margin:0!important;min-height:0!important}html body.cml-cef .cef-step.on *"+X+"{border:0!important;box-shadow:none!important;background:transparent!important}html body.cml-cef :is(.cef-in,.cef-body,.cef-steps)"+X+":before,html body.cml-cef :is(.cef-in,.cef-body,.cef-steps)"+X+":after{display:none!important}html body.cml-cef :is(.cef-in,.cef-body)"+X+"{border:0!important;box-shadow:none!important;background:transparent!important}}";
