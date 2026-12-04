@@ -162,7 +162,8 @@ function vp(){var C=D.querySelector("#single-product [data-variants],.js-product
 function nm(){[].forEach.call(D.querySelectorAll('a[href*="monte-seu-presente"]:not(.nav-list-link),a[href*="monte-seu-presente"] *,h1,title'),function(e){if(e.children.length)return;var t=e.textContent;/Monte seu presente/.test(t)&&(e.textContent=t.replace(/Monte seu presente/g,"Monte seu kit"))})}
 function mk(){if(location.pathname.indexOf("/kits")!==0)return;if(D.querySelector(".cx-mk"))return;var g=D.querySelector(".js-product-table");if(!g)return;var a=D.createElement("a");a.className="cx-mk";a.href="/monte-seu-presente/#cml-mt";a.innerHTML="<span>Prefere escolher cada item?</span><b>Monte seu kit \u2192</b>";g.insertBefore(a,g.firstChild)}
 function gf(){var s=D.querySelector("[data-nubesdk-slot=before_product_detail_add_to_cart]");if(!s||(s.__gf|0)>6)return;var a=D.querySelector("#product_form .product-actions");if(!a)return;var w=a.parentNode.querySelector(":scope>.c3-wal");var r=w||a;if(s.previousElementSibling===r)return;s.__gf=(s.__gf|0)+1;r.parentNode.insertBefore(s,r.nextSibling)}
-function run(){cards();closes();mais();btn();vp();nm();mk();gf()}
+function gb(){[].forEach.call(D.querySelectorAll(".js-item-product [data-slot-item=gifts-highlight-card]"),function(g){var c=g.closest(".js-item-product");if(!c||c.__gb)return;var b=c.querySelector("input.js-addtocart");if(!b||!/^\s*Comprar\s*$/.test(b.value))return;c.__gb=1;b.value="Comprar + brinde";b.classList.add("cx-gb");b.setAttribute("aria-label","Comprar e ganhar um brinde")})}
+function run(){cards();closes();mais();btn();vp();nm();mk();gf();gb()}
 var q=0;function sch(){q||(q=1,requestAnimationFrame(function(){q=0;run()}))}
 "loading"===D.readyState?D.addEventListener("DOMContentLoaded",run):run();
 new MutationObserver(sch).observe(D.documentElement,{childList:!0,subtree:!0});
