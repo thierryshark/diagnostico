@@ -1931,7 +1931,7 @@ function css(){if(D.getElementById("cml-cx2"))return;var s=D.createElement("styl
 function num(t){return parseFloat(String(t||"").replace(/[^\d,]/g,"").replace(",","."))||0}
 function brl(v){return "R$ "+v.toFixed(2).replace(".",",").replace(/\B(?=(\d{3})+(?!\d))/g,".")}
 function drawer(){var m=D.getElementById("modal-cart");if(!m)return;var fm=m.querySelector(".modal-form");if(!fm)return;
- var ft=m.querySelector(".cx2-ft");if(!ft){ft=D.createElement("div");ft.className="cx2-ft";ft.innerHTML='<div class="t"><span class="l">Subtotal</span><b class="v"></b><small>5x sem juros<br>ou 5% off no Pix</small></div><a class="go" href="/comprar/">Finalizar compra</a>';fm.appendChild(ft)}
+ var ft=m.querySelector(".cx2-ft");if(!ft){ft=D.createElement("div");ft.className="cx2-ft";ft.innerHTML='<div class="t"><span class="l">Subtotal</span><b class="v"></b><small>5x sem juros<br>ou 5% no Pix</small></div><a class="go" href="/comprar/">Finalizar compra</a>';fm.appendChild(ft)}
  var sum=0,n=0;[].forEach.call(m.querySelectorAll(".js-cart-item .js-cart-item-subtotal"),function(e){if(/de brinde/i.test((e.closest(".js-cart-item")||{}).textContent||""))return;sum+=num(e.textContent);n++});
  var v=ft.querySelector(".v"),s=brl(sum);if(v.textContent!==s)v.textContent=s;ft.style.display=n?"":"none"}
 function inCart(){var n={};[].forEach.call(D.querySelectorAll(".cart-page-item .cart-item-name, #modal-cart .js-cart-item .cart-item-name"),function(e){n[e.textContent.trim()]=1});return n}
