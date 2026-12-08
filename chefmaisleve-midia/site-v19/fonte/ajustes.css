@@ -441,7 +441,7 @@ html body :is(a.all,a.cx26-cb,button.cml-esp):not(#z0){min-height:44px;display:i
 @media(max-width:767px){html body .c7-fc a:not(#z0){display:flex;align-items:center;min-height:44px}}
 .cml-sr{position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important;border:0!important}
 /* Nota e vendidos (30/11): cada informação inteira; quando passa para a linha de baixo, a linha não começa com um ponto solto */
-html body .c3-prt:not(#z0){margin-left:-16px!important;clip-path:inset(0 0 0 16px);row-gap:2px;column-gap:0}
+html body .c3-prt:not(#z0){margin-left:-16px!important;clip-path:inset(-14px 0 -14px 16px);row-gap:2px;column-gap:0}
 html body .c3-prt:not(#z0)>span{white-space:nowrap}
 html body .c3-prt:not(#z0)>span::before{content:"·"!important;display:inline-block;width:16px;margin:0!important;padding:0!important;text-align:center}
 /* Sacola: botões de mais e menos com área de toque de 44px */
@@ -461,3 +461,4 @@ html body ::selection{background:#dfae58;color:#2b2916}
 
 /* 30/11: setas do banner principal escondidas no celular (a regra global das setas vencia) */
 @media (max-width:767px){html body #ns-section-slideshow .swiper-button-prev:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9),html body #ns-section-slideshow .swiper-button-next:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9){display:none!important}}
+/*08/12 avaliacoes do produto (Cashing) ao lado do titulo, com link para a secao*/html body .c3-prt:not(#z0) a.c3-rv{position:relative;color:inherit;text-decoration:underline;text-decoration-color:#a65a1499;text-underline-offset:3px}html body .c3-prt:not(#z0) a.c3-rv:after{content:"";position:absolute;left:-6px;right:-6px;top:-13px;bottom:-13px}html body .c3-prt:not(#z0) a.c3-rv:active{color:#a65a14}

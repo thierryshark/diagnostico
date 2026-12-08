@@ -1028,11 +1028,17 @@ function head(pd){var h=pd.querySelector("h1.js-product-name");if(!h||h.__c3)ret
  var ey=D.createElement("p");ey.className="c3-ey";var kd=kind(full);ey.textContent=[kd,tail.toLowerCase().replace(/\s+/g," ")].filter(Boolean).join(" · ");if(ey.textContent)h.parentNode.insertBefore(ey,h);
  return true}
 function pedidos(pd){var w=window,ip=document.querySelector('#product_form input[name="add_to_cart"],.js-product-form input[name="add_to_cart"]'),id=ip?String(ip.value):"",pq=w.__cmlPq,o=null;if(!pq&&!w.__cmlPqP){w.__cmlPqP=1;fetch("https://cdn.jsdelivr.net/gh/thierryshark/diagnostico@main/chefmaisleve-midia/dados/pedidos.json?v="+Math.floor(Date.now()/36e5)).then(function(x){return x.json()}).then(function(j){w.__cmlPq=j&&j.all||{};var q=pd.querySelector(".c3-prt");q&&(q.__h="");proof(pd)}).catch(function(){})}if(!pq||!id)return"";((w.__cmlRk||{}).items||[]).forEach(function(i){String(i.id)===id&&(o=i.orders)});null==o&&(o=pq[id]);return o>=10?o+" pedidos":""}
+/*08/12: no tema v2 o selo "(N)" do Cashing nao vem mais perto do titulo; a nota e o numero de avaliacoes saem do resumo de avaliacoes do Cashing (abaixo da descricao), com link para a secao*/
+function rvCashing(){var x=[].filter.call(D.querySelectorAll("[data-slot=product_after_description] strong"),function(e){return/^\d,\d$/.test(e.textContent.trim())&&!e.closest(".modal")})[0],y=x&&x.parentElement&&x.parentElement.querySelector("span"),z=y&&y.textContent.match(/(\d+)\s*avalia/);
+ if(!D.__c3rvC){D.__c3rvC=1;D.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a.c3-rv"),g=D.getElementById("cml-aval");if(!a||!g)return;e.preventDefault();scrollTo({top:g.getBoundingClientRect().top+scrollY-110,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})})}
+ if(z&&+z[1]>0){var g=x.closest("[data-slot]");if(g&&!g.id)g.id="cml-aval";return[+z[1],parseFloat(x.textContent.replace(",","."))]}
+ if(!window.__c3rvT){window.__c3rvT=1;var k=0,v=setInterval(function(){var d=D.querySelector(".js-product-detail");if(++k>40||!d||(rvCashing()&&(proof(d),1)))clearInterval(v)},500)}return null}
 function proof(pd){var h=pd.querySelector("h1.js-product-name");if(!h)return false;var p=pd.querySelector(".c3-prt");
  var sold=pd.querySelector(".product-sold-count"),st=pedidos(pd);
  var cnt=[].filter.call(pd.querySelectorAll(".product-content span"),function(s){return/^\(\d+\)$/.test(s.textContent.trim())})[0];
  var n=-1,avg=0,box=null;if(cnt){box=cnt;while(box.parentElement&&box.parentElement!==h.parentElement)box=box.parentElement;n=parseInt(cnt.textContent.replace(/\D/g,""),10)||0;var s=0,ws=box.querySelectorAll("clipPath rect, clippath rect");[].forEach.call(ws,function(r){s+=(parseFloat(r.getAttribute("width"))||0)/20});avg=ws.length?s:0}
- var parts=[];if(n>0)parts.push('<span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></i><b>'+(avg?avg.toFixed(1).replace(".",","):"5,0")+'</b></span><span>'+n+(n===1?" avaliação":" avaliações")+'</span>');
+ var rv=!cnt&&rvCashing();if(rv){n=rv[0];avg=rv[1]}
+ var parts=[];if(n>0)parts.push('<span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z"/></svg></i><b>'+(avg?avg.toFixed(1).replace(".",","):"5,0")+'</b></span><span>'+(rv?'<a class="c3-rv" href="#cml-aval">':"")+n+(n===1?" avaliação":" avaliações")+(rv?"</a>":"")+'</span>');
  if(st)parts.push("<span>"+esc(st)+"</span>");
  if(!p){p=D.createElement("div");p.className="c3-prt";h.parentNode.insertBefore(p,h.nextSibling)}
  var html=parts.join("");if(!html)return!!sold||D.readyState==="complete";
