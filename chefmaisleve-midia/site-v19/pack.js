@@ -187,6 +187,7 @@ var CAPA=IMG+"kit-chocoleve-capa-bf99b6ee7a8d28f57b17969066175063-240-0.webp";
 function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function im(f,w){return IMG+f+"-"+w+"-0.webp"}
 function R(v){return"R$ "+v.toFixed(2).replace(".",",")}
+/* outros modulos do pacote encaixam frete, prazo e garantias logo depois do WhatsApp depois que este bloco ja entrou: recoloca o bloco logo abaixo do WhatsApp (abaixo da dobra, sem salto visivel) */function kcPos(el){var f=function(){var w=D.querySelector("#product_form .c3-wal")||D.querySelector("#product_form .product-actions");if(w&&w.nextElementSibling!==el&&w.parentNode===el.parentNode)w.parentNode.insertBefore(el,w.nextSibling)};f();addEventListener("load",function(){f();setTimeout(f,1200)})}
 function num(t){var m=String(t||"").replace(/\./g,"").match(/(\d+),(\d{2})/);return m?+(m[1]+"."+m[2]):null}
 function ocio(f){var g=function(){(window.requestIdleCallback||setTimeout)(f,{timeout:3e3})};if(D.readyState==="complete")g();else addEventListener("load",g)}
 function ksDe(doc){var t=[].map.call(doc.querySelectorAll("script:not([src])"),function(x){return x.textContent}).join("\n"),re=/kit_component_id:\s*(\d+)[^}]*?quantity:\s*(\d+)[^}]*?default_variant_id:\s*(\d+)/g,m,a=[];while(m=re.exec(t))a.push({kit_component_id:+m[1],variant_id:+m[3],quantity:+m[2]});return a.length?JSON.stringify(a):null}
@@ -223,7 +224,7 @@ var g=D.querySelector(".kc-go");if(g)g.textContent="Comprar o kit · "+x.pr;
 b.querySelector(".kc-tam").addEventListener("click",function(v){var t=v.target.closest(".kc-o");if(!t)return;var k=+t.dataset.kit;if(k===sel)return;if(KD[k])aplica(k);else{t.setAttribute("aria-busy","true");buscaKit(k,function(x){KD[k]=x;t.removeAttribute("aria-busy");pinta();aplica(k)})}});
 var m=D.createElement("div");m.className="kc-box kc-mais";m.id="kc-mais";
 m.innerHTML='<p class="kc-t">Quer mais de um sabor?</p><p class="kc-s">Some pacotes avulsos ao seu kit.</p>'+S.map(function(x,i){return'<div class="kc-r" data-i="'+i+'"><div class="kc-rh"><img src="'+im(x.f,100)+'" alt="" width="48" height="48" loading="lazy" decoding="async"><p class="kc-n">'+e(x.n)+'</p></div><div class="kc-op" role="group" aria-label="Tamanho do pacote">'+x.o.map(function(o,j){var k=x.pid+"|"+o[0];return'<button type="button" class="kc-o" data-j="'+j+'" aria-pressed="'+(j?"false":"true")+'"><span>'+e(o[1])+'</span><b class="kc-pr" data-k="'+e(k)+'">'+(P&&P[k]?R(P[k]):" ")+'</b></button>'}).join("")+'</div><div class="kc-ac"><div class="kc-q"><button type="button" data-d="-1" aria-label="Diminuir">−</button><output aria-live="polite">1</output><button type="button" data-d="1" aria-label="Aumentar">+</button></div><button type="button" class="kc-add">Adicionar</button></div></div>'}).join("");
-var bb=pf.querySelector(".product-actions")||pf.querySelector(".c3-wal")||pf.lastElementChild;bb.parentNode.insertBefore(m,bb.nextSibling);
+var bb=pf.querySelector(".product-actions")||pf.querySelector(".c3-wal")||pf.lastElementChild;bb.parentNode.insertBefore(m,bb.nextSibling);kcPos(m);
 m.addEventListener("click",function(v){var t=v.target.closest("button");if(!t)return;var r=t.closest(".kc-r"),x=S[+r.dataset.i];
 if(t.classList.contains("kc-o")){r.querySelectorAll(".kc-o").forEach(function(o){o.setAttribute("aria-pressed",o===t?"true":"false")});return}
 if(t.dataset.d){var o=r.querySelector("output"),q=Math.min(20,Math.max(1,(+o.textContent||1)+(+t.dataset.d)));o.textContent=q;return}
@@ -246,7 +247,7 @@ else{var g=D.querySelector(".js-product-table");if(!g)return!1;alvo=g.parentNode
 var a=D.createElement("a");a.className="kc-card"+(naCat?" kc-card-cat":"");a.href=K[20].u;
 var p20=P&&P["kit|20"];
 a.innerHTML='<img src="'+CAPA+'" alt="Kit Chocoleve com laranja, maçã, banana e abacaxi" width="88" height="88" loading="lazy" decoding="async"><span class="kc-cx"><span class="kc-ce">Kit Chocoleve</span><span class="kc-ct">Os 4 sabores num kit só</span><span class="kc-cs">20 ou 40 fatias</span><span class="kc-cs"><b data-k="kit|20" data-pre="a partir de ">'+(p20?"a partir de "+R(p20):" ")+'</b></span></span><span class="kc-cb">Ver o kit</span>';
-alvo.insertBefore(a,antes);return!0}
+alvo.insertBefore(a,antes);if(noProd)kcPos(a);return!0}
 if(!cartao()){var k2=0,iv2=setInterval(function(){if(cartao()||++k2>40)clearInterval(iv2)},150)}
 if(!(P&&P["kit|20"]))ocio(function(){buscaKit(20,function(){pinta()})});
 }catch(x){window.__cmlW&&__cmlW("kit-chocoleve",x)}})();
