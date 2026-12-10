@@ -7,6 +7,6 @@ html body .cx11-tiers .mx{margin:8px 0 0;font-size:14px;line-height:1.4;color:#6
 /*08/12 avaliacoes do produto (Cashing) ao lado do titulo, com link para a secao*/html body .c3-prt:not(#z0) a.c3-rv{position:relative;color:inherit;text-decoration:underline;text-decoration-color:#a65a1499;text-underline-offset:3px}html body .c3-prt:not(#z0) a.c3-rv:after{content:"";position:absolute;left:-6px;right:-6px;top:-13px;bottom:-13px}html body .c3-prt:not(#z0) a.c3-rv:active{color:#a65a14}
 
 /*v80 (10/12/2026): linha "Primeira compra? Ganhe 10% OFF" no quadro do preço (substitui o pop-up do Cashing no produto)*/
-html body .js-product-info .product-group-prices .c3-pc{margin:6px 0 0!important;padding:0!important;font:400 16px/1.35 Poppins,sans-serif!important;color:#2b2916!important}
+html body .js-product-info .product-group-prices .c3-pc{order:6;margin:4px 0 0!important;padding:0!important;font:400 16px/1.35 Poppins,sans-serif!important;color:#2b2916!important}
 html body .js-product-info .product-group-prices .c3-pc a{display:inline-flex;align-items:center;min-height:44px;color:#2b2916!important;text-decoration:none!important;white-space:nowrap}
 html body .js-product-info .product-group-prices .c3-pc u{margin-left:5px;color:#a65a14;font-weight:500;text-decoration:underline;text-underline-offset:3px}
