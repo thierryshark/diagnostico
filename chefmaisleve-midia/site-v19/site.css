@@ -27,3 +27,6 @@ html body .cart-page-totals .btn-primary:hover:not(#u1):not(#u2):not(#u3):not(#u
 .cml-cpg .go:focus-visible{outline:3px solid #2b2916;outline-offset:2px}
 html.cml-cpg-on body{padding-bottom:84px}
 @media (max-width:360px){.cml-cpg{padding-left:12px;padding-right:12px}.cml-cpg .go{padding:0 16px}}
+
+/*v80 (10/12/2026): pop-up de cadastro do Cashing ("Fique por dentro", 10% OFF) não cobre a tela no produto nem no carrinho, onde a pessoa está decidindo. No produto ele virou a linha "Primeira compra? Ganhe 10% OFF" no quadro do preço.*/
+body.template-product>[aria-modal]:has(.mi-leads-form-input),body.template-cart>[aria-modal]:has(.mi-leads-form-input),body.template-product>.c7-lc,body.template-cart>.c7-lc{display:none!important}
