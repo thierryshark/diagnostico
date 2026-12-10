@@ -38,8 +38,8 @@ NOTA="Kit Chocoleve: 4 pacotes, um de cada sabor (laranja, maçã, banana e abac
 def tam_cards(c, pix=False):
     k20=U("/produtos/kit-chocoleve/",c); k40=U("/produtos/kit-chocoleve-40-fatias/",c)
     if pix:
-        a=card(CAPA,"Kit Chocoleve 20 fatias","Kit 20 fatias","4 pacotes de 5 fatias",preco("R$ 148,20","no Pix",de="R$ 156"),k20)
-        b=card(CAPA,"Kit Chocoleve 40 fatias","Kit 40 fatias","4 pacotes de 10 fatias",preco("R$ 171,00","no Pix",de="R$ 180"),k40)
+        a=card(CAPA,"Kit Chocoleve 20 fatias","Kit 20 fatias","4 pacotes de 5 fatias",preco("R$ 148,20","no Pix (era R$ 156)"),k20)
+        b=card(CAPA,"Kit Chocoleve 40 fatias","Kit 40 fatias","4 pacotes de 10 fatias",preco("R$ 171,00","no Pix (era R$ 180)"),k40)
     else:
         a=card(CAPA,"Kit Chocoleve 20 fatias","Kit 20 fatias","4 pacotes de 5 fatias, um de cada sabor",preco("R$ 156","R$ 148,20 no Pix"),k20)
         b=card(CAPA,"Kit Chocoleve 40 fatias","Kit 40 fatias","4 pacotes de 10 fatias, um de cada sabor",preco("R$ 180","R$ 171,00 no Pix"),k40)
