@@ -69,3 +69,15 @@ html.cml-kc #single-product .product-variants-block{position:absolute!important;
 .kc-tam{margin:8px 0 0}
 .kc-o b{min-height:20px}
 .kc-o[aria-busy=true]{opacity:.6}
+.kc-op{grid-template-columns:repeat(2,minmax(0,1fr))}
+.kc-s0{margin:-2px 0 0}
+/* galeria: setas laterais e bolinhas com area de toque maior (abaixo de 1200 px, onde a galeria e carrossel) */
+.cml-gs{display:none}
+@media (max-width:1199px){
+#single-product .product-images-slider{position:relative}
+.cml-gs{display:grid;place-items:center;position:absolute;top:calc(50% - 40px);z-index:3;width:44px;height:44px;padding:0;border:0;border-radius:10px;background:rgba(255,250,245,.88);color:#2b2916;box-shadow:0 1px 4px rgba(43,41,22,.18);cursor:pointer}
+.cml-gs-p{left:8px}.cml-gs-n{right:8px}
+.cml-gs[disabled]{opacity:0;pointer-events:none}
+.cml-dots i{position:relative}
+.cml-dots i::after{content:"";position:absolute;left:-4px;right:-4px;top:-14px;bottom:-14px}
+}
