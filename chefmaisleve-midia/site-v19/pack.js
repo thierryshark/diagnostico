@@ -261,3 +261,6 @@ s.slideTo=function(i){if(!nativo())return orig.apply(s,arguments);i=Math.max(0,M
 var rq=0;w.addEventListener("scroll",function(){if(!nativo()||rq)return;rq=requestAnimationFrame(function(){rq=0;var lw=s.slides[0]?s.slides[0].offsetWidth:1,i=Math.round(w.scrollLeft/lw);marca(Math.max(0,Math.min(s.slides.length-1,i)))})},{passive:!0});
 function toque(){var nv=nativo();s.allowTouchMove=!nv;s.params.simulateTouch=!nv}toque();addEventListener("resize",toque);
 function est(){}})()}catch(x){window.__cmlW&&__cmlW("galeria-celular",x)}})();
+
+/*11/12 aviso do ultimo pedido: botao de fechar com nome para leitor de tela (o tema deixa sem nome)*/
+(function(){try{var b=document.querySelector(".js-notification-status-page-close-private");b&&!b.getAttribute("aria-label")&&b.setAttribute("aria-label","Fechar aviso do pedido")}catch(x){window.__cmlW&&__cmlW("aviso-pedido",x)}})();

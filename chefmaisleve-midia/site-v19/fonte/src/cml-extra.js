@@ -2672,3 +2672,6 @@ function run(){
  return true}
 var tries=0;(function loop(){if(run()||++tries>40)return;setTimeout(loop,250)})();
 })();
+
+/*11/12 aviso do ultimo pedido: botao de fechar com nome para leitor de tela (o tema deixa sem nome)*/
+(function(){try{var b=document.querySelector(".js-notification-status-page-close-private");b&&!b.getAttribute("aria-label")&&b.setAttribute("aria-label","Fechar aviso do pedido")}catch(x){window.__cmlW&&__cmlW("aviso-pedido",x)}})();
