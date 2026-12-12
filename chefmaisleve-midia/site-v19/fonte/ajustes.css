@@ -483,3 +483,4 @@ html body #modal-cart .cx2-ft .cml-seg{flex:1 0 100%;flex-direction:row;flex-wra
 html body #modal-cart .cx2-ft .cml-seg li{min-height:28px}
 html body #modal-cart .cx2-ft .cml-seg svg{flex-basis:16px;width:16px;height:16px}
 html body #cart-sticky-summary .cart-totals-hint{opacity:1!important;color:#6f6656!important}
+@media(max-width:379px){html body #modal-cart .cx2-ft .cml-seg li:nth-child(2){display:none}}
