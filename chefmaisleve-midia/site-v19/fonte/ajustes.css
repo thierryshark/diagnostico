@@ -484,3 +484,6 @@ html body #modal-cart .cx2-ft .cml-seg li{min-height:28px}
 html body #modal-cart .cx2-ft .cml-seg svg{flex-basis:16px;width:16px;height:16px}
 html body #cart-sticky-summary .cart-totals-hint{opacity:1!important;color:#6f6656!important}
 @media(max-width:379px){html body #modal-cart .cx2-ft .cml-seg li:nth-child(2){display:none}}
+
+/*12/12 uma oferta so no carrinho (v85): o carrossel de combos do app (slot before_subtotal_cart) sai; fica so "Uma oferta para voce". Desligar tambem no painel do app.*/
+html body [data-slot=before_subtotal_cart]{display:none!important}
