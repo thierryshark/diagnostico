@@ -2675,3 +2675,10 @@ var tries=0;(function loop(){if(run()||++tries>40)return;setTimeout(loop,250)})(
 
 /*11/12 aviso do ultimo pedido: botao de fechar com nome para leitor de tela (o tema deixa sem nome)*/
 (function(){try{var b=document.querySelector(".js-notification-status-page-close-private");b&&!b.getAttribute("aria-label")&&b.setAttribute("aria-label","Fechar aviso do pedido")}catch(x){window.__cmlW&&__cmlW("aviso-pedido",x)}})();
+
+/*12/12 compra segura perto do botao de pagar, na sacola e no carrinho (v84). Dados reais: politica-de-troca (7 dias para desistir, sem custo) e nota 5,0 no Google (chef-identidade)*/
+(function(){try{var D=document,S='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">';
+function el(){var u=D.createElement("ul");u.className="cml-seg";u.setAttribute("aria-label","Compra segura");u.innerHTML='<li>'+S+'<rect x="5" y="10.5" width="14" height="10" rx="2.5"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Pagamento seguro</li><li>'+S+'<path d="M12 3.6l2.5 5.2 5.6.7-4.1 3.9 1 5.6-5-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.7z"/></svg>Nota 5,0 no Google</li><li>'+S+'<path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4.5v4h4"/></svg><a href="/politica-de-troca/">7 dias para desistir, sem custo</a></li>';return u}
+function run(){var f=D.querySelector("#modal-cart .cx2-ft");f&&!f.querySelector(".cml-seg")&&f.appendChild(el());var g=D.getElementById("go-to-checkout"),n=g&&g.nextElementSibling;g&&!(n&&n.classList.contains("cml-seg"))&&g.insertAdjacentElement("afterend",el())}
+var t=0;(function loop(){run();++t<20&&setTimeout(loop,500)})();
+var m=D.getElementById("modal-cart");m&&window.MutationObserver&&new MutationObserver(function(){window.__cmlF?__cmlF(run):setTimeout(run,120)}).observe(m,{childList:!0,subtree:!0})}catch(x){window.__cmlW&&__cmlW("compra-segura",x)}})();
