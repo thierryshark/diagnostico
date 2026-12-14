@@ -326,8 +326,8 @@ html body .cml-chx.st:not(#z0){max-width:var(--cmlF)!important}
 .cml-ugc .ft img{width:64px;height:64px;border-radius:10px;object-fit:cover;background:#f6efe9}
 .cml-ugc .qs{margin:12px 0 0;min-height:44px}
 .cml-ugc blockquote{margin:0;padding:0 0 0 12px;border-left:2px solid #dfae58;animation:cmlugc .4s ease}
-.cml-ugc blockquote p{margin:0;font:400 14px/1.5 Poppins,system-ui,sans-serif;color:#2b2916}
-.cml-ugc cite{display:block;margin-top:4px;font:500 14px/1.3 Poppins,system-ui,sans-serif;font-style:normal;color:#6f6656}
+.cml-ugc blockquote p{margin:0;font:400 16px/1.5 Poppins,system-ui,sans-serif;color:#2b2916}
+
 @keyframes cmlugc{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.cml-ugc blockquote{animation:none}}
 /* Frete na pagina do produto (28/11): botao no mesmo padrao dos cartoes da coluna de compra */
@@ -487,3 +487,5 @@ html body #cart-sticky-summary .cart-totals-hint{opacity:1!important;color:#6f66
 
 /*12/12 uma oferta so no carrinho (v85): o carrossel de combos do app (slot before_subtotal_cart) sai; fica so "Uma oferta para voce". Desligar tambem no painel do app.*/
 html body [data-slot=before_subtotal_cart]{display:none!important}
+/* 14/12/2026: prova social sem nome de cliente (regra da marca). Avaliacoes do Cashing no produto (#cml-aval) e na janela da avaliacao (.c7-cs): saem o nome e as iniciais; ficam nota, data, texto e fotos. */
+#cml-aval strong.mi-leading-tight,#cml-aval .mi-rounded-full.mi-w-\[32px\].mi-h-\[32px\],.c7-cs .mi-rounded-full.mi-w-\[32px\].mi-h-\[32px\],.c7-cs .mi-rounded-full.mi-w-\[32px\]+strong{display:none!important}
