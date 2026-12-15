@@ -275,3 +275,15 @@ Maiores perdas: produto para carrinho (7 em 10 não adicionam) e carrinho para f
 - Quadro "Compre e ganhe um brinde" (app Cashing, slot before_product_detail_add_to_cart) vai para baixo do botão Comprar e do "Dúvidas?"; mostra só título e nome do brinde. Selo "Compre e ganhe brinde" só na foto principal no computador.
 - Embalagem (emb.js): "Quer trocar a embalagem?", opção padrão em uma linha, medidas sem repetir o material. Botão de frete sem a frase de apoio.
 - Pulo acumulado medido (sem a barra de rascunho): Kit Ternura 0,052 → 0,007 no computador; Laranja 0,050 → 0,007; Sereníssimo celular 0,012 → 0,004. Atenção: medir no rascunho conta a barra de rascunho como pulo; ignorar product-columns/draft-bar.
+
+## 15/12/2026 · v88 "Produto mais leve" (rascunho 15121444, pack 772d69c)
+Diagnóstico (v87 no ar, Laranja Chocoleve): 116 módulos no pack.js (483 KB), 41 vigias de mudança na página, 18 relógios (5 rodando para sempre), apps do Cashing chegam aos 3,7 s. Depois de carregada, a página seguia se reescrevendo: ~770 mudanças em 15 s parada no celular e 60 quadros travados em 20 s no computador (4,5 s de processador).
+Causas achadas e corrigidas:
+- Briga de espaço: o normalizador de medidas (cml-extra#27, troca espaço por espaço fixo entre número e unidade) e o nome curto dos cards (cml-paginas#25) e o subtotal da sacola (extx-14) reescreviam o mesmo texto um do outro sem parar. Comparação agora ignora o espaço fixo.
+- classList.add/remove que não mudavam nada disparavam aviso de mudança (612 em 15 s). Patch no início do pack.
+- Relógios eternos (extx-01, extx-02, extx-06, extx-13#1, extx-14) trocados por window.__cmlOnDom: um vigia só, espera 250 ms, se desliga enquanto roda.
+- Frete: com CEP salvo o site abria o quadro de frete (517 px) aos 2,2 s e recalculava por cima do cálculo do tema (5 cálculos). Agora não abre sozinho nem recalcula; o botão mostra o CEP.
+- Área de compra com ordem fixa por CSS (order) e retiradas as duas regras antigas de ordem (order:0!important e c3-wal order:9).
+- c3-prt: margem de 16 px que caía para 0 quando o app de avaliação entrava (preço subia 16 px aos ~1,8 s). Fica 0 desde o início.
+Resultado medido (mesmo método, mesma máquina): celular Laranja, mudanças em 15 s parada 774 → 187; computador, quadros travados depois de carregar 60 (4,5 s) → 0 a 1; cálculos de frete 5 → 3 (os 3 são do próprio tema); sacola e carrinho iguais ao v87; ordem da área de compra igual ao v87 em 5 produtos.
+Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eyebrow, subtítulo, prazo) como blocos nativos do tema; reservar espaço para o brinde e as avaliações do Cashing; separar o pack por página e tirar módulos mortos; trocar a leitura da página inteira do Kit Chocoleve (116 KB) pela lista de produtos.
