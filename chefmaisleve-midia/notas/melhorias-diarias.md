@@ -289,3 +289,6 @@ Resultado medido (mesmo método, mesma máquina): celular Laranja, mudanças em 
 Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eyebrow, subtítulo, prazo) como blocos nativos do tema; reservar espaço para o brinde e as avaliações do Cashing; separar o pack por página e tirar módulos mortos; trocar a leitura da página inteira do Kit Chocoleve (116 KB) pela lista de produtos.
 
 - 15/12 09:58: v88 publicada (tema 15121444) e conferida no ar com o pack 772d69c. Próximo rascunho: v89 (15121822).
+
+- 15/12 10:15: v89 publicada (tema 15121822, pack aa1af1d): foto de cliente das avaliações em miniatura via wsrv.nl (7,4 MB → 3 KB). Apagados v84, v85, v86 e v87. Ficam v89 (no ar), v88 (anterior), v90 (15121936, próximo).
+- PageSpeed 15/12 10h (antes da v89): dados reais 28 dias, celular reprovado (INP 247 ms, CLS 0,1, LCP 1,8 s), computador aprovado. Laboratório: produto 62 celular / 76 computador; home 59 / 56. Apps do Cashing 1,6 s de processador (Thierry usa todos, não desligar); pack 1,0 s; cedo.js 0,3 s.
