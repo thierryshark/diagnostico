@@ -68,3 +68,8 @@ html body #cart-sticky-summary .cart-totals-hint{opacity:1!important;color:#6f66
 
 /*12/12 uma oferta so no carrinho (v85): o carrossel de combos do app (slot before_subtotal_cart) sai; fica so "Uma oferta para voce". Desligar tambem no painel do app.*/
 html body [data-slot=before_subtotal_cart]{display:none!important}
+
+/* Prazo do Natal com a previsao real de entrega (15/12/2026): datas e valores inteiros numa linha */
+.nw{white-space:nowrap}
+.cmlpz-dl .nq{padding:10px 12px;border-radius:10px;background:#fff;color:#2b2916}
+.cmlpz-dl .nq b{color:#4a141d}
