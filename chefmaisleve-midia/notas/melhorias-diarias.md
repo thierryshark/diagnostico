@@ -287,3 +287,5 @@ Causas achadas e corrigidas:
 - c3-prt: margem de 16 px que caía para 0 quando o app de avaliação entrava (preço subia 16 px aos ~1,8 s). Fica 0 desde o início.
 Resultado medido (mesmo método, mesma máquina): celular Laranja, mudanças em 15 s parada 774 → 187; computador, quadros travados depois de carregar 60 (4,5 s) → 0 a 1; cálculos de frete 5 → 3 (os 3 são do próprio tema); sacola e carrinho iguais ao v87; ordem da área de compra igual ao v87 em 5 produtos.
 Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eyebrow, subtítulo, prazo) como blocos nativos do tema; reservar espaço para o brinde e as avaliações do Cashing; separar o pack por página e tirar módulos mortos; trocar a leitura da página inteira do Kit Chocoleve (116 KB) pela lista de produtos.
+
+- 15/12 09:58: v88 publicada (tema 15121444) e conferida no ar com o pack 772d69c. Próximo rascunho: v89 (15121822).
