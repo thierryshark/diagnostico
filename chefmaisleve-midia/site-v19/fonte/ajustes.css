@@ -288,13 +288,14 @@ html body .nav-desktop-list>li.nav-main-item>a[href*="/linha-verao"]:hover{backg
 
 /* Uma janela so ao comprar (28/11): a oferta "Leve junto" diz o que entrou na sacola; o aviso de baixo some enquanto ela esta aberta */
 html.cml-xs-on .js-alert-add-to-cart-private{display:none!important}
-#js-cross-selling-modal .cml-xs-ok{display:flex;align-items:center;gap:8px;margin:0;padding:12px 20px;border-bottom:1px solid #e8ddd0;background:#f1f2e6;color:#3f4a22;font:500 14px/1.35 Poppins,sans-serif;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
+#js-cross-selling-modal .cml-xs-ok{display:flex;align-items:center;gap:8px;margin:0;padding:12px 20px;border-bottom:1px solid #e8ddd0;background:#f1f2e6;color:#3f4a22;font:500 16px/1.35 Poppins,sans-serif;border-radius:inherit;border-bottom-left-radius:0;border-bottom-right-radius:0}
 #js-cross-selling-modal .cml-xs-ok svg{width:16px;height:16px;flex:none}
 #js-cross-selling-modal .cml-xs-ok b{font-weight:600}
 #js-cross-selling-modal .cml-xs-ac{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:center;margin:14px 0 0}
-#js-cross-selling-modal .cml-xs-ac button{min-height:44px;padding:0 16px;border-radius:10px;font:600 14px/1 Poppins,sans-serif;cursor:pointer}
-#js-cross-selling-modal .cml-xs-ac .vs{flex:1 1 auto;white-space:nowrap;border:1.5px solid #565229;background:transparent;color:#565229}
+#js-cross-selling-modal .cml-xs-ac button{min-height:48px;padding:0 16px;border-radius:10px;font:600 16px/1 Poppins,sans-serif;cursor:pointer}
+#js-cross-selling-modal .cml-xs-ac .vs{flex:1 1 100%;white-space:nowrap;border:0;background:#a65a14;color:#fff;transition:background-color .15s}#js-cross-selling-modal .cml-xs-ac .vs:hover{background:#8f4d10}#js-cross-selling-modal .cml-xs-ac .vs:active{transform:translateY(1px)}
 #js-cross-selling-modal .cml-xs-ac .cc{border:0;background:none;color:#2b2916;text-decoration:underline;text-underline-offset:3px;font-weight:500}
+/*16/12: oferta depois do Comprar. Finalizar e a acao principal (cheia); o complemento vira opcao com contorno*/html body #js-cross-selling-modal input.cross-selling-submit.btn{background:transparent!important;color:#565229!important;border:1.5px solid #565229!important;box-shadow:none!important;min-height:48px!important;border-radius:10px!important;font:600 16px/1 Poppins,sans-serif!important;white-space:nowrap!important}html body #js-cross-selling-modal input.cross-selling-submit.btn:hover{background:#f1f2e6!important}html body #js-cross-selling-modal .js-cross-selling-container>.px-4{padding-left:0!important;padding-right:0!important}
 /* Cashback em um toque (28/11): sai a parte "Gerar cupom" da janela do app; botao do carrinho desabilitado abaixo de R$ 199 */
 [data-cml-cbg]{display:none!important}
 .cml-cb1-cart button[disabled]{cursor:not-allowed}
