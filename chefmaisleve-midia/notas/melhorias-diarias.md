@@ -310,3 +310,9 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Banners novos: banners-home-v4 (montados com fotos reais da produção).
 - Menu (no ar, painel): item "Monte seu presente" virou "Para empresas e eventos" (/kits/presentes-corporativos/). Saiu do site.css a troca do nome para "Presentes de Natal".
 - Pendente de decisão: combos de chá misto a 15% (Trio e 4 mais pedidos) ficaram mais caros que a escadinha.
+
+## 16/12/2026 (noite) · v92 publicado; v93 "Monte seus chás mistos" (rascunho 15135633)
+- v92 publicado pelo painel. Combos Trio e 4 Mais Pedidos desativados no painel (não por código). Avisos de prazo de Natal (página de produto, sacola e janela antes do pagamento) apagados do pack.js (commit c37d1df).
+- v93: montador do chá misto (window.cmlMt no bloco code_esc do cabeçalho) na página Chá misto, em /chas/ e nas páginas dos 11 chás: termômetro de 5 degraus, sabores com + e −, total com desconto, botão que põe tudo na sacola (POST /comprar/ com add_to_cart_enhanced e X-Requested-With, um sabor por vez) e vai para o carrinho. Preço, estoque e foto vêm ao vivo da página /chas/cha-misto/. Conta os chás que já estão na sacola.
+- Escadinha da home ajustada para celular (390 px): "cada" embaixo do preço, nada cortado.
+- Regra reforçada pelo Thierry: conferir sempre no celular (390 px) antes de entregar; mobile tem prioridade.
