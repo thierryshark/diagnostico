@@ -331,3 +331,4 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Espaço da faixa de benefícios reservado por largura (233/180/111/93 px) para o bloco não pular quando a faixa é montada: CLS no celular 0,036 -> 0,001; computador 0,000.
 - Aguardando OK do Thierry para publicar.
 - 17/12 09h30: foto do bloco trocada (pedido do Thierry: não repetir a foto do banner). Nova foto gerada no Gemini a partir da foto real dos pacotes; pacotes desfocados no fundo (rótulos ilegíveis, sem texto inventado à mostra) e xícara de vidro nítida no centro. Arquivos cm2-mob.webp (17 KB) e cm2-desk.webp (17 KB); os antigos foram removidos.
+- 17/12 09h29: v95 publicada (OK do Thierry). Conferido no ar: bloco novo e foto cm2. Temas: v95 no ar, v94 anterior, v96 (15137189) rascunho da próxima versão; v93 apagada.
