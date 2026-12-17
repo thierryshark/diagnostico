@@ -337,3 +337,4 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Montador na categoria Chá misto: no celular estava 16 px mais estreito de cada lado que a moldura; agora segue a moldura (13..363 em 390, igual à home).
 - Cada sabor mostra nome, para que serve e principais ingredientes (resumo das descrições dos produtos, mapa D no código do cabeçalho). No celular, os botões + e − foram para a linha de baixo para o texto respirar.
 - Aguardando OK do Thierry para publicar.
+- 17/12 09h36: v96 publicada (OK do Thierry). Conferido no ar: 11 sabores com função e ingredientes. Temas: v96 no ar, v95 anterior, v97 (15137219) rascunho da próxima; v94 apagada.
