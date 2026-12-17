@@ -302,3 +302,11 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 
 - 15/12 10:15: v89 publicada (tema 15121822, pack aa1af1d): foto de cliente das avaliações em miniatura via wsrv.nl (7,4 MB → 3 KB). Apagados v84, v85, v86 e v87. Ficam v89 (no ar), v88 (anterior), v90 (15121936, próximo).
 - PageSpeed 15/12 10h (antes da v89): dados reais 28 dias, celular reprovado (INP 247 ms, CLS 0,1, LCP 1,8 s), computador aprovado. Laboratório: produto 62 celular / 76 computador; home 59 / 56. Apps do Cashing 1,6 s de processador (Thierry usa todos, não desligar); pack 1,0 s; cedo.js 0,3 s.
+
+## 16/12/2026 · v92 "Chá misto progressivo e empresas" (rascunho 15135527, site.css 1b84df1)
+- Promoção no painel (no ar): "Chá misto: quanto mais sabores, maior o desconto". Tipo desconto no carrinho por valor, só nos 11 chás mistos de 40 g (R$ 49): R$ 98 = 12%, R$ 147 = 24%, R$ 196 = 35%, R$ 245 = 45% (R$ 26,95 cada). Combina só com frete grátis. Testado: mistura sabores (2+2 = 35%); xícara de R$ 49 junto não conta. O desconto progressivo nativo por quantidade conta por produto (não mistura sabores): foi criado e apagado.
+- Se o preço de R$ 49 ou as faixas mudarem, atualizar a promoção E a tabela E do bloco code_esc (cabeçalho).
+- Rascunho: escadinha (code_esc no cabeçalho, cmlEsc) na home (logo abaixo do carrossel), em /chas/ e /chas/cha-misto/ e nas páginas dos 11 chás (abaixo da área de compra); barra "Leve mais 1" na sacola; faixa do topo com a oferta; carrossel sem o slide de Natal, com Chá misto (1º) e Para empresas e eventos (último); FAQ do Natal saiu; página de presentes corporativos vira "Para empresas e eventos", Kit Para Aquela Pessoa com "Esgotado" e botão "Avise-me".
+- Banners novos: banners-home-v4 (montados com fotos reais da produção).
+- Menu (no ar, painel): item "Monte seu presente" virou "Para empresas e eventos" (/kits/presentes-corporativos/). Saiu do site.css a troca do nome para "Presentes de Natal".
+- Pendente de decisão: combos de chá misto a 15% (Trio e 4 mais pedidos) ficaram mais caros que a escadinha.
