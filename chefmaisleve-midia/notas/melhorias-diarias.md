@@ -324,3 +324,9 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - v93: montador do chá misto (window.cmlMt no bloco code_esc do cabeçalho) na página Chá misto, em /chas/ e nas páginas dos 11 chás: termômetro de 5 degraus, sabores com + e −, total com desconto, botão que põe tudo na sacola (POST /comprar/ com add_to_cart_enhanced e X-Requested-With, um sabor por vez) e vai para o carrinho. Preço, estoque e foto vêm ao vivo da página /chas/cha-misto/. Conta os chás que já estão na sacola.
 - Escadinha da home ajustada para celular (390 px): "cada" embaixo do preço, nada cortado.
 - Regra reforçada pelo Thierry: conferir sempre no celular (390 px) antes de entregar; mobile tem prioridade.
+
+## 17/12/2026 · rascunho v95 (bloco do chá misto)
+- Bloco "Chá misto · enquanto durar o estoque" saiu de baixo do banner e foi para cima do ranking "Os mais pedidos".
+- Refeito em HTML fixo do tema (sem script): foto, título, escadinha de 5 barras com preço por pacote, botão "Escolher meus sabores". Mesma largura e alinhamento da faixa de benefícios e do ranking em 360, 390, 1366 e 1920.
+- Espaço da faixa de benefícios reservado por largura (233/180/111/93 px) para o bloco não pular quando a faixa é montada: CLS no celular 0,036 -> 0,001; computador 0,000.
+- Aguardando OK do Thierry para publicar.
