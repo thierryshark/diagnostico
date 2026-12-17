@@ -344,3 +344,4 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Página /monte-seu-presente/ refeita com o que existe: Ternura, Flowers, Best Sellers, Desdobramento, Materna; empresas: Flowers Tropical, Snack Tropical, Queridinho. Saíram Natal Feliz, Para Aquela Pessoa e o montador de caixa de madeira (caixas esgotadas). Preços continuam vindo da grade nativa.
 - Pack 5c282ea: atalhos Monte seu kit (menu lateral, busca, Seu espaço, cartão da home, link da categoria Kits) trocados por Presentes prontos ou removidos.
 - Pendente fora do tema: título de SEO da categoria ainda fala em caixa montada.
+- 17/12 09h54: v97 publicada (OK do Thierry). Conferido no ar: 5 kits, 3 de empresas, sem montador e sem link Monte seu kit. Temas: v97 no ar, v96 anterior, v98 (15137308) rascunho; v95 apagada.
