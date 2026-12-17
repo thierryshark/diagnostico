@@ -332,3 +332,8 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Aguardando OK do Thierry para publicar.
 - 17/12 09h30: foto do bloco trocada (pedido do Thierry: não repetir a foto do banner). Nova foto gerada no Gemini a partir da foto real dos pacotes; pacotes desfocados no fundo (rótulos ilegíveis, sem texto inventado à mostra) e xícara de vidro nítida no centro. Arquivos cm2-mob.webp (17 KB) e cm2-desk.webp (17 KB); os antigos foram removidos.
 - 17/12 09h29: v95 publicada (OK do Thierry). Conferido no ar: bloco novo e foto cm2. Temas: v95 no ar, v94 anterior, v96 (15137189) rascunho da próxima versão; v93 apagada.
+
+## 17/12/2026 · rascunho v96 (montador do chá misto)
+- Montador na categoria Chá misto: no celular estava 16 px mais estreito de cada lado que a moldura; agora segue a moldura (13..363 em 390, igual à home).
+- Cada sabor mostra nome, para que serve e principais ingredientes (resumo das descrições dos produtos, mapa D no código do cabeçalho). No celular, os botões + e − foram para a linha de baixo para o texto respirar.
+- Aguardando OK do Thierry para publicar.
