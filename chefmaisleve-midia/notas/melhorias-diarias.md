@@ -338,3 +338,9 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 - Cada sabor mostra nome, para que serve e principais ingredientes (resumo das descrições dos produtos, mapa D no código do cabeçalho). No celular, os botões + e − foram para a linha de baixo para o texto respirar.
 - Aguardando OK do Thierry para publicar.
 - 17/12 09h36: v96 publicada (OK do Thierry). Conferido no ar: 11 sabores com função e ingredientes. Temas: v96 no ar, v95 anterior, v97 (15137219) rascunho da próxima; v94 apagada.
+
+## 17/12/2026 · rascunho v97 (presentes)
+- Menu: item Monte seu presente apagado do Menu principal e do Seu espaço (no admin, já vale no ar).
+- Página /monte-seu-presente/ refeita com o que existe: Ternura, Flowers, Best Sellers, Desdobramento, Materna; empresas: Flowers Tropical, Snack Tropical, Queridinho. Saíram Natal Feliz, Para Aquela Pessoa e o montador de caixa de madeira (caixas esgotadas). Preços continuam vindo da grade nativa.
+- Pack 5c282ea: atalhos Monte seu kit (menu lateral, busca, Seu espaço, cartão da home, link da categoria Kits) trocados por Presentes prontos ou removidos.
+- Pendente fora do tema: título de SEO da categoria ainda fala em caixa montada.
