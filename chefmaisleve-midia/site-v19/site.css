@@ -88,8 +88,8 @@ html body [data-slot=before_subtotal_cart]{display:none!important}
 .cml-mo button:focus-visible,.cml-mo-st button:focus-visible,.cml-mo a:focus-visible{outline:2px solid #a65a14;outline-offset:2px}
 .cml-mo .mo-q{margin:12px 0 0;font:400 16px/1.5 Poppins,sans-serif;color:#5b5640}
 .cml-mo .mo-q a{color:#a65a14!important;font-weight:500;text-decoration:underline!important;text-underline-offset:3px;white-space:nowrap}
-.cml-mo-st{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;max-width:var(--cmlF,1180px);margin:0 auto 16px;padding:12px 14px;border:1px solid #e8ddd0;border-radius:10px;background:#fffaf5;font-family:Poppins,system-ui,sans-serif;scroll-margin-top:96px}
+.cml-mo-st{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;max-width:var(--cmlF,1180px);margin:0 auto 16px;padding:12px 14px;border:1px solid #e8ddd0;border-radius:10px;background:#fffaf5;font-family:Poppins,system-ui,sans-serif;scroll-margin-top:120px}
 .cml-mo-st p{margin:0;font:400 16px/1.4 Poppins,sans-serif;color:#2b2916}
 .cml-mo-st p b{font-weight:700;color:#565229;white-space:nowrap}
-.js-product-table>.js-item-product.cml-mo-x{display:none!important}
+html body .js-product-table>.js-item-product.cml-mo-x:not(#a1):not(#a2):not(#a3){display:none!important}
 @media(prefers-reduced-motion:reduce){.cml-mo .mo-c button,.cml-mo-st button{transition:none}}
