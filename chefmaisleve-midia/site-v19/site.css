@@ -74,3 +74,22 @@ html body [data-slot=before_subtotal_cart]{display:none!important}
 .nw{white-space:nowrap}
 /*16/12: janela "Adicionado ao carrinho" (sugestoes). Ver sacola e finalizar cheio; sugestoes com contorno e "Adicionar"*/html.cml-blk body #related-products-notification .js-item-product :is(.cml-kbuy.btn,input.js-addtocart.btn,input.btn-primary){background:transparent!important;border:1.5px solid #565229!important;color:#565229!important;min-height:44px!important;height:auto!important}html.cml-blk body #related-products-notification .js-item-product :is(.cml-kbuy.btn,input.js-addtocart.btn,input.btn-primary):hover{background:#f1f2e6!important;color:#565229!important}html body #related-products-notification .js-alert-add-to-cart-private .js-open-cart-modal.btn:not(#u1):not(#u2):not(#u3):not(#u4):not(#u5){min-height:48px!important;font-size:16px!important;white-space:nowrap!important;padding:0 16px!important}html body #related-products-notification .js-cart-notification-discount-percentage{font-size:14px!important}
 /*16/12: faixa do topo com 2 avisos ficava vazia metade do tempo (ciclo de 20 s feito para 4 avisos). Com 2 avisos: ciclo de 10 s, 5 s cada*/html body .adbar .adbar-static>.adbar-item:first-child:nth-last-child(2),html body .adbar .adbar-static>.adbar-item:nth-child(2):last-child{animation-name:cmlAd2;animation-duration:10s}@keyframes cmlAd2{0%{opacity:0;visibility:hidden}4%{opacity:1;visibility:visible}46%{opacity:1;visibility:visible}50%,to{opacity:0;visibility:hidden}}@media(prefers-reduced-motion:reduce){html body .adbar .adbar-static>.adbar-item:first-child:nth-last-child(2),html body .adbar .adbar-static>.adbar-item:nth-child(2):last-child{animation:none}}
+/* 18/12/2026: "Escolha pelo momento" nas paginas Chas e Cha misto (bloco code_mom do templates/pages/category.json). Filtra os cartoes pela tabela UZ do pack.js (momento e cafeina do quadro "Para quem e" de cada produto). */
+.cml-mo{font-family:Poppins,system-ui,sans-serif;color:#2b2916;padding:0 0 20px}
+.cml-mo[hidden]{display:none}
+.cml-mo *{box-sizing:border-box}
+.cml-mo .mo-w{max-width:var(--cmlF,1180px);margin:0 auto}
+.cml-mo h2{margin:0 0 10px;font:700 18px/1.3 Poppins,sans-serif!important;letter-spacing:0;color:#2b2916!important}
+.cml-mo .mo-c{display:flex;flex-wrap:wrap;gap:8px}
+.cml-mo .mo-c button,.cml-mo-st button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:0;padding:0 16px;border:1.5px solid #565229;border-radius:10px;background:#fff;color:#2b2916;font:500 16px/1.2 Poppins,sans-serif;white-space:nowrap;cursor:pointer;transition:background-color .2s,color .2s,transform .15s}
+.cml-mo .mo-c button:hover,.cml-mo-st button:hover{background:#f1f2e6}
+.cml-mo .mo-c button:active,.cml-mo-st button:active{transform:translateY(1px)}
+.cml-mo .mo-c button[aria-pressed=true]{background:#565229;color:#f6efe9}
+.cml-mo button:focus-visible,.cml-mo-st button:focus-visible,.cml-mo a:focus-visible{outline:2px solid #a65a14;outline-offset:2px}
+.cml-mo .mo-q{margin:12px 0 0;font:400 16px/1.5 Poppins,sans-serif;color:#5b5640}
+.cml-mo .mo-q a{color:#a65a14!important;font-weight:500;text-decoration:underline!important;text-underline-offset:3px;white-space:nowrap}
+.cml-mo-st{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;max-width:var(--cmlF,1180px);margin:0 auto 16px;padding:12px 14px;border:1px solid #e8ddd0;border-radius:10px;background:#fffaf5;font-family:Poppins,system-ui,sans-serif;scroll-margin-top:96px}
+.cml-mo-st p{margin:0;font:400 16px/1.4 Poppins,sans-serif;color:#2b2916}
+.cml-mo-st p b{font-weight:700;color:#565229;white-space:nowrap}
+.js-product-table>.js-item-product.cml-mo-x{display:none!important}
+@media(prefers-reduced-motion:reduce){.cml-mo .mo-c button,.cml-mo-st button{transition:none}}
