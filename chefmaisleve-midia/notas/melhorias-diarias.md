@@ -354,3 +354,4 @@ Próximos passos (não feitos): textos fixos do produto (faixas de garantia, eye
 
 ## 18/12/2026 · rascunho v98 (Escolha pelo momento)
 - Temas: v97 no ar (15137219), v96 anterior (15137189), v98 rascunho (15137308, ainda com o nome "Chef Mais Leve v98 Próxima versão"; as ferramentas daqui não renomeiam). Pacote 832a863 nos 4 endereços do cabeçalho. Faixa do topo sem data (chá misto e Pix 5%): nada vencido. Aguardando OK do Thierry para publicar.
+- Resultado de 14 dias da barra fixa de compra (v74, 04/12), celular: antes (20/11 a 03/12, com a Black) produto para carrinho 717 > 299 (42%), pedidos 121; depois (04 a 17/12) 458 > 140 (31%), pedidos 59. Visitas de produto caíram 36% com o fim da Black; a comparação não isola o efeito da barra.
