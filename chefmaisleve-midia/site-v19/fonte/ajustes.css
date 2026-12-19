@@ -519,3 +519,22 @@ html body [data-slot=before_subtotal_cart]{display:none!important}
 html body .js-product-table>.js-item-product.cml-mo-x:not(#a1):not(#a2):not(#a3){display:none!important}
 @media(max-width:480px){.cml-mo .mo-c button{padding:0 13px}}
 @media(prefers-reduced-motion:reduce){.cml-mo .mo-c button,.cml-mo-st button{transition:none}}
+
+/* 19/12/2026 (Bloco 4, home): "Escolha seu chá pelo momento", atalhos grandes logo abaixo dos benefícios. Cada atalho abre /chas/ já filtrado (#momento-...). Bloco nativo custom_atl no home.json, sem script. */
+.cml-at{font-family:Poppins,system-ui,sans-serif;color:#2b2916}
+.cml-at *{box-sizing:border-box}
+.cml-at .at-w{max-width:var(--cmlF,1180px);margin:0 auto}
+.cml-at h2{margin:0 0 6px;font:700 24px/1.25 Poppins,sans-serif!important;letter-spacing:0;color:#2b2916!important;text-wrap:balance}
+.cml-at .at-s{margin:0 0 14px;font:400 16px/1.5 Poppins,sans-serif;color:#5b5640}
+.cml-at .at-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cml-at .at-g a{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:52px;padding:0 14px;border:1.5px solid #565229;border-radius:10px;background:#fff;color:#2b2916!important;font:500 16px/1.2 Poppins,sans-serif;text-decoration:none!important;white-space:nowrap;transition:background-color .2s,transform .15s}
+.cml-at .at-g a i{font-style:normal;color:#a65a14;font-size:18px;line-height:1}
+.cml-at .at-g a:hover{background:#f1f2e6}
+.cml-at .at-g a:active{transform:translateY(1px)}
+.cml-at a:focus-visible{outline:2px solid #a65a14;outline-offset:2px}
+.cml-at .at-q{margin:8px 0 0;font:400 16px/1.5 Poppins,sans-serif;color:#5b5640}
+.cml-at .at-q a{display:inline-flex;align-items:center;min-height:44px;color:#a65a14!important;font-weight:500;text-decoration:underline!important;text-underline-offset:3px;white-space:nowrap}
+@media(min-width:640px){.cml-at .at-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1024px){.cml-at h2{font-size:26px!important}.cml-at .at-g{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:359px){.cml-at .at-g a{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){.cml-at .at-g a{transition:none}}
