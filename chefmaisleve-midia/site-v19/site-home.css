@@ -17,3 +17,5 @@
 @media(min-width:1024px){.cml-at h2{font-size:26px!important}.cml-at .at-g{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:359px){.cml-at .at-g a{padding:0 10px}}
 @media(prefers-reduced-motion:reduce){.cml-at .at-g a{transition:none}}
+html.cml-home2 body main>#ns-section-custom_atl{margin-bottom:48px!important;padding-bottom:0!important}
+@media(min-width:768px){html.cml-home2 body main>#ns-section-custom_atl{margin-bottom:72px!important}}
