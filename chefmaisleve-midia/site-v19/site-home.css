@@ -19,3 +19,42 @@
 @media(prefers-reduced-motion:reduce){.cml-at .at-g a{transition:none}}
 html.cml-home2 body main>#ns-section-custom_atl{margin-bottom:48px!important;padding-bottom:0!important}
 @media(min-width:768px){html.cml-home2 body main>#ns-section-custom_atl{margin-bottom:72px!important}}
+
+/* 21/12/2026 (Bloco 4, home): entrada da home. Título visível (o que a Chef vende) com 3 caminhos (Chás, Snacks, Presentes) acima do banner, e fecho com botões depois das perguntas. Blocos nativos custom_ent e custom_fim no home.json, sem script. O título escondido que o pack.js criava saiu. */
+.cml-en,.cml-fi{font-family:Poppins,system-ui,sans-serif;color:#2b2916}
+.cml-en *,.cml-fi *{box-sizing:border-box}
+.cml-en .en-w,.cml-fi .fi-w{max-width:var(--cmlF,1180px);margin:0 auto}
+.cml-en .en-w{padding:14px 0 6px}
+.cml-en h1{margin:0 0 12px;font:700 21px/1.25 Poppins,sans-serif!important;letter-spacing:-.01em;color:#2b2916!important;text-wrap:balance}
+.cml-en h1 span{white-space:nowrap}
+.cml-en nav{display:grid;grid-template-columns:repeat(3,auto);gap:8px}
+.cml-en nav a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:48px;padding:0 8px;border:1.5px solid #565229;border-radius:10px;background:#fff;color:#2b2916!important;font:500 16px/1.2 Poppins,sans-serif;text-decoration:none!important;white-space:nowrap;transition:background-color .2s,transform .15s}
+.cml-en nav a svg{width:20px;height:20px;flex:none;color:#a65a14}
+.cml-en nav a:hover,.cml-fi .fi-2:hover{background:#f1f2e6}
+.cml-en nav a:active,.cml-fi a:active,.cml-nc-b:active{transform:translateY(1px)}
+.cml-en a:focus-visible,.cml-fi a:focus-visible,.cml-nc-b:focus-visible{outline:2px solid #a65a14;outline-offset:2px}
+.cml-fi .fi-w{padding:20px 16px;border:1px solid #e8ddd0;border-radius:20px;background:#fffaf5}
+.cml-fi h2{margin:0 0 4px;font:700 22px/1.25 Poppins,sans-serif!important;color:#2b2916!important;text-wrap:balance}
+.cml-fi p{margin:0;font:400 16px/1.5 Poppins,sans-serif;color:#5b5640}
+.cml-fi .fi-r{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.cml-fi .fi-r a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 22px;border:1.5px solid #a65a14;border-radius:10px;font:600 16px/1.2 Poppins,sans-serif;text-decoration:none!important;white-space:nowrap;transition:background-color .2s,transform .15s}
+.cml-fi .fi-1{background:#a65a14;color:#fff!important}
+.cml-fi .fi-1:hover{background:#8f4d10}
+.cml-fi .fi-2{border-color:#565229!important;background:#fff;color:#2b2916!important}
+.cml-nc-b{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:14px;padding:0 22px;border-radius:10px;background:#a65a14;color:#fff!important;font:600 16px/1.2 Poppins,sans-serif;text-decoration:none!important;white-space:nowrap}
+.cml-nc-b:hover{background:#8f4d10}
+html.cml-home2 body main>#ns-section-custom_ent{margin-bottom:0!important;padding-bottom:0!important}
+html.cml-home2 body main>#ns-section-custom_fim{margin-bottom:48px!important;padding-bottom:0!important}
+@media(min-width:768px){
+.cml-en .en-w{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:12px 0 8px}
+.cml-en h1{margin:0;font-size:24px!important}
+.cml-en nav{flex:none;gap:10px}
+.cml-en nav a{padding:0 20px}
+.cml-fi .fi-w{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:28px 32px}
+.cml-fi .fi-r{flex:none;flex-direction:row;margin-top:0}
+.cml-nc-b{display:inline-flex}
+html.cml-home2 body main>#ns-section-custom_fim{margin-bottom:72px!important}
+}
+@media(max-width:1023px) and (min-width:768px){.cml-en h1{font-size:20px!important}.cml-en nav a{padding:0 14px}.cml-fi .fi-w{display:block}.cml-fi .fi-r{margin-top:16px}}
+@media(max-width:374px){.cml-en h1{font-size:19px!important}.cml-en nav{gap:6px}.cml-en nav a{gap:5px;padding:0 6px}.cml-en nav a svg{width:18px;height:18px}}
+@media(prefers-reduced-motion:reduce){.cml-en nav a,.cml-fi .fi-r a{transition:none}}
