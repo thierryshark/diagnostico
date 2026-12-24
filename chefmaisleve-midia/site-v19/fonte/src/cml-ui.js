@@ -14,7 +14,7 @@ function run(){[].forEach.call(document.querySelectorAll(".js-products-list-swip
 var k=0;(function l(){run();if(++k<30)setTimeout(l,700)})();})();
 /* rodape: Seja membro com beneficios */
 (function(){function nl(){var d=document.querySelector("#ns-section-footer .footer-newsletter-description");if(!d)return false;if(d.querySelector(".cml-nl-b"))return true;var ps=d.querySelectorAll("p");if(ps.length>1){ps[1].className="cml-nl-tx";ps[1].textContent="Cadastre-se e aproveite os benefícios de membro:"}else{var t=document.createElement("p");t.className="cml-nl-tx";t.textContent="Cadastre-se e aproveite os benefícios de membro:";d.appendChild(t)}var u=document.createElement("ul");u.className="cml-nl-b";u.innerHTML="<li>Lançamentos em primeira mão</li><li>Bastidores da cozinha</li><li>Avisos de ofertas antes de todo mundo</li>";d.appendChild(u);return true}var n=0;(function l(){if(!nl()&&++n<40)setTimeout(l,300)})()})();
-/* frete: sem retirada em ponto parceiro (salvo quando ela e a gratis) e no maximo 3 opcoes (economica, padrao, expressa) */
+/* frete: sem retirada em ponto parceiro e no maximo 3 opcoes (economica, padrao, expressa) */
 (function(){var Y=new Date().getFullYear(),M=new Date().getMonth();
 function money(t){var m=String(t||"").replace(/\s/g,"").match(/(\d{1,3}(\.\d{3})*|\d+),(\d{2})/);return m?parseFloat(m[0].replace(/\./g,"").replace(",",".")):(/gr[aá]tis/i.test(t)?0:NaN)}
 function last(t){var a=String(t||"").match(/(\d{2})\/(\d{2})/g);if(!a)return 9e12;var p=a[a.length-1].split("/"),mo=+p[1]-1;return new Date(mo<M-6?Y+1:Y,mo,+p[0]).getTime()}
@@ -24,13 +24,11 @@ function fix(box){var labs=[].slice.call(box.querySelectorAll("label.js-shipping
  var ops=labs.map(function(l){var i=l.querySelector("input")||(l.htmlFor&&document.getElementById(l.htmlFor)),n=nm(l),txt=(n&&n.getAttribute("data-cml-o"))||(n&&n.textContent.trim())||"",dn=(i&&i.getAttribute("data-name"))||"";
   var pr=i&&i.getAttribute("data-price")!=null&&i.getAttribute("data-price")!==""?parseFloat(i.getAttribute("data-price")):money((l.querySelector(".shipping-option-price")||{}).textContent);
   return{l:l,li:l.closest("li")||l,i:i,n:n,txt:txt,pick:/ponto|retirada|retirar|pickup|ag[eê]ncia/i.test(txt+" "+dn),p:isNaN(pr)?9e9:pr,d:last((l.querySelector(".shipping-option-date")||{}).textContent)}});
- var ok=ops.filter(function(o){return!o.pick}),fp=ops.filter(function(o){return o.pick&&o.p===0})[0];if(!ok.length)return;
+ var ok=ops.filter(function(o){return!o.pick});if(!ok.length)return;
  var cheap=ok.slice().sort(function(a,b){return a.p-b.p||a.d-b.d})[0],fast=ok.slice().sort(function(a,b){return a.d-b.d||a.p-b.p})[0];
  var rest=ok.filter(function(o){return o!==cheap&&o!==fast&&o.p>=cheap.p&&o.p<=fast.p&&o.d<=cheap.d&&o.d>=fast.d}),pmin=cheap.p,pmax=Math.max.apply(null,ok.map(function(o){return o.p})),dmin=fast.d,dmax=Math.max.apply(null,ok.map(function(o){return o.d}));
  var mid=rest.sort(function(a,b){function s(o){return(pmax>pmin?(o.p-pmin)/(pmax-pmin):0)+(dmax>dmin?(o.d-dmin)/(dmax-dmin):0)}return s(a)-s(b)})[0];
  var show=[[cheap,"Entrega econômica"]];if(mid)show.push([mid,"Entrega padrão"]);if(fast!==cheap)show.push([fast,"Entrega expressa"]);
- /* 24/12/2026: retirada em ponto parceiro aparece quando e a unica opcao gratis (frete gratis da regiao) */
- if(fp&&cheap.p>0)show.unshift([fp,"Retirada em ponto parceiro"]);
  var ul=null;ops.forEach(function(o){if(!ul&&o.li.parentElement&&o.li.parentElement.tagName==="UL")ul=o.li.parentElement});
  ops.forEach(function(o){o.li.style.display="none"});
  show.forEach(function(s){var o=s[0];o.li.style.display="";if(ul)ul.appendChild(o.li);if(o.n){if(!o.n.getAttribute("data-cml-o"))o.n.setAttribute("data-cml-o",o.txt);o.n.textContent=s[1];o.n.classList.add("cml-shp-n")}});
